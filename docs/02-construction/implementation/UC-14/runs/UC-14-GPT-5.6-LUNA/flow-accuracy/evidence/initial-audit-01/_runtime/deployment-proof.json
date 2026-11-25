@@ -1,0 +1,36 @@
+{
+  "captured_at": "2026-11-25T23:02:35+07:00",
+  "compose_version": "5.4.0",
+  "compose_project": "application-baseline",
+  "source_revision": "sha256:d3a9fc7d65c25cd55c21abf5f360887c3220515108b886ceef07d436f89258a5",
+  "git_commit": "1637a0d19b35ed09d4019cca7d15c92a25fff4c7",
+  "changed_files": [
+    "finalsource/be/src/modules/sessions/dto/update-preferences.dto.ts",
+    "finalsource/be/src/modules/sessions/sessions.controller.ts",
+    "finalsource/be/src/modules/sessions/sessions.service.ts",
+    "finalsource/fe/src/App.tsx",
+    "finalsource/fe/src/api/sessions.ts",
+    "finalsource/fe/src/index.css"
+  ],
+  "services": [
+    {
+      "name": "backend",
+      "container_id": "7e669135336a",
+      "image_id": "sha256:672562a77cdf389223bcfabc9c213e43e17bbab2457b950ba43f8988609c57df",
+      "state": "healthy"
+    },
+    {
+      "name": "frontend",
+      "container_id": "99a8bf4c6f2b",
+      "image_id": "sha256:c4b4d197cde5bbd202a6b456ab2be3cb97fbea97f99928f596232d9de6c4e239",
+      "state": "healthy"
+    },
+    {
+      "name": "database",
+      "container_id": "4b912269e351",
+      "image_id": "sha256:1d6b6a8fcee8ff758ff151d017f5203cd06792a0e698f0a593c9dfcb14609cf0",
+      "state": "healthy"
+    }
+  ],
+  "database_baseline_check": "PASS database_baseline"
+}

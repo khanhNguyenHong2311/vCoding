@@ -1,0 +1,4 @@
+interface:
+  display_name: "Record Workflow Commands"
+  short_description: "Persist one internal command receipt"
+  default_prompt: "Use $advance-experiment-gate only for the exact internal action supplied by its authorized caller."

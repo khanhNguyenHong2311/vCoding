@@ -1,0 +1,8 @@
+Sanitized Post-Repair Source Summary (source_revision: sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f)
+- finalsource/fe/src/App.tsx:
+  1) Retained acquired MediaStream in streamRef and attached live video track to <video className="preview-video" ref={videoRef} /> inside .video-tile when cameraEnabled is true (removed immediate stream.getTracks().forEach(t => t.stop()) on grant).
+  2) Updated .tile-mic to render class 'muted', data-muted='true', aria-label='Microphone muted', and slashed 'mic-off' SVG when microphoneEnabled is false.
+  3) Fixed 'Open settings' (...) to open Device settings modal using enumerateDevices() instead of opening the Permission Denied dialog.
+  4) Fixed repeat 'Go Live' / 'Retry' when permissions are already GRANTED so it never calls getUserMedia({video:false,audio:false}) or triggers false DENIED state.
+  5) Exposed user-selectable ParticipantRole (HOST, BROADCASTER, VIEWER, STAGE_PARTICIPANT) via 'More options' (...) menu and '?role=' query parameter; VIEWER enforces cameraEnabled=false, microphoneEnabled=false, and disables camera/mic toggle controls.
+- finalsource/be/src/app.module.ts: unchanged (client-local UC-01 preview; 0 UC-01 endpoints).

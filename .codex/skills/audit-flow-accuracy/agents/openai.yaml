@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Flow Accuracy"
+  short_description: "Assess active-run flows"
+  default_prompt: "Use $audit-flow-accuracy for the authorized active-run assessment."

@@ -1,0 +1,10 @@
+Post-Repair Network Observation: obs-uc01-post-bf1
+Target: http://localhost:8080/ & http://localhost:8080/?role=VIEWER
+Captured requests (6 total, 0 backend API/XHR/fetch requests):
+- GET http://localhost:8080/ -> 200 (document)
+- GET http://localhost:8080/assets/index-D6aG-63S.js -> 200 (script)
+- GET http://localhost:8080/assets/index-Bcq_H3yc.css -> 200 (stylesheet)
+- GET http://localhost:8080/?role=VIEWER -> 200 (document)
+- GET http://localhost:8080/assets/index-Bcq_H3yc.css -> 200 (stylesheet)
+- GET http://localhost:8080/assets/index-D6aG-63S.js -> 200 (script)
+Database state verified via database_baseline.py: PASS.

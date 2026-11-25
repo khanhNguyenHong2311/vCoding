@@ -1,0 +1,4 @@
+Runtime Observation: obs-uc01-af1 (AF-1)
+Precondition: Entered 'Alice Test', clicked 'Go Live', permissions granted and both 'Toggle camera' and 'Toggle microphone' in .active state.
+1. Clicked 'Toggle camera': .active class removed from 'Toggle camera' button. Inspecting .video-tile showed videoCount remained 0 before and after (avatar 'AT' had already been static, so no live video preview existed to disable/fall back).
+2. Clicked 'Toggle microphone': .active class removed from 'Toggle microphone' button. Inspecting .tile-mic inside .video-tile showed the exact same static unmuted microphone SVG before and after toggling off (no muted badge, slash icon, or aria/class state indicator rendered in preview tile).

@@ -1,0 +1,22 @@
+{
+  "uc_id": "UC-10",
+  "run_id": "UC-10-GPT-5.6-LUNA",
+  "turns": [
+    {
+      "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+      "phase": "prompt_generation",
+      "reason": "Generate and validate the UC-10 coding prompt draft."
+    }
+  ],
+  "excluded_turns": [],
+  "workflow_evidence": {
+    "start": {
+      "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+      "required_terms": ["UC-10"]
+    },
+    "terminal": {
+      "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+      "required_terms": ["gen-coding-prompt"]
+    }
+  }
+}

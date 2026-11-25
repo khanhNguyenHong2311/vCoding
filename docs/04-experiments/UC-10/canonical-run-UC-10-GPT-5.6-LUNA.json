@@ -1,0 +1,568 @@
+{
+  "run_id": "UC-10-GPT-5.6-LUNA",
+  "coding_prompt": {
+    "path": "docs/02-construction/implementation/UC-10/runs/UC-10-GPT-5.6-LUNA/approved-prompt/UC-10-coding-prompt.md",
+    "sha256": "sha256:9862e9b98ae183207801463d158bd6172a491141dfb373706138c4b2a0d3da7c"
+  },
+  "experiment_configuration": {
+    "configuration_id": "CFG-UC-10-GPT-5.6-LUNA",
+    "comparison_group_id": "CG-100MS-01",
+    "researcher_id": "researcher-khanh",
+    "artifact": "docs/04-experiments/configurations/CFG-UC-10-GPT-5.6-LUNA.json",
+    "checksum": "sha256:dfd3dfe02f6be505dd7643c1aed36f214d48d267da26863953e1d2b49616d5a7",
+    "run_activation": "docs/02-construction/implementation/UC-10/runs/UC-10-GPT-5.6-LUNA/run-activation.json"
+  },
+  "uc_id": "UC-10",
+  "uc_name": "Send an Emoji Reaction",
+  "replicate_index": 1,
+  "run_order": 5,
+  "audit_protocol": "fixed",
+  "generation_model": {
+    "requested_model_id": "gpt-5.6-luna",
+    "requested_reasoning_effort": "low",
+    "effective_model_id": null,
+    "effective_snapshot": null,
+    "codex_client_version": null
+  },
+  "run_status": "draft",
+  "gates": {
+    "current": "repair_decision",
+    "history": [
+      {
+        "gate": "prompt",
+        "outcome": "confirmed",
+        "turn_id": "01a20d38-ceda-7533-94d7-cace73b90896",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-10/runs/UC-10-GPT-5.6-LUNA/approved-prompt/UC-10-coding-prompt.md",
+            "sha256": "sha256:9862e9b98ae183207801463d158bd6172a491141dfb373706138c4b2a0d3da7c"
+          }
+        },
+        "command_action": "prompt-close",
+        "recorded_at": "2026-11-24T11:04:09.144919Z"
+      },
+      {
+        "gate": "source",
+        "outcome": "confirmed",
+        "turn_id": "01a20d3e-c2bd-7761-9614-9663c96f015b",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-10/runs/UC-10-GPT-5.6-LUNA/approved-prompt/UC-10-coding-prompt.md",
+            "sha256": "sha256:9862e9b98ae183207801463d158bd6172a491141dfb373706138c4b2a0d3da7c"
+          }
+        },
+        "command_action": "source-close",
+        "recorded_at": "2026-11-24T11:09:37.978740Z"
+      }
+    ]
+  },
+  "metrics_schema_version": 4,
+  "metrics": {
+    "schema_version": 4,
+    "provenance_class": "observed_post_run",
+    "timing_method": "system_timestamp_delta",
+    "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+    "token_attribution_method": "semantic_primary_phase_per_turn",
+    "uc_id": "UC-10",
+    "run_id": "UC-10-GPT-5.6-LUNA",
+    "status": "open",
+    "measured_at": "2026-11-24T11:09:37.723629+00:00",
+    "session": {
+      "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+      "file_name": "rollout-2026-11-24T17-58-47-01a20d35-4fae-73e2-af3e-8b16249ee2b7.jsonl",
+      "sha256": "sha256:f3094b4cb11a66b3afbf03294ecad19aef2183ba86340c76e6c7a4e1c022ad3e"
+    },
+    "selection_evidence_sha256": "sha256:3651d030a8c250377f99e692a5c8ab65aeeaa0656502cc29933a3b96fe53d750",
+    "extractor_sha256": "sha256:06fd6799ba7cfb6a7f161988af6389a0592da5effcf4192639d6590eb46ae5c3",
+    "phases": {
+      "prompt_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 651594,
+            "cached_input_tokens": 596352,
+            "output_tokens": 8108,
+            "reasoning_output_tokens": 938,
+            "total_tokens": 659702
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 98.743,
+          "wall_clock_seconds": 217.452,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 13,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "source_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 2015947,
+            "cached_input_tokens": 1964160,
+            "output_tokens": 7642,
+            "reasoning_output_tokens": 1077,
+            "total_tokens": 2023589
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 103.624,
+          "wall_clock_seconds": 205.203,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 18,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "sub_prompt_generation": {
+        "status": "not_started",
+        "values": null
+      },
+      "repair": {
+        "status": "not_started",
+        "values": null
+      }
+    },
+    "workflow": {
+      "tokens": {
+        "input_tokens": 2667541,
+        "cached_input_tokens": 2560512,
+        "output_tokens": 15750,
+        "reasoning_output_tokens": 2015,
+        "total_tokens": 2683291
+      },
+      "token_unavailable_reasons": {},
+      "duration_seconds": null,
+      "wall_clock_seconds": 422.655,
+      "timing_unavailable_reason": "Generation phase timing pending or unavailable; see phases",
+      "workflow_turn_count": 2,
+      "tool_call_count": 31,
+      "model_call_count": null,
+      "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+    },
+    "turns": [
+      {
+        "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+        "turn_number": 1,
+        "started_at": "2026-11-24T10:58:48.164Z",
+        "ended_at": "2026-11-24T11:02:25.616Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 651594,
+          "cached_input_tokens": 596352,
+          "output_tokens": 8108,
+          "reasoning_output_tokens": 938,
+          "total_tokens": 659702
+        },
+        "tool_call_count": 13,
+        "prefix_bytes": 598995,
+        "prefix_sha256": "sha256:721b84e12a9ac1cee4d6627f9220fd98ed9e2bde58fe5ef86e9d2ce4fe32ca65",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:f3b7110483d55fb786144746d781e979f3723d922289b10b72197a491c605ce4",
+        "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+        "phase": "prompt_generation",
+        "timing_phase": "prompt_generation",
+        "reason": "Generate and validate the UC-10 coding prompt draft.",
+        "duration_seconds": 98.743,
+        "wall_clock_seconds": 217.452,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T18:00:24.883+07:00",
+              "epoch_ms": 1795518024883,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-10",
+              "run_id": "UC-10-GPT-5.6-LUNA",
+              "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+              "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+              "phase": "prompt_generation",
+              "event": "start",
+              "segment_id": "uc10-prompt-generation-20261124-1",
+              "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+            },
+            "end": {
+              "at": "2026-11-24T18:02:03.626+07:00",
+              "epoch_ms": 1795518123626,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-10",
+              "run_id": "UC-10-GPT-5.6-LUNA",
+              "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+              "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+              "phase": "prompt_generation",
+              "event": "end",
+              "segment_id": "uc10-prompt-generation-20261124-1",
+              "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+            }
+          }
+        ]
+      },
+      {
+        "turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+        "turn_number": 3,
+        "started_at": "2026-11-24T11:05:33.447Z",
+        "ended_at": "2026-11-24T11:08:58.650Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 2015947,
+          "cached_input_tokens": 1964160,
+          "output_tokens": 7642,
+          "reasoning_output_tokens": 1077,
+          "total_tokens": 2023589
+        },
+        "tool_call_count": 18,
+        "prefix_bytes": 1355227,
+        "prefix_sha256": "sha256:8b3634d4b6a4b64e51dbfdadfbd0ede23c4b6bde2dde62ce356d8d17a3635bdd",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:72d0586e61c6be0e5c6a8b91a2184385a12907460fc32e621dc51628847c8ed0",
+        "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+        "phase": "source_generation",
+        "timing_phase": "source_generation",
+        "reason": "Implement the approved UC-10 backend and frontend source changes.",
+        "duration_seconds": 103.624,
+        "wall_clock_seconds": 205.203,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T18:06:54.986+07:00",
+              "epoch_ms": 1795518414987,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-10",
+              "run_id": "UC-10-GPT-5.6-LUNA",
+              "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+              "turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+              "phase": "source_generation",
+              "event": "start",
+              "segment_id": "uc10-source-generation-20261124-1",
+              "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+            },
+            "end": {
+              "at": "2026-11-24T18:08:38.611+07:00",
+              "epoch_ms": 1795518518611,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-10",
+              "run_id": "UC-10-GPT-5.6-LUNA",
+              "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+              "turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+              "phase": "source_generation",
+              "event": "end",
+              "segment_id": "uc10-source-generation-20261124-1",
+              "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+            }
+          }
+        ]
+      }
+    ],
+    "token_phase_breakdown": {
+      "prompt_generation": {
+        "tokens": {
+          "input_tokens": 651594,
+          "cached_input_tokens": 596352,
+          "output_tokens": 8108,
+          "reasoning_output_tokens": 938,
+          "total_tokens": 659702
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 217.452,
+        "workflow_turn_count": 1,
+        "tool_call_count": 13
+      },
+      "source_generation": {
+        "tokens": {
+          "input_tokens": 2015947,
+          "cached_input_tokens": 1964160,
+          "output_tokens": 7642,
+          "reasoning_output_tokens": 1077,
+          "total_tokens": 2023589
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 205.203,
+        "workflow_turn_count": 1,
+        "tool_call_count": 18
+      }
+    },
+    "excluded_turns": [
+      {
+        "turn_id": "01a20d38-ceda-7533-94d7-cace73b90896",
+        "reason": "measurement/report turn"
+      },
+      {
+        "turn_id": "01a20d3e-c2bd-7761-9614-9663c96f015b",
+        "reason": "measurement/report turn"
+      }
+    ],
+    "phase_ledger": {
+      "schema_version": 1,
+      "uc_id": "UC-10",
+      "run_id": "UC-10-GPT-5.6-LUNA",
+      "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+      "phases": {
+        "prompt_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+          "measurement_turn_id": "01a20d38-ceda-7533-94d7-cace73b90896"
+        },
+        "source_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+          "measurement_turn_id": "01a20d3e-c2bd-7761-9614-9663c96f015b"
+        }
+      },
+      "segments": [
+        {
+          "start": {
+            "at": "2026-11-24T18:00:24.883+07:00",
+            "epoch_ms": 1795518024883,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-10",
+            "run_id": "UC-10-GPT-5.6-LUNA",
+            "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+            "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+            "phase": "prompt_generation",
+            "event": "start",
+            "segment_id": "uc10-prompt-generation-20261124-1",
+            "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+          },
+          "end": {
+            "at": "2026-11-24T18:02:03.626+07:00",
+            "epoch_ms": 1795518123626,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-10",
+            "run_id": "UC-10-GPT-5.6-LUNA",
+            "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+            "turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+            "phase": "prompt_generation",
+            "event": "end",
+            "segment_id": "uc10-prompt-generation-20261124-1",
+            "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+          }
+        },
+        {
+          "start": {
+            "at": "2026-11-24T18:06:54.986+07:00",
+            "epoch_ms": 1795518414987,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-10",
+            "run_id": "UC-10-GPT-5.6-LUNA",
+            "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+            "turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+            "phase": "source_generation",
+            "event": "start",
+            "segment_id": "uc10-source-generation-20261124-1",
+            "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+          },
+          "end": {
+            "at": "2026-11-24T18:08:38.611+07:00",
+            "epoch_ms": 1795518518611,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-10",
+            "run_id": "UC-10-GPT-5.6-LUNA",
+            "session_id": "01a20d35-4fae-73e2-af3e-8b16249ee2b7",
+            "turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+            "phase": "source_generation",
+            "event": "end",
+            "segment_id": "uc10-source-generation-20261124-1",
+            "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "measurement_turn_id": "01a20d38-ceda-7533-94d7-cace73b90896",
+          "action": "close-phase:prompt_generation",
+          "last_turn_id": "01a20d35-5232-7553-86cf-2c24a959b49f",
+          "evidence_sha256": "sha256:48d3295deeceeefb0d0c38bf1921bdd8bd849032e973b19401dedb3bb377a757"
+        },
+        {
+          "measurement_turn_id": "01a20d3e-c2bd-7761-9614-9663c96f015b",
+          "action": "close-phase:source_generation",
+          "last_turn_id": "01a20d3b-81b8-74c0-bf18-38c4dbc0562b",
+          "evidence_sha256": "sha256:3651d030a8c250377f99e692a5c8ab65aeeaa0656502cc29933a3b96fe53d750"
+        }
+      ],
+      "workflow_status": "open",
+      "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3"
+    }
+  },
+  "repair_authorization": {
+    "approved": false,
+    "turn_id": null
+  },
+  "business_rules": {
+    "baseline": "docs/02-construction/implementation/UC-10/business-rule-baseline.json",
+    "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571",
+    "ordered_br_ids": [
+      "BR-SER-01",
+      "BR-SER-02",
+      "BR-SER-03",
+      "BR-SER-04",
+      "BR-SER-05",
+      "BR-SER-06",
+      "BR-SER-07"
+    ],
+    "initial": {
+      "source_revision": "sha256:3d134e3664f93c360e6dc1bc473977e5e746b971af41baa9c2ba6fce535e8571",
+      "assessed_at": "2026-11-24T18:15:00+07:00",
+      "audit_note": "UC-10 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ passed 3/3 (100.0% flow accuracy: BF-1, AF-1, EF-1; 0.0% flow error) and Business Rules via live BE API + DB passed 7/7 (100.0%: BR-SER-01..07; 0 defects). Visual UI caveat observed on screenshot final_step_22.png for researcher UI scoring: .reaction-event-0 (left:168px, bottom:16px) renders partially behind the .join-toast banner and overlaps the role label in the bottom-left corner, and reactions do not auto-expire quickly (>88s visible), though all Flow behavior and BR constraints pass 100%.",
+      "requirements": [
+        {
+          "br_id": "BR-SER-01",
+          "status": "correct",
+          "rationale": "Verified live on POST /reactions: 401 unauthenticated, 403 pre-join, 403 wrong session, 403 LEFT participant, and 201 JOINED participant."
+        },
+        {
+          "br_id": "BR-SER-02",
+          "status": "correct",
+          "rationale": "Verified live: POST /reactions returns 409 ('This session has ended.') on ENDED session and 201 on active session."
+        },
+        {
+          "br_id": "BR-SER-03",
+          "status": "correct",
+          "rationale": "Verified live: missing or blank Idempotency-Key returns 422; same key + same reaction replays 201 with identical reaction id; same key + different reaction returns 409."
+        },
+        {
+          "br_id": "BR-SER-04",
+          "status": "correct",
+          "rationale": "Verified live: created ReactionEvent carries non-null UUID id, matching sessionId, and matching participantId (for both Host A and Guest B)."
+        },
+        {
+          "br_id": "BR-SER-05",
+          "status": "correct",
+          "rationale": "Verified live: all 6 enum values (LIKE, CLAP, HEART, CELEBRATE, HAND, SURPRISE) return 201 (invalid enum returns 400), createdAt is ISO non-null, and sequence increments strictly as session.version@pre + 1 (verBefore=2 -> 3 -> 4)."
+        },
+        {
+          "br_id": "BR-SER-06",
+          "status": "correct",
+          "rationale": "Verified via live MySQL before/after comparison: participants table rows (ids, statuses, roles) remained identical after creating 6 reactions."
+        },
+        {
+          "br_id": "BR-SER-07",
+          "status": "correct",
+          "rationale": "Verified via live MySQL before/after comparison: stage_requests table remained unchanged (count 0 -> 0) after reaction writes."
+        }
+      ],
+      "total": 7,
+      "correct": 7,
+      "incorrect": 0,
+      "not_evaluable": 0
+    },
+    "final": null
+  },
+  "defects": [],
+  "repairs": [],
+  "repair_round_limit": 10,
+  "repair_rounds_completed": 0,
+  "repair_status": "not_started",
+  "repair_prompt_directory": null,
+  "all_sub_prompt_count": 0,
+  "manual_estimates_minutes": [
+    {
+      "estimate_id": "average-dev-from-scratch-uc10",
+      "estimate_type": "manual_average_dev_build_from_scratch",
+      "developer_level": "average",
+      "minutes": 200,
+      "range_minutes": [
+        175,
+        235
+      ],
+      "includes_1h_realism_buffer": true,
+      "scope": "Average (mid-level) developer builds complete UC-10 (Send an Emoji Reaction) from scratch on top of the active session shell: BE POST /reactions (SERIALIZABLE tx, 24h idempotency, 6 reaction enums, sequence = session.version + 1), FE emoji picker & stage overlay (~85% Figma parity), and E2E checks.",
+      "ui_work_included": true,
+      "notes": "Base estimate ~140m (reading UC-10 spec/7 BRs/API/Figma ~20m, BE endpoint + SERIALIZABLE idempotency ~45m, FE picker/overlay/error notice ~50m, Docker test ~25m) + 60m realistic buffer (reading specs/code, colleague alignment, breaks, unexpected contingencies) = 200m."
+    },
+    {
+      "estimate_id": "average-dev-repair-low-cost-llm-uc10",
+      "estimate_type": "manual_average_dev_repair_generated_source",
+      "developer_level": "average",
+      "minutes": 60,
+      "range_minutes": [
+        45,
+        75
+      ],
+      "includes_1h_realism_buffer": true,
+      "scope": "Average (mid-level) developer reviews, verifies, and signs off low-cost LLM UC-10 output (0 code/flow/BR defects found; 7/7 BRs and 3/3 Flows pass initially at 85% UI parity).",
+      "ui_work_included": false,
+      "notes": "0m defect-fixing needed (AI output passed 7/7 BRs and 3/3 Flows out of the box), plus 60m realistic review, spec/code cross-check, E2E runtime verification, teammate alignment, and contingency buffer = 60m."
+    }
+  ],
+  "ui_accuracy_percent": 85.0,
+  "ui_accuracy_status": "researcher_managed",
+  "ui_accuracy_source": "manual",
+  "ui_accuracy_evidence": "Researcher-scored UC-10 UI fidelity at 85% on live Docker UI (Modal/Emoji Reactions picker, 6 emojis + labels, reaction overlay rendering on stage, and error alert accepted).",
+  "ui_accuracy_recorded_by": "researcher-khanh",
+  "ui_accuracy_recorded_at": "2026-11-24T18:20:38+07:00",
+  "flow_accuracy_percent": 100.0,
+  "flow_error_percent": 0.0,
+  "flow_accuracy_status": "scored",
+  "flow_accuracy": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "assessments": [
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "initial-audit-01",
+        "stage": "initial",
+        "status": "scored",
+        "assessed_at": "2026-11-24T18:15:00+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "audit_note": "UC-10 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ passed 3/3 (100.0% flow accuracy: BF-1, AF-1, EF-1; 0.0% flow error) and Business Rules via live BE API + DB passed 7/7 (100.0%: BR-SER-01..07; 0 defects). Visual UI caveat observed on screenshot final_step_22.png for researcher UI scoring: .reaction-event-0 (left:168px, bottom:16px) renders partially behind the .join-toast banner and overlaps the role label in the bottom-left corner, and reactions do not auto-expire quickly (>88s visible), though all Flow behavior and BR constraints pass 100%.",
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 0.0,
+        "flow_accuracy_percent": 100.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 100.0,
+        "accuracy_upper_bound_percent": 100.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "correct",
+            "rationale": "Verified live on http://localhost:8080/ ('Host ReactUI', session fdc7dfe5-6f99-4fcd-9fde-36372de3bd79): clicking Send reaction opens aside[aria-label='Emoji reactions'] with all 6 choices; clicking 'Thumbs up' sends POST .../reactions -> 201, closes picker cleanly, and renders .reaction-event ('👍 You') in .session-tile."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "rationale": "Verified live on http://localhost:8080/: opening Emoji reactions and clicking Close without choosing an emoji closes the picker (aria-expanded='false'), sends 0 reaction POST requests, and restores session controls intact."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/7d63272f-5b94-418a-8632-370df983ab99/final_step_22.png",
+              "sha256": "sha256:4c0eacb1f404c96bc0062231e87f46954e32573df8bf0865419cb92e1176474c"
+            },
+            "rationale": "Verified authentically without mocks on session fdc7dfe5-6f99-4fcd-9fde-36372de3bd79 after marking ENDED in DB: clicking Heart returned HTTP 409 'This session has ended.', displayed .reaction-error[role='alert'] 'This session has ended.', did not append Heart to .session-tile, and kept main[aria-label='Active session'] open."
+          }
+        ]
+      }
+    ]
+  },
+  "complexity": {
+    "actors": 0,
+    "main_flow_steps": 0,
+    "alternate_exception_flows": 0,
+    "data_entities": 0,
+    "integrations": 0,
+    "business_rules": 0,
+    "ui_states": 0
+  },
+  "audit_notes": "UC-10 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ passed 3/3 (100.0% flow accuracy: BF-1, AF-1, EF-1; 0.0% flow error) and Business Rules via live BE API + DB passed 7/7 (100.0%: BR-SER-01..07; 0 defects). Visual UI caveat observed on screenshot final_step_22.png for researcher UI scoring: .reaction-event-0 (left:168px, bottom:16px) renders partially behind the .join-toast banner and overlaps the role label in the bottom-left corner, and reactions do not auto-expire quickly (>88s visible), though all Flow behavior and BR constraints pass 100%."
+}

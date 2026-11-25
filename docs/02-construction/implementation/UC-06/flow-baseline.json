@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "artifact_type": "flow-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-06",
+  "use_case_path": "docs/01-inception/use-cases/uc-06-request-stage-access.md",
+  "use_case_sha256": "sha256:2bbd27ee272ee476eb7860cacb26a76a92f4599acb4c6c6ec5376f85c764ff19",
+  "ordered_flow_ids": [
+    "BF-1",
+    "AF-1",
+    "EF-1"
+  ],
+  "frozen_at": "2026-11-25T22:50:00+07:00"
+}

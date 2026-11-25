@@ -1,0 +1,126 @@
+{
+  "observation_id": "obs-uc14-br-01",
+  "captured_at": "2026-11-25T23:05:53+07:00",
+  "session_id": "376b3bbe-3d0b-42d3-8d22-25210b9711c9",
+  "participant_id": "3875dfab-1dd6-4ebe-8c64-f3e9ba9c0a10",
+  "sanitized": true,
+  "cases": [
+    {
+      "case": "BR-CSL-01_layout_null",
+      "method": "PATCH",
+      "payload": {
+        "layout": null
+      },
+      "status": 200,
+      "observed_view_layout": "EQUAL_PROMINENCE",
+      "sessionVersion": 2
+    },
+    {
+      "case": "BR-CSL-01_pip_null",
+      "method": "PATCH",
+      "payload": {
+        "pictureInPicture": null
+      },
+      "status": 200,
+      "observed_view_pip": false,
+      "sessionVersion": 3
+    },
+    {
+      "case": "BR-CSL-02_presenter_no_share",
+      "method": "PATCH",
+      "payload": {
+        "layout": "PRESENTER"
+      },
+      "status": 422,
+      "message": "Presenter layout requires an active content share."
+    },
+    {
+      "case": "BR-CSL-03_invalid_panel",
+      "method": "PATCH",
+      "payload": {
+        "sidePanel": "UNKNOWN"
+      },
+      "status": 400,
+      "message": [
+        "sidePanel must be one of the following values: CHAT, PARTICIPANTS, SETTINGS"
+      ]
+    },
+    {
+      "case": "BR-CSL-04_set_sidebar",
+      "method": "PATCH",
+      "payload": {
+        "layout": "SIDEBAR"
+      },
+      "status": 200,
+      "observed_view_layout": "SIDEBAR",
+      "sessionVersion": 4
+    },
+    {
+      "case": "BR-CSL-07_set_chat_panel",
+      "method": "PATCH",
+      "payload": {
+        "sidePanel": "CHAT"
+      },
+      "status": 200,
+      "observed_view_sidePanel": "CHAT",
+      "sessionVersion": 5
+    },
+    {
+      "case": "BR-CSL-05_06_enable_pip",
+      "method": "PATCH",
+      "payload": {
+        "pictureInPicture": true
+      },
+      "status": 200,
+      "observed_view_pip": true,
+      "observed_view_sidePanel": null,
+      "sessionVersion": 6
+    },
+    {
+      "case": "BR-CSL-06_pip_true_with_panel",
+      "method": "PATCH",
+      "payload": {
+        "pictureInPicture": true,
+        "sidePanel": "SETTINGS"
+      },
+      "status": 200,
+      "observed_view_pip": true,
+      "observed_view_sidePanel": null,
+      "sessionVersion": 7
+    },
+    {
+      "case": "BR-CSL-05_07_disable_pip_and_set_settings",
+      "method": "PATCH",
+      "payload": {
+        "pictureInPicture": false,
+        "sidePanel": "SETTINGS"
+      },
+      "status": 200,
+      "observed_view_pip": false,
+      "observed_view_sidePanel": "SETTINGS",
+      "sessionVersion": 8
+    },
+    {
+      "case": "BR-CSL-07_keep_panel_on_layout_patch",
+      "method": "PATCH",
+      "payload": {
+        "layout": "EQUAL_PROMINENCE"
+      },
+      "status": 200,
+      "observed_view_layout": "EQUAL_PROMINENCE",
+      "observed_view_sidePanel": "SETTINGS",
+      "sessionVersion": 9
+    },
+    {
+      "case": "FINAL_GET_STATE_READBACK",
+      "method": "GET",
+      "status": 200,
+      "observed_view": {
+        "layout": "EQUAL_PROMINENCE",
+        "sidePanel": "SETTINGS",
+        "pictureInPicture": false
+      },
+      "sessionVersion": 9
+    }
+  ]
+}

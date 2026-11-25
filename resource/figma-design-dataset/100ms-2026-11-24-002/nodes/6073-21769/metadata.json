@@ -1,0 +1,24 @@
+{
+  "capture_schema_version": 2,
+  "dataset_version": "100ms-2026-11-24-002",
+  "file_key": "lCvn1rB7IdRchqAuEatJJp",
+  "node_id": "6073:21769",
+  "natural_width": 834,
+  "natural_height": 549,
+  "context_kind": "mcp-design-context-and-download-assets",
+  "screenshot_method": "mcp-get-design-context-inline",
+  "export_method": "mcp-download-assets-export",
+  "captured_at": "2026-11-24T06:17:57Z",
+  "truncation": {
+    "rawImagesTruncated": false,
+    "svgAssetsTruncated": true
+  },
+  "status": "complete",
+  "frame_name": "Tile Menu",
+  "node_type": "COMPONENT_SET",
+  "page_id": "6073:15912",
+  "page_name": "Panel/Tile Menu",
+  "screenshot_node_id": "6073:21769",
+  "required_download_failures": 0,
+  "truncation_handled": true
+}

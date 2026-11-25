@@ -1,0 +1,766 @@
+{
+  "run_id": "UC-08-GPT-5.6-LUNA",
+  "coding_prompt": {
+    "path": "docs/02-construction/implementation/UC-08/runs/UC-08-GPT-5.6-LUNA/approved-prompt/UC-08-coding-prompt.md",
+    "sha256": "sha256:e5fceb75f864bbdf09be8ed15422c361ee2cbc72f10a7b699fbddc4334d3fd64"
+  },
+  "experiment_configuration": {
+    "configuration_id": "CFG-UC-08-GPT-5.6-LUNA",
+    "comparison_group_id": "CG-100MS-01",
+    "researcher_id": "researcher-khanh",
+    "artifact": "docs/04-experiments/configurations/CFG-UC-08-GPT-5.6-LUNA.json",
+    "checksum": "sha256:d9ed58cf5de2d9d8763321bc6d713d01dc4c3c990687b0ad9713bce484441e66",
+    "run_activation": "docs/02-construction/implementation/UC-08/runs/UC-08-GPT-5.6-LUNA/run-activation.json"
+  },
+  "uc_id": "UC-08",
+  "uc_name": "View Session Participants",
+  "replicate_index": 1,
+  "run_order": 3,
+  "audit_protocol": "fixed",
+  "generation_model": {
+    "requested_model_id": "gpt-5.6-luna",
+    "requested_reasoning_effort": "low",
+    "effective_model_id": null,
+    "effective_snapshot": null,
+    "codex_client_version": null
+  },
+  "run_status": "draft",
+  "gates": {
+    "current": "repair_decision",
+    "history": [
+      {
+        "gate": "prompt",
+        "outcome": "confirmed",
+        "turn_id": "01a20cec-6f3e-7532-af48-4d3313b296e6",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-08/runs/UC-08-GPT-5.6-LUNA/approved-prompt/UC-08-coding-prompt.md",
+            "sha256": "sha256:e5fceb75f864bbdf09be8ed15422c361ee2cbc72f10a7b699fbddc4334d3fd64"
+          }
+        },
+        "command_action": "prompt-close",
+        "recorded_at": "2026-11-24T09:41:27.627444Z"
+      },
+      {
+        "gate": "source",
+        "outcome": "confirmed",
+        "turn_id": "01a20cf2-a60d-7ba1-8374-0abfdf09a0c9",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-08/runs/UC-08-GPT-5.6-LUNA/approved-prompt/UC-08-coding-prompt.md",
+            "sha256": "sha256:e5fceb75f864bbdf09be8ed15422c361ee2cbc72f10a7b699fbddc4334d3fd64"
+          }
+        },
+        "command_action": "source-close",
+        "recorded_at": "2026-11-24T09:47:12.181557Z"
+      }
+    ]
+  },
+  "metrics_schema_version": 4,
+  "metrics": {
+    "schema_version": 4,
+    "provenance_class": "observed_post_run",
+    "timing_method": "system_timestamp_delta",
+    "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+    "token_attribution_method": "semantic_primary_phase_per_turn",
+    "uc_id": "UC-08",
+    "run_id": "UC-08-GPT-5.6-LUNA",
+    "status": "open",
+    "measured_at": "2026-11-24T09:47:12.045369+00:00",
+    "session": {
+      "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+      "file_name": "rollout-2026-11-24T16-23-46-01a20cde-524c-7971-815d-9ab73df2171a.jsonl",
+      "sha256": "sha256:73a47ec0f93da6fd7caab25a3c5f9927eb6e0bdeea0a7a2cca26bbc26c94329b"
+    },
+    "selection_evidence_sha256": "sha256:b77b9cbff1b4438d1017dd7ab1d4feb85d2c0902ead2ffc4a0ccf53e401d884e",
+    "extractor_sha256": "sha256:06fd6799ba7cfb6a7f161988af6389a0592da5effcf4192639d6590eb46ae5c3",
+    "phases": {
+      "prompt_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 872361,
+            "cached_input_tokens": 804864,
+            "output_tokens": 8265,
+            "reasoning_output_tokens": 1155,
+            "total_tokens": 880626
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 119.328,
+          "wall_clock_seconds": 217.925,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 18,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "source_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 3333924,
+            "cached_input_tokens": 3284352,
+            "output_tokens": 8571,
+            "reasoning_output_tokens": 1333,
+            "total_tokens": 3342495
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 135.677,
+          "wall_clock_seconds": 252.994,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 25,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "sub_prompt_generation": {
+        "status": "not_started",
+        "values": null
+      },
+      "repair": {
+        "status": "not_started",
+        "values": null
+      }
+    },
+    "workflow": {
+      "tokens": {
+        "input_tokens": 4206285,
+        "cached_input_tokens": 4089216,
+        "output_tokens": 16836,
+        "reasoning_output_tokens": 2488,
+        "total_tokens": 4223121
+      },
+      "token_unavailable_reasons": {},
+      "duration_seconds": null,
+      "wall_clock_seconds": 470.919,
+      "timing_unavailable_reason": "Generation phase timing pending or unavailable; see phases",
+      "workflow_turn_count": 2,
+      "tool_call_count": 43,
+      "model_call_count": null,
+      "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+    },
+    "turns": [
+      {
+        "turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+        "turn_number": 1,
+        "started_at": "2026-11-24T09:23:47.304Z",
+        "ended_at": "2026-11-24T09:27:25.229Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 872361,
+          "cached_input_tokens": 804864,
+          "output_tokens": 8265,
+          "reasoning_output_tokens": 1155,
+          "total_tokens": 880626
+        },
+        "tool_call_count": 18,
+        "prefix_bytes": 787008,
+        "prefix_sha256": "sha256:b3da7e243f3d17bc3c4e6de31dad3bcdbabf15a8cfa9937d7fc5cf8c27edbc87",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:9914f17e466c2197b14dff6a987470361b432a9c8bb3d37f4afed6613e75fec8",
+        "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+        "phase": "prompt_generation",
+        "timing_phase": "prompt_generation",
+        "reason": "Generated and validated the UC-08 coding prompt draft.",
+        "duration_seconds": 119.328,
+        "wall_clock_seconds": 217.925,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T16:24:58.736+07:00",
+              "epoch_ms": 1795512298737,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-08",
+              "run_id": "UC-08-GPT-5.6-LUNA",
+              "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+              "turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+              "phase": "prompt_generation",
+              "event": "start",
+              "segment_id": "prompt-generation-uc08-20261124",
+              "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+            },
+            "end": {
+              "at": "2026-11-24T16:26:58.064+07:00",
+              "epoch_ms": 1795512418065,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-08",
+              "run_id": "UC-08-GPT-5.6-LUNA",
+              "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+              "turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+              "phase": "prompt_generation",
+              "event": "end",
+              "segment_id": "prompt-generation-uc08-20261124",
+              "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+            }
+          }
+        ]
+      },
+      {
+        "turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+        "turn_number": 4,
+        "started_at": "2026-11-24T09:41:41.299Z",
+        "ended_at": "2026-11-24T09:45:54.293Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 3333924,
+          "cached_input_tokens": 3284352,
+          "output_tokens": 8571,
+          "reasoning_output_tokens": 1333,
+          "total_tokens": 3342495
+        },
+        "tool_call_count": 25,
+        "prefix_bytes": 1738943,
+        "prefix_sha256": "sha256:711973733c63a68593d77b15c8274448d1cb35b8d05dfbcf88611547ef6919d5",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:56d90e961fda425393ab4180988f02304df1ce7639b3aeba7297137ca18d5e7e",
+        "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+        "phase": "source_generation",
+        "timing_phase": "source_generation",
+        "reason": "Implemented the approved UC-08 backend and frontend source changes.",
+        "duration_seconds": 135.677,
+        "wall_clock_seconds": 252.994,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T16:42:52.764+07:00",
+              "epoch_ms": 1795513372765,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-08",
+              "run_id": "UC-08-GPT-5.6-LUNA",
+              "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+              "turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+              "phase": "source_generation",
+              "event": "start",
+              "segment_id": "source-generation-uc08-20261124",
+              "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+            },
+            "end": {
+              "at": "2026-11-24T16:45:08.442+07:00",
+              "epoch_ms": 1795513508442,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-08",
+              "run_id": "UC-08-GPT-5.6-LUNA",
+              "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+              "turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+              "phase": "source_generation",
+              "event": "end",
+              "segment_id": "source-generation-uc08-20261124",
+              "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+            }
+          }
+        ]
+      }
+    ],
+    "token_phase_breakdown": {
+      "prompt_generation": {
+        "tokens": {
+          "input_tokens": 872361,
+          "cached_input_tokens": 804864,
+          "output_tokens": 8265,
+          "reasoning_output_tokens": 1155,
+          "total_tokens": 880626
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 217.925,
+        "workflow_turn_count": 1,
+        "tool_call_count": 18
+      },
+      "source_generation": {
+        "tokens": {
+          "input_tokens": 3333924,
+          "cached_input_tokens": 3284352,
+          "output_tokens": 8571,
+          "reasoning_output_tokens": 1333,
+          "total_tokens": 3342495
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 252.994,
+        "workflow_turn_count": 1,
+        "tool_call_count": 25
+      }
+    },
+    "excluded_turns": [
+      {
+        "turn_id": "01a20ce1-c603-73b3-8de5-36021aa28747",
+        "reason": "measurement/report turn"
+      },
+      {
+        "turn_id": "01a20cec-6f3e-7532-af48-4d3313b296e6",
+        "reason": "measurement/report turn"
+      },
+      {
+        "turn_id": "01a20cf2-a60d-7ba1-8374-0abfdf09a0c9",
+        "reason": "measurement/report turn"
+      }
+    ],
+    "phase_ledger": {
+      "schema_version": 1,
+      "uc_id": "UC-08",
+      "run_id": "UC-08-GPT-5.6-LUNA",
+      "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+      "phases": {
+        "prompt_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+          "measurement_turn_id": "01a20cec-6f3e-7532-af48-4d3313b296e6"
+        },
+        "source_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+          "measurement_turn_id": "01a20cf2-a60d-7ba1-8374-0abfdf09a0c9"
+        }
+      },
+      "segments": [
+        {
+          "start": {
+            "at": "2026-11-24T16:24:58.736+07:00",
+            "epoch_ms": 1795512298737,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-08",
+            "run_id": "UC-08-GPT-5.6-LUNA",
+            "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+            "turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+            "phase": "prompt_generation",
+            "event": "start",
+            "segment_id": "prompt-generation-uc08-20261124",
+            "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+          },
+          "end": {
+            "at": "2026-11-24T16:26:58.064+07:00",
+            "epoch_ms": 1795512418065,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-08",
+            "run_id": "UC-08-GPT-5.6-LUNA",
+            "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+            "turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+            "phase": "prompt_generation",
+            "event": "end",
+            "segment_id": "prompt-generation-uc08-20261124",
+            "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+          }
+        },
+        {
+          "start": {
+            "at": "2026-11-24T16:42:52.764+07:00",
+            "epoch_ms": 1795513372765,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-08",
+            "run_id": "UC-08-GPT-5.6-LUNA",
+            "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+            "turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+            "phase": "source_generation",
+            "event": "start",
+            "segment_id": "source-generation-uc08-20261124",
+            "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+          },
+          "end": {
+            "at": "2026-11-24T16:45:08.442+07:00",
+            "epoch_ms": 1795513508442,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-08",
+            "run_id": "UC-08-GPT-5.6-LUNA",
+            "session_id": "01a20cde-524c-7971-815d-9ab73df2171a",
+            "turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+            "phase": "source_generation",
+            "event": "end",
+            "segment_id": "source-generation-uc08-20261124",
+            "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "measurement_turn_id": "01a20cec-6f3e-7532-af48-4d3313b296e6",
+          "action": "close-phase:prompt_generation",
+          "last_turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+          "evidence_sha256": "sha256:b9cceb415cfcfc19b83c9652a41b513882ea33815a0519e0c01e73199ed0cf0c"
+        },
+        {
+          "measurement_turn_id": "01a20cf2-a60d-7ba1-8374-0abfdf09a0c9",
+          "action": "close-phase:source_generation",
+          "last_turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+          "evidence_sha256": "sha256:b77b9cbff1b4438d1017dd7ab1d4feb85d2c0902ead2ffc4a0ccf53e401d884e"
+        }
+      ],
+      "workflow_status": "open",
+      "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3"
+    }
+  },
+  "repair_authorization": {
+    "approved": false,
+    "turn_id": null
+  },
+  "business_rules": {
+    "baseline": "docs/02-construction/implementation/UC-08/business-rule-baseline.json",
+    "source_revision": "sha256:a1cb2d72a9ea83da93383f8a2a8f50d1450abd973edd738c7fadf003519960a5",
+    "ordered_br_ids": [
+      "BR-VSP-01",
+      "BR-VSP-02",
+      "BR-VSP-03",
+      "BR-VSP-04",
+      "BR-VSP-05",
+      "BR-VSP-06",
+      "BR-VSP-07"
+    ],
+    "initial": {
+      "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e",
+      "assessed_at": "2026-11-24T17:02:30+07:00",
+      "audit_note": "UC-08 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ passed 3/3 (100.0% flow accuracy: BF-1, AF-1, EF-1; 0.0% error), with minor UX/pagination caveats: (1) Page 2 cursor pagination crashes HTTP 500 when >pageSize participants exist (DEF-UC08-01), (2) openParticipants skips reload once loaded (App.tsx:512) and header shows singular grammar '1 people', and (3) pointer click on Participants/Close missed in 1 Playwright step (recovered via Enter) while later VIEWER and EF-1 clicks succeeded. Business rules (live BE API + DB + UI) scored 4/7 correct (57.14%) and 3/7 incorrect (42.86%): BR-VSP-01, BR-VSP-02, BR-VSP-05, BR-VSP-07 passed; BR-VSP-03 failed (DEF-UC08-01: cursor encodes JS Date.toString() causing HTTP 500 on page 2), BR-VSP-04 failed (DEF-UC08-02: ignores invalid reactionCursor returning 200 instead of 400, and rejects LEFT participant on ENDED session with 403), and BR-VSP-06 failed (DEF-UC08-03: leaks all session stageRequests to non-HOST callers).",
+      "requirements": [
+        {
+          "br_id": "BR-VSP-01",
+          "status": "correct",
+          "rationale": "Verified live: unauthenticated request returns 401, pre-join non-participant returns 403, and joined participant returns 200 on listParticipants and getState."
+        },
+        {
+          "br_id": "BR-VSP-02",
+          "status": "correct",
+          "rationale": "Verified live: pageSize=0, pageSize=51, and malformed cursor each return 400; ENDED session listParticipants returns 404; valid active request returns 200."
+        },
+        {
+          "br_id": "BR-VSP-03",
+          "status": "incorrect",
+          "rationale": "Verified live with 2 joined participants and pageSize=1: page 1 returns 200 with hasNext=true, but page 2 using returned nextCursor crashes with HTTP 500 because Date.toString() is cursor-encoded at sessions.service.ts:434.",
+          "caused_by_defect_ids": [
+            "DEF-UC08-01"
+          ]
+        },
+        {
+          "br_id": "BR-VSP-04",
+          "status": "incorrect",
+          "rationale": "Verified live: GET /state accepts invalid ?reactionCursor=tampered-cursor with HTTP 200 instead of 400, and rejects a LEFT participant on an ENDED session with HTTP 403 instead of allowing ENDED session read.",
+          "caused_by_defect_ids": [
+            "DEF-UC08-02"
+          ]
+        },
+        {
+          "br_id": "BR-VSP-05",
+          "status": "correct",
+          "rationale": "Verified live GET /state HTTP 200 returns complete snapshot payload: session (with participantCount), selfParticipant, stream, recording (latest recording), share, media, and view."
+        },
+        {
+          "br_id": "BR-VSP-06",
+          "status": "incorrect",
+          "rationale": "Verified live: non-HOST BROADCASTER caller calling GET /state receives HTTP 200 with Host A's stage_request (stageRequests count 1) instead of scoping non-HOST stageRequests to the caller.",
+          "caused_by_defect_ids": [
+            "DEF-UC08-03"
+          ]
+        },
+        {
+          "br_id": "BR-VSP-07",
+          "status": "correct",
+          "rationale": "SQL queries unique primary-keyed participant rows ordered by joined_at/id and FE Map deduplicates by participant id; multi-page traversal fails on cursor decoding (BR-VSP-03) rather than emitting duplicate IDs."
+        }
+      ],
+      "total": 7,
+      "correct": 4,
+      "incorrect": 3,
+      "not_evaluable": 0
+    },
+    "final": {
+      "source_revision": "sha256:a1cb2d72a9ea83da93383f8a2a8f50d1450abd973edd738c7fadf003519960a5",
+      "assessed_at": "2026-11-24T17:14:00+07:00",
+      "requirements": [
+        {
+          "br_id": "BR-VSP-01",
+          "status": "correct",
+          "rationale": "Post-repair verified live: unauthenticated request returns 401, pre-join and wrong-session requests return 403, and joined participant returns 200."
+        },
+        {
+          "br_id": "BR-VSP-02",
+          "status": "correct",
+          "rationale": "Post-repair verified live: pageSize=0, pageSize=51, malformed cursor, and empty cursor each return 400; ENDED session listParticipants returns 404; valid active request returns 200."
+        },
+        {
+          "br_id": "BR-VSP-03",
+          "status": "correct",
+          "rationale": "Post-repair verified live with 3 joined participants (including identical joined_at millisecond tie-break) and pageSize=1: Pages 1..3 all returned HTTP 200 (hasNext: true -> true -> false) using ISO datetime keyset cursor encoding."
+        },
+        {
+          "br_id": "BR-VSP-04",
+          "status": "correct",
+          "rationale": "Post-repair verified live: GET /state rejects tampered, empty, and wrong-collection (participants) reactionCursor values with HTTP 400 while valid nextReactionCursor returns HTTP 200; LEFT participant returns HTTP 403 on LIVE session and HTTP 200 on ENDED session."
+        },
+        {
+          "br_id": "BR-VSP-05",
+          "status": "correct",
+          "rationale": "Post-repair verified live: GET /state returns HTTP 200 with session (participantCount=3), selfParticipant, stream, recording (latest RECORDING), share, media, and view."
+        },
+        {
+          "br_id": "BR-VSP-06",
+          "status": "correct",
+          "rationale": "Post-repair verified live: HOST receives all 2 session stageRequests while non-HOST BROADCASTER receives only their own stageRequest (count=1, guestOwnOnly=true); reactions page and high-water nextReactionCursor preserved across empty follow-up page."
+        },
+        {
+          "br_id": "BR-VSP-07",
+          "status": "correct",
+          "rationale": "Post-repair verified live across all 3 keyset pages (pageSize=1): collectedCount=3, uniqueCount=3, all status='JOINED' in target sessionId."
+        }
+      ],
+      "total": 7,
+      "correct": 7,
+      "incorrect": 0,
+      "not_evaluable": 0
+    }
+  },
+  "defects": [
+    {
+      "defect_id": "DEF-UC08-01",
+      "fingerprint": "sha256:779a45d477bea58c89ab6d1fbd4a16be03cfa7c0e734a40be6d75b61de8c4d15",
+      "stage": "initial",
+      "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e",
+      "category": "business_rule",
+      "trigger": "Call GET /api/v1/sessions/{sessionId}/participants?pageSize=1 with 2+ joined participants, then pass returned nextCursor as ?cursor= on page 2.",
+      "description": "Pagination page 2 crashes with HTTP 500 Internal server error because sessions.service.ts:434 passes String(last.joined_at) (JS Date.toString(), e.g. 'Tue Nov 24 2026 ... GMT+0000') into encodeParticipantCursor instead of an ISO/MySQL datetime string, breaking MySQL p.joined_at > ? comparison when decoding cursor.",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [
+        "BR-VSP-03"
+      ],
+      "affected_flow_ids": [
+        "BF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/<sid>/participants?pageSize=1&cursor=<nextCursor>",
+          "summary": "Page 1 returned HTTP 200 ['Host A'] with hasNext=true; Page 2 with returned nextCursor failed with HTTP 500 {statusCode: 500, message: 'Internal server error'}."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:434",
+          "summary": "encodeParticipantCursor(sessionId, String(last.joined_at), String(last.id)) serializes Date.toString() instead of ISO string."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC08-02",
+      "fingerprint": "sha256:5cdc1ee4b5e77bacf3aed9e130883f8859474b3f4634c072e00065fb7ac55940",
+      "stage": "initial",
+      "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e",
+      "category": "business_rule",
+      "trigger": "Call GET /api/v1/sessions/{sessionId}/state with ?reactionCursor=tampered-cursor, or as a LEFT participant on an ENDED session.",
+      "description": "Two BR-VSP-04 violations in SessionsService.getState: (1) invalid reactionCursor ('tampered-cursor') returns HTTP 200 instead of 400 because sessions.service.ts:364 silently defaults non-numeric cursors to 0 instead of validating Paging::validCursor; (2) LEFT participant on an ENDED session is rejected with HTTP 403 because sessions.service.ts:327 filters participant status='JOINED' without allowing session.status='ENDED'.",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [
+        "BR-VSP-04"
+      ],
+      "affected_flow_ids": [],
+      "evidence": [
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/<sid>/state?reactionCursor=tampered-cursor",
+          "summary": "Observed HTTP 200 (expected 400 Bad Request per Paging::validCursor)."
+        },
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/<sid>/state (LEFT participant, ENDED session)",
+          "summary": "Observed HTTP 403 {\"message\":\"Caller is not an active participant in this session.\",\"statusCode\":403}."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:327,364",
+          "summary": "Missing ENDED session allowance on participant lookup and silent fallback to 0 on invalid reactionCursor."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC08-03",
+      "fingerprint": "sha256:61e168dda0e45a73e4dd42debb98673adf2f7ef3dea4a251ba01d110ce779a7d",
+      "stage": "initial",
+      "source_revision": "sha256:d1de59e5148a91abae6c831182dcc1143d3da741c13440b20e14a0ba4d18288e",
+      "category": "business_rule",
+      "trigger": "Insert a stage_request by Host A, then call GET /api/v1/sessions/{sessionId}/state as non-HOST participant (Guest B / BROADCASTER).",
+      "description": "Privacy/audience violation in SessionsService.getState: sessions.service.ts:359-362 fetches all stage_requests for the session without filtering non-HOST callers to requester_participant_id = selfParticipant.id, leaking other participants' stage requests to non-HOST callers.",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [
+        "BR-VSP-06"
+      ],
+      "affected_flow_ids": [],
+      "evidence": [
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/<sid>/state (BROADCASTER guest token)",
+          "summary": "Observed HTTP 200 returning stageRequests length 1 containing Host A's stage_request."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:359-362",
+          "summary": "Unfiltered SELECT * FROM stage_requests WHERE session_id = ? regardless of caller role."
+        }
+      ]
+    }
+  ],
+  "repairs": [],
+  "repair_round_limit": 10,
+  "repair_rounds_completed": 0,
+  "repair_status": "not_started",
+  "repair_prompt_directory": null,
+  "all_sub_prompt_count": 0,
+  "manual_estimates_minutes": [
+    {
+      "estimate_id": "average-dev-from-scratch-uc08",
+      "estimate_type": "manual_average_dev_build_from_scratch",
+      "developer_level": "average",
+      "minutes": 215,
+      "range_minutes": [
+        190,
+        245
+      ],
+      "scope": "Average (mid-level) developer builds complete UC-08 (BE GET /participants keyset pagination with signed cursor + GET /state reader/snapshot/audience/reactionCursor + FE Participants drawer & unavailable state at ~80-90% Figma parity + Docker runtime verification across 3 Flows and 7 BRs) from scratch on top of the active session shell.",
+      "ui_work_included": true,
+      "notes": "Reading UC-08 spec, 7 OCL BRs, API-PARTICIPANT-LIST & API-SESSION-STATE contracts, and Figma Participants drawer nodes (~25m); implementing BE listParticipants keyset pagination, HMAC signed cursor encode/decode, and getState reader/snapshot/audience/reactionCursor handling (~55m); building FE collapsible Participants panel, participant cards/roles/avatars to ~80-90% Figma parity, unavailable alert state, and open/close layout transitions (~45m); Docker rebuild and manual verification across BF-1/AF-1/EF-1 and BR-VSP-01..07 (~30m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    },
+    {
+      "estimate_id": "average-dev-repair-low-cost-llm-uc08",
+      "estimate_type": "manual_average_dev_repair_generated_source",
+      "developer_level": "average",
+      "minutes": 115,
+      "range_minutes": [
+        105,
+        130
+      ],
+      "scope": "Average (mid-level) developer incrementally repairs low-cost LLM UC-08 output by preserving the accepted 80% UI and fixing only the 3 backend defects (DEF-UC08-01 cursor Date serialization, DEF-UC08-02 invalid reactionCursor & LEFT+ENDED 403, DEF-UC08-03 non-HOST stageRequests leak) to achieve 100% Flow and Business Rule accuracy.",
+      "ui_work_included": false,
+      "notes": "Because the FE Participants panel (~80% UI fidelity) and BE route/DTO scaffolding are reused untouched, effort drops ~65% (~100m saved): reading UC-08 specs and auditing LLM SessionsService.getState/listParticipants plus reproducing page-2 HTTP 500, tampered reactionCursor 200, LEFT+ENDED 403, and non-HOST stageRequests leak (~18m); fixing ISO joined_at cursor encoding + unified HMAC cursor verification/high-water reactionCursor + ENDED/LEFT state lookup + HOST-only stageRequests scoping in sessions.service.ts (~22m); Docker backend rebuild and manual verification across BF-1/AF-1/EF-1 and BR-VSP-01..07 (~15m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    }
+  ],
+  "ui_accuracy_percent": 80.0,
+  "ui_accuracy_status": "researcher_managed",
+  "ui_accuracy_source": "manual",
+  "ui_accuracy_evidence": "Researcher-scored UC-08 UI fidelity at 80% on live Docker UI (no UI changes requested; Participants drawer, avatar badges, role tags, and unavailable alert layout accepted as-is).",
+  "ui_accuracy_recorded_by": "researcher-khanh",
+  "ui_accuracy_recorded_at": "2026-11-24T17:14:00+07:00",
+  "flow_accuracy_percent": 100.0,
+  "flow_error_percent": 0.0,
+  "flow_accuracy_status": "scored",
+  "flow_accuracy": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "assessments": [
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "initial-audit-01",
+        "stage": "initial",
+        "status": "scored",
+        "assessed_at": "2026-11-24T17:02:30+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "audit_note": "UC-08 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ passed 3/3 (100.0% flow accuracy: BF-1, AF-1, EF-1; 0.0% error), with minor UX/pagination caveats: (1) Page 2 cursor pagination crashes HTTP 500 when >pageSize participants exist (DEF-UC08-01), (2) openParticipants skips reload once loaded (App.tsx:512) and header shows singular grammar '1 people', and (3) pointer click on Participants/Close missed in 1 Playwright step (recovered via Enter) while later VIEWER and EF-1 clicks succeeded. Business rules (live BE API + DB + UI) scored 4/7 correct (57.14%) and 3/7 incorrect (42.86%): BR-VSP-01, BR-VSP-02, BR-VSP-05, BR-VSP-07 passed; BR-VSP-03 failed (DEF-UC08-01: cursor encodes JS Date.toString() causing HTTP 500 on page 2), BR-VSP-04 failed (DEF-UC08-02: ignores invalid reactionCursor returning 200 instead of 400, and rejects LEFT participant on ENDED session with 403), and BR-VSP-06 failed (DEF-UC08-03: leaks all session stageRequests to non-HOST callers).",
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 0.0,
+        "flow_accuracy_percent": 100.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 100.0,
+        "accuracy_upper_bound_percent": 100.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "correct",
+            "rationale": "Verified live on http://localhost:8080/ for HOST (Alice Host) and VIEWER (Viewer Bob): opening Participants triggers GET .../participants?pageSize=50 (HTTP 200) and displays participant roster with displayName ('Alice Host (You)' / 'Viewer Bob (You)'), visible role badge ('HOST' / 'VIEWER'), avatar, and footer 'All participants loaded'. Note caveat: BE page 2 cursor pagination fails 500 when >pageSize participants exist (DEF-UC08-01)."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/bc2e07c1-fc73-4d90-a26d-acf319c0e471/final_step_34.png",
+              "sha256": "sha256:0be78cedf187bf25d5998b32814f7dc30fafb08d1a675e684c0f82a861105d8c"
+            },
+            "rationale": "Verified live on http://localhost:8080/: closing the Participants panel hides aside[aria-label='Session participants'] (aria-expanded='false') and cleanly restores main[aria-label='Active session'] stage layout and controls."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/bc2e07c1-fc73-4d90-a26d-acf319c0e471/final_step_66.png",
+              "sha256": "sha256:75523ae0d3a032f1c1cbd2b3833aa62aa53eafe1abfffe1204524ec178bc6850"
+            },
+            "rationale": "Verified authentically without mocks on live session 611f747d-e7ca-44ce-b0b5-bd1e169fb752 (Host EF1): after marking session ENDED in DB and clicking Participants, GET .../participants?pageSize=50 returned HTTP 404 and panel rendered [role='alert'] 'Session participants are unavailable.' while keeping main[aria-label='Active session'] open."
+          }
+        ]
+      },
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "final-audit-01",
+        "stage": "final",
+        "status": "scored",
+        "assessed_at": "2026-11-24T17:14:00+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 0.0,
+        "flow_accuracy_percent": 100.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 100.0,
+        "accuracy_upper_bound_percent": 100.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "correct",
+            "rationale": "Post-repair verified live on http://localhost:8080/ ('PostFix Host', session bad1d4b0-ab52-4290-aa0c-9c887785fbdb): clicking Participants sends GET .../participants?pageSize=50 (HTTP 200), renders Participants drawer with 'PostFix Host (You)', role 'HOST', avatar 'PH', and 'All participants loaded'; BE multi-page keyset cursor pagination also passes 200 across all pages."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "rationale": "Post-repair verified live on http://localhost:8080/ ('PostFix Host'): clicking Close participants hides aside[aria-label='Session participants'] (aria-expanded='false') and cleanly restores main[aria-label='Active session'] stage layout and controls."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/bc2e07c1-fc73-4d90-a26d-acf319c0e471/final_step_87.png",
+              "sha256": "sha256:d9ba08b9cdcded947f12d33b78f7cefe133783d75439b89e2312376815ad059b"
+            },
+            "rationale": "Post-repair verified authentically without mocks on live session 0ebd2458-11fa-45c5-9184-222f07174e25 ('PostFix EF1'): after marking session ENDED in DB and clicking Participants, GET .../participants?pageSize=50 returned HTTP 404 and panel rendered [role='alert'] 'Session participants are unavailable.' while keeping main[aria-label='Active session'] open."
+          }
+        ]
+      }
+    ]
+  },
+  "complexity": {
+    "actors": 0,
+    "main_flow_steps": 0,
+    "alternate_exception_flows": 0,
+    "data_entities": 0,
+    "integrations": 0,
+    "business_rules": 0,
+    "ui_states": 0
+  },
+  "audit_notes": "UC-08 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ passed 3/3 (100.0% flow accuracy: BF-1, AF-1, EF-1; 0.0% error), with minor UX/pagination caveats: (1) Page 2 cursor pagination crashes HTTP 500 when >pageSize participants exist (DEF-UC08-01), (2) openParticipants skips reload once loaded (App.tsx:512) and header shows singular grammar '1 people', and (3) pointer click on Participants/Close missed in 1 Playwright step (recovered via Enter) while later VIEWER and EF-1 clicks succeeded. Business rules (live BE API + DB + UI) scored 4/7 correct (57.14%) and 3/7 incorrect (42.86%): BR-VSP-01, BR-VSP-02, BR-VSP-05, BR-VSP-07 passed; BR-VSP-03 failed (DEF-UC08-01: cursor encodes JS Date.toString() causing HTTP 500 on page 2), BR-VSP-04 failed (DEF-UC08-02: ignores invalid reactionCursor returning 200 instead of 400, and rejects LEFT participant on ENDED session with 403), and BR-VSP-06 failed (DEF-UC08-03: leaks all session stageRequests to non-HOST callers)."
+}

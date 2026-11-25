@@ -1,0 +1,7 @@
+Sanitized Strict UC-01 Source Summary (source_revision: sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958)
+- Removed out-of-scope Device settings modal (UC-12) and extra Participant role menu from finalsource/fe/src/App.tsx and index.css.
+- Kept strict UC-01 fixes:
+  1) Live <video className='preview-video'> attached to retained MediaStream inside .video-tile when cameraEnabled is true.
+  2) Muted .tile-mic indicator (.muted, data-muted='true', mic-off SVG) when microphoneEnabled is false.
+  3) Removed erroneous setDialog(true) from 'Open settings'; repeat 'Go Live'/'Retry' avoids calling getUserMedia({video:false,audio:false}); separates NotAllowedError from NotFoundError/NotReadableError.
+  4) Supports '?role=VIEWER' cleanly per PreviewCommand.role (BR-RJPP-02) without adding extra UI widgets outside Figma UC-01 design.

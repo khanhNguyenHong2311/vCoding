@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "artifact_type": "defects-handoff",
+  "uc_id": "<UC-ID>",
+  "run_id": "<RUN-ID>",
+  "source_revision": "sha256:<64 lowercase hex characters>",
+  "canonical_defects_sha256": "sha256:<64 lowercase hex characters>",
+  "accepted_results_sha256": "sha256:<64 lowercase hex characters>",
+  "status": "ready",
+  "defects": [
+    {
+      "defect_id": "<DEFECT-ID>",
+      "fingerprint": "sha256:<64 lowercase hex characters>",
+      "category": "<business_rule | flow | technical | ui>",
+      "title": "<short bounded defect title>",
+      "description": "<complete defect description and observed impact>",
+      "reproduction_steps": [
+        "<first action required to reproduce the defect>",
+        "<next action required to reproduce the defect>"
+      ],
+      "scope": {
+        "affected_br_ids": ["<BR-ID>"],
+        "affected_flow_ids": ["<FLOW-ID>"],
+        "affected_flow_step_ids": ["<FLOW-STEP-ID>"],
+        "affected_api_ids": ["<API-ID>"],
+        "affected_ui_targets": ["<functional UI target>"],
+        "affected_files": ["<repository-relative affected file>"]
+      },
+      "evidence": [
+        {
+          "source_file": "<repository-relative source or evidence path>",
+          "line_start": null,
+          "line_end": null,
+          "locator": "<precise source or runtime locator>",
+          "defect_finding": "<evidence-backed explanation of the defect and its cause>",
+          "content": "<self-contained source, build or runtime evidence content>"
+        }
+      ],
+      "required_correction": "<complete ready-to-copy correction containing the affected IDs, exact authoritative BR/OCL and referenced utility definitions, exact Flow/API material when applicable, and the expected observable behavior after repair>"
+    }
+  ]
+}

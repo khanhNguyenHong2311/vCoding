@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "artifact_type": "business-rule-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-06",
+  "business_rule_path": "docs/01-inception/business-rules/uc-06-request-stage-access-business-rules.md",
+  "business_rule_sha256": "sha256:0e3aead186bb6dad88ac801e75391e1bfc4061ab60eed5ae1ee16371e102ac8a",
+  "ordered_br_ids": [
+    "BR-RSA-01",
+    "BR-RSA-02",
+    "BR-RSA-03",
+    "BR-RSA-04",
+    "BR-RSA-05",
+    "BR-RSA-06",
+    "BR-RSA-07",
+    "BR-RSA-08",
+    "BR-RSA-09"
+  ],
+  "frozen_at": "2026-11-25T22:50:00+07:00"
+}

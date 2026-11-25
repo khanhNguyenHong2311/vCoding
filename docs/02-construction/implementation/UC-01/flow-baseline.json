@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "artifact_type": "flow-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-01",
+  "use_case_path": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md",
+  "use_case_sha256": "sha256:f1af557b4f5cd918ef663a755f0327270a59ed6601b71d0573b7e02af6383910",
+  "ordered_flow_ids": [
+    "BF-1",
+    "AF-1",
+    "EF-1"
+  ],
+  "frozen_at": "2026-10-17T22:39:53+07:00"
+}

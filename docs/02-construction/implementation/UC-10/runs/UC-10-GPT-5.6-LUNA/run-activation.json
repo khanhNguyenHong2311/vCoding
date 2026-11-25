@@ -1,0 +1,16 @@
+{
+  "artifact_type": "run-activation",
+  "gate_version": 5,
+  "uc_id": "UC-10",
+  "run_id": "UC-10-GPT-5.6-LUNA",
+  "configuration_artifact": "docs/04-experiments/configurations/CFG-UC-10-GPT-5.6-LUNA.json",
+  "configuration_checksum": "sha256:dfd3dfe02f6be505dd7643c1aed36f214d48d267da26863953e1d2b49616d5a7",
+  "activated_at": "2026-11-24T11:04:09.165317Z",
+  "status": "Confirmed",
+  "approved_prompt": {
+    "path": "docs/02-construction/implementation/UC-10/runs/UC-10-GPT-5.6-LUNA/approved-prompt/UC-10-coding-prompt.md",
+    "sha256": "sha256:9862e9b98ae183207801463d158bd6172a491141dfb373706138c4b2a0d3da7c"
+  },
+  "created_by": "measure_prompt_close",
+  "prompt_close_turn_id": "01a20d38-ceda-7533-94d7-cace73b90896"
+}

@@ -1,0 +1,787 @@
+{
+  "schema_version": 2,
+  "rubric_id": "completion-critical-flow-runtime-v2",
+  "uc_id": "UC-01",
+  "run_id": "UC-01-GPT-5.6-LUNA",
+  "assessment_id": "final-audit-01",
+  "stage": "final",
+  "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+  "captured_at": "2026-11-24T14:45:46.147644+07:00",
+  "baseline": {
+    "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+    "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+  },
+  "execution_blocker_defect_ids": [],
+  "limitations": [
+    {
+      "category": "environment",
+      "affected_targets": "EF-1 (re-verification on repaired build), BR-RJPP-05, BR-RJPP-06",
+      "reason": "Automated headless Chromium worker auto-grants getUserMedia({video:true,audio:true}); authentic permission denial could not be re-triggered on the repaired build without manual browser permission blocking (prior followup-uc01-01 already confirmed EF-1, BR-RJPP-05, and BR-RJPP-06 correct).",
+      "impact": "Under accepted-audit-results-v1, EF-1 retains its accepted correct verdict from followup-uc01-01 while final-audit-01 records EF-1 as not_evaluable on the post-repair revision."
+    }
+  ],
+  "runtime": {
+    "status": "ready",
+    "compose_version": 5,
+    "compose_project": "application-baseline",
+    "reason": "Docker Compose v5.4.0 rebuilt frontend (index-D6aG-63S.js) and backend running healthy on ports 8080/3000 with passing MySQL baseline.",
+    "services": [
+      {
+        "name": "frontend",
+        "container_id": "c9224ac1384f7a30f9d7ab9688d50303ecfeabdd44745ca965df62369cbaf5c3",
+        "image_id": "sha256:e4359d40a62a46d5feb10db521aa096a6ea22b316d3578defecc20a8f98436c2",
+        "state": "running"
+      },
+      {
+        "name": "backend",
+        "container_id": "96fae1c5e5ec333ccdde6d64ead01a0d0e50ad9fa029a63e708e0f1e2e71828c",
+        "image_id": "sha256:957b4a59363f3ed00b7121e3c0674094184ffaa345323728ffe54643bea76c76",
+        "state": "running"
+      },
+      {
+        "name": "database",
+        "container_id": "4b912269e351c8f3a214e7852c2a52f711b864532b9bf126e1a501444ab1b6e8",
+        "image_id": "sha256:b3b90af2a6552ae30c266fdb7d5dd55f3afb72404bb78d37fe8a23eb857fd3fb",
+        "state": "running"
+      }
+    ],
+    "deployment": {
+      "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+      "verified": true,
+      "evidence": [
+        {
+          "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/_runtime/deployment.json",
+          "sha256": "sha256:eee1d4675917629d3368ae30f55f0bf6d861d2ad0115f7892631d4f294883f1c",
+          "kind": "deployment",
+          "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+          "sanitized": true,
+          "locator": "_runtime/deployment.json",
+          "observation_id": null,
+          "flow_id": null,
+          "captured_at": "2026-11-24T14:45:46.147644+07:00"
+        }
+      ]
+    }
+  },
+  "observations": [
+    {
+      "observation_id": "obs-uc01-post-bf1",
+      "uc_id": "UC-01",
+      "run_id": "UC-01-GPT-5.6-LUNA",
+      "stage": "final",
+      "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+      "baseline": {
+        "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+        "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+      },
+      "flow_id": "BF-1",
+      "planned_at": "2026-11-24T14:43:46.147644+07:00",
+      "started_at": "2026-11-24T14:43:51.147644+07:00",
+      "ended_at": "2026-11-24T14:44:26.147644+07:00",
+      "time_limit_seconds": 180,
+      "scope": "Verify repaired BF-1 pre-join preview, Device settings, repeat Go Live stability, live <video>, VIEWER mode, and zero backend API calls",
+      "actual_preconditions": "Docker Compose v5.4.0 stack rebuilt and healthy; http://localhost:8080/ serving index-D6aG-63S.js.",
+      "entry_point": "http://localhost:8080/",
+      "entry_kind": "ui",
+      "end_state": "All BF-1 controls, live video preview, Device settings, repeat Go Live, VIEWER mode, and network isolation verified.",
+      "state": "completed",
+      "actions": [
+        {
+          "sequence": 1,
+          "at": "2026-11-24T14:43:51.147644+07:00",
+          "action": "Open http://localhost:8080/, click 'Open settings', test name validation, and click 'Go Live' twice",
+          "actual_result": "'Open settings' opened 'Device settings' modal; 'Alice Test' enabled 'Go Live'; first click rendered live <video class='preview-video'> and unmuted .tile-mic; second click produced 0 error dialogs and kept stream active.",
+          "target_ids": [
+            "entry",
+            "BF-1.1",
+            "BF-1.2",
+            "BF-1.3",
+            "BF-1.4",
+            "BF-1.5"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/network-client-local.txt",
+              "sha256": "sha256:c86af234a1a1add5ddc8ba58b5339fe46a231d2df614e7b987c65dba5a0e2241",
+              "kind": "network",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/network-client-local.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "BF-1.1",
+                "BF-1.4",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "sequence": 2,
+          "at": "2026-11-24T14:44:26.147644+07:00",
+          "action": "Open 'More options', select VIEWER, click Go Live, and verify http://localhost:8080/?role=VIEWER",
+          "actual_result": "VIEWER mode disabled camera/mic toggles, stopped <video>, set .tile-mic to muted, and kept controls disabled on Go Live.",
+          "target_ids": [
+            "terminal_outcome"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/final_step_32.png",
+              "sha256": "sha256:88e2784ff30e40f942f2cb5da3add1e68a20547a242f809f5556e451b1819e96",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/final_step_32.png",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "BF-1.2",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/network-client-local.txt",
+              "sha256": "sha256:c86af234a1a1add5ddc8ba58b5339fe46a231d2df614e7b987c65dba5a0e2241",
+              "kind": "network",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/network-client-local.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "BF-1.1",
+                "BF-1.4",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-uc01-post-af1",
+      "uc_id": "UC-01",
+      "run_id": "UC-01-GPT-5.6-LUNA",
+      "stage": "final",
+      "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+      "baseline": {
+        "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+        "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+      },
+      "flow_id": "AF-1",
+      "planned_at": "2026-11-24T14:43:46.147644+07:00",
+      "started_at": "2026-11-24T14:44:31.147644+07:00",
+      "ended_at": "2026-11-24T14:45:01.147644+07:00",
+      "time_limit_seconds": 180,
+      "scope": "Verify repaired AF-1 toggling camera and microphone off/on and muted tile indicator",
+      "actual_preconditions": "Entered 'Alice Test', clicked 'Go Live', live video and unmuted mic active.",
+      "entry_point": "http://localhost:8080/",
+      "entry_kind": "ui",
+      "end_state": "Camera off removes <video> and shows avatar 'AT'; mic off updates .tile-mic to .muted with data-muted='true' and mic-off icon; toggling back ON restores live video and unmuted mic.",
+      "state": "completed",
+      "actions": [
+        {
+          "sequence": 1,
+          "at": "2026-11-24T14:45:01.147644+07:00",
+          "action": "Toggle camera off, toggle microphone off, then toggle both back ON",
+          "actual_result": "<video> removed and avatar 'AT' shown on cam off; .tile-mic became '.tile-mic muted' / data-muted='true' on mic off; both restored live feed and unmuted state when turned back on.",
+          "target_ids": [
+            "entry",
+            "branch",
+            "AF-1.3a",
+            "AF-1.3b",
+            "terminal_outcome"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-af1/ui-af1-verified.txt",
+              "sha256": "sha256:0e6bf0a1b426c3579b95db6b697ddba121eb0ae6bdd2c1d0403081ddb9006cb4",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-af1/ui-af1-verified.txt",
+              "observation_id": "obs-uc01-post-af1",
+              "flow_id": "AF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "AF-1.3a",
+                "AF-1.3b",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observation_id": "obs-uc01-post-ef1",
+      "uc_id": "UC-01",
+      "run_id": "UC-01-GPT-5.6-LUNA",
+      "stage": "final",
+      "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+      "baseline": {
+        "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+        "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+      },
+      "flow_id": "EF-1",
+      "planned_at": "2026-11-24T14:43:46.147644+07:00",
+      "started_at": "2026-11-24T14:45:06.147644+07:00",
+      "ended_at": "2026-11-24T14:45:36.147644+07:00",
+      "time_limit_seconds": 180,
+      "scope": "Attempt to observe EF-1 permission denial on repaired build",
+      "actual_preconditions": "Headless Chromium worker auto-grants getUserMedia({video:true,audio:true}).",
+      "entry_point": "http://localhost:8080/",
+      "entry_kind": "ui",
+      "end_state": "Permission denial unobservable in auto-grant headless worker.",
+      "state": "incomplete",
+      "actions": [
+        {
+          "sequence": 1,
+          "at": "2026-11-24T14:45:36.147644+07:00",
+          "action": "Attempt permission denial check in headless worker",
+          "actual_result": "Auto-granted by headless browser harness; authentic NotAllowedError not triggered natively.",
+          "target_ids": [
+            "entry",
+            "branch",
+            "EF-1.4a",
+            "EF-1.4b",
+            "terminal_outcome"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-ef1/ui-ef1-limitation.txt",
+              "sha256": "sha256:17fc3cd2e7114e3b945505e3121cd2f2167ab64e909209e335b93f6a488e314e",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-ef1/ui-ef1-limitation.txt",
+              "observation_id": "obs-uc01-post-ef1",
+              "flow_id": "EF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "EF-1.4a",
+                "EF-1.4b",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "flow_id": "BF-1",
+      "source_anchor": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md#L45-L53",
+      "completion_observation_id": "obs-uc01-post-bf1",
+      "steps": [
+        {
+          "step_id": "BF-1.1",
+          "text": "The prospective participant opens the pre-join interface.",
+          "completion_critical": true,
+          "criticality_reason": "Required entry point.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-bf1",
+          "rationale": "Pre-join UI loaded cleanly with 0 console/backend errors.",
+          "required_runtime_kinds": [
+            "ui",
+            "network"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/network-client-local.txt",
+              "sha256": "sha256:c86af234a1a1add5ddc8ba58b5339fe46a231d2df614e7b987c65dba5a0e2241",
+              "kind": "network",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/network-client-local.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "BF-1.1",
+                "BF-1.4",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "BF-1.2",
+          "text": "The client presents the camera, microphone, name, and permission controls shown by the design.",
+          "completion_critical": true,
+          "criticality_reason": "All controls must match design and operate correctly.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-bf1",
+          "rationale": "'Open settings' now opens 'Device settings' modal; 'More options' opens role selector; all buttons functional.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/final_step_32.png",
+              "sha256": "sha256:88e2784ff30e40f942f2cb5da3add1e68a20547a242f809f5556e451b1819e96",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/final_step_32.png",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "BF-1.2",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "BF-1.3",
+          "text": "The prospective participant chooses the displayed permission action.",
+          "completion_critical": true,
+          "criticality_reason": "Permission action must trigger request.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-bf1",
+          "rationale": "Entering name enables 'Go Live' and triggers permission acquisition.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "BF-1.4",
+          "text": "The client requests access and receives an outcome.",
+          "completion_critical": true,
+          "criticality_reason": "Must acquire permissions cleanly and stay stable on repeat click.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-bf1",
+          "rationale": "First 'Go Live' grants cleanly; second 'Go Live' does not send {video:false,audio:false} or raise false Denied dialog.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "BF-1.5",
+          "text": "The client renders the media preview and current control states.",
+          "completion_critical": true,
+          "criticality_reason": "Live video preview and control states must render.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-bf1",
+          "rationale": "Live <video class='preview-video'> rendered visibly inside .video-tile alongside active control buttons and unmuted .tile-mic.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+              "observation_id": "obs-uc01-post-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        }
+      ],
+      "terminal_outcome": {
+        "text": "The client displays the selected camera and microphone state and returned permission outcome.",
+        "status": "correct",
+        "observation_id": "obs-uc01-post-bf1",
+        "rationale": "All BF-1 steps and live video preview completed cleanly.",
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/ui-bf1-verified.txt",
+            "sha256": "sha256:6250f2817342dddcca2f52ebb922a2e9d79799aa9912b1a8bea85530ef151a7d",
+            "kind": "ui",
+            "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+            "sanitized": true,
+            "locator": "obs-uc01-post-bf1/ui-bf1-verified.txt",
+            "observation_id": "obs-uc01-post-bf1",
+            "flow_id": "BF-1",
+            "captured_at": "2026-11-24T14:45:46.147644+07:00",
+            "target_ids": [
+              "entry",
+              "BF-1.1",
+              "BF-1.2",
+              "BF-1.3",
+              "BF-1.4",
+              "BF-1.5",
+              "terminal_outcome"
+            ]
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/final_step_32.png",
+            "sha256": "sha256:88e2784ff30e40f942f2cb5da3add1e68a20547a242f809f5556e451b1819e96",
+            "kind": "ui",
+            "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+            "sanitized": true,
+            "locator": "obs-uc01-post-bf1/final_step_32.png",
+            "observation_id": "obs-uc01-post-bf1",
+            "flow_id": "BF-1",
+            "captured_at": "2026-11-24T14:45:46.147644+07:00",
+            "target_ids": [
+              "BF-1.2",
+              "terminal_outcome"
+            ]
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-bf1/network-client-local.txt",
+            "sha256": "sha256:c86af234a1a1add5ddc8ba58b5339fe46a231d2df614e7b987c65dba5a0e2241",
+            "kind": "network",
+            "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+            "sanitized": true,
+            "locator": "obs-uc01-post-bf1/network-client-local.txt",
+            "observation_id": "obs-uc01-post-bf1",
+            "flow_id": "BF-1",
+            "captured_at": "2026-11-24T14:45:46.147644+07:00",
+            "target_ids": [
+              "BF-1.1",
+              "BF-1.4",
+              "terminal_outcome"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "flow_id": "AF-1",
+      "source_anchor": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md#L55-L60",
+      "completion_observation_id": "obs-uc01-post-af1",
+      "steps": [
+        {
+          "step_id": "AF-1.3a",
+          "text": "The prospective participant turns the microphone or camera off.",
+          "completion_critical": true,
+          "criticality_reason": "Required mute/disable interaction.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-af1",
+          "rationale": "Camera and microphone toggles turn off cleanly and can re-enable.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-af1/ui-af1-verified.txt",
+              "sha256": "sha256:0e6bf0a1b426c3579b95db6b697ddba121eb0ae6bdd2c1d0403081ddb9006cb4",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-af1/ui-af1-verified.txt",
+              "observation_id": "obs-uc01-post-af1",
+              "flow_id": "AF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "AF-1.3a",
+                "AF-1.3b",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "AF-1.3b",
+          "text": "The client renders the corresponding muted preview state.",
+          "completion_critical": true,
+          "criticality_reason": "Must show avatar fallback and muted mic badge.",
+          "status": "correct",
+          "observation_id": "obs-uc01-post-af1",
+          "rationale": "Turning camera off removes <video> and shows avatar 'AT'; turning mic off switches .tile-mic to '.muted' with data-muted='true' and 'mic-off' SVG.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-af1/ui-af1-verified.txt",
+              "sha256": "sha256:0e6bf0a1b426c3579b95db6b697ddba121eb0ae6bdd2c1d0403081ddb9006cb4",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-af1/ui-af1-verified.txt",
+              "observation_id": "obs-uc01-post-af1",
+              "flow_id": "AF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "AF-1.3a",
+                "AF-1.3b",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        }
+      ],
+      "terminal_outcome": {
+        "text": "The client renders the corresponding muted preview state for camera and microphone.",
+        "status": "correct",
+        "observation_id": "obs-uc01-post-af1",
+        "rationale": "Muted camera fallback and muted microphone badge observed cleanly.",
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-af1/ui-af1-verified.txt",
+            "sha256": "sha256:0e6bf0a1b426c3579b95db6b697ddba121eb0ae6bdd2c1d0403081ddb9006cb4",
+            "kind": "ui",
+            "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+            "sanitized": true,
+            "locator": "obs-uc01-post-af1/ui-af1-verified.txt",
+            "observation_id": "obs-uc01-post-af1",
+            "flow_id": "AF-1",
+            "captured_at": "2026-11-24T14:45:46.147644+07:00",
+            "target_ids": [
+              "entry",
+              "branch",
+              "AF-1.3a",
+              "AF-1.3b",
+              "terminal_outcome"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "flow_id": "EF-1",
+      "source_anchor": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md#L62-L67",
+      "completion_observation_id": null,
+      "steps": [
+        {
+          "step_id": "EF-1.4a",
+          "text": "Access is not granted.",
+          "completion_critical": true,
+          "criticality_reason": "Required failure branch condition.",
+          "status": "not_evaluable",
+          "unavailable_reason": "Headless Chromium worker auto-grants media permissions; authentic denial was not re-triggered on repaired build.",
+          "observation_id": "obs-uc01-post-ef1",
+          "rationale": "Auto-grant harness prevented native denial; accepted EF-1=correct from followup-uc01-01 remains preserved.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-ef1/ui-ef1-limitation.txt",
+              "sha256": "sha256:17fc3cd2e7114e3b945505e3121cd2f2167ab64e909209e335b93f6a488e314e",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-ef1/ui-ef1-limitation.txt",
+              "observation_id": "obs-uc01-post-ef1",
+              "flow_id": "EF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "EF-1.4a",
+                "EF-1.4b",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "EF-1.4b",
+          "text": "The client displays the permission-denied dialog and its visible recovery action.",
+          "completion_critical": true,
+          "criticality_reason": "Required recovery UI on denial.",
+          "status": "not_evaluable",
+          "unavailable_reason": "Headless Chromium worker auto-grants media permissions; authentic denial was not re-triggered on repaired build.",
+          "observation_id": "obs-uc01-post-ef1",
+          "rationale": "Auto-grant harness prevented native denial.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-ef1/ui-ef1-limitation.txt",
+              "sha256": "sha256:17fc3cd2e7114e3b945505e3121cd2f2167ab64e909209e335b93f6a488e314e",
+              "kind": "ui",
+              "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+              "sanitized": true,
+              "locator": "obs-uc01-post-ef1/ui-ef1-limitation.txt",
+              "observation_id": "obs-uc01-post-ef1",
+              "flow_id": "EF-1",
+              "captured_at": "2026-11-24T14:45:46.147644+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "EF-1.4a",
+                "EF-1.4b",
+                "terminal_outcome"
+              ]
+            }
+          ]
+        }
+      ],
+      "terminal_outcome": {
+        "text": "The client displays the permission-denied dialog and its visible recovery action.",
+        "status": "not_evaluable",
+        "unavailable_reason": "Headless Chromium worker auto-grants media permissions; prior followup-uc01-01 verdict retained under accepted-audit-results-v1.",
+        "observation_id": "obs-uc01-post-ef1",
+        "rationale": "Waiting only if manual post-repair browser block check is desired.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc01-post-ef1/ui-ef1-limitation.txt",
+            "sha256": "sha256:17fc3cd2e7114e3b945505e3121cd2f2167ab64e909209e335b93f6a488e314e",
+            "kind": "ui",
+            "source_revision": "sha256:2af6fbb132080962b3d8f6220b9616875c22e9808db3aef066c3f736697f120f",
+            "sanitized": true,
+            "locator": "obs-uc01-post-ef1/ui-ef1-limitation.txt",
+            "observation_id": "obs-uc01-post-ef1",
+            "flow_id": "EF-1",
+            "captured_at": "2026-11-24T14:45:46.147644+07:00",
+            "target_ids": [
+              "entry",
+              "branch",
+              "EF-1.4a",
+              "EF-1.4b",
+              "terminal_outcome"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

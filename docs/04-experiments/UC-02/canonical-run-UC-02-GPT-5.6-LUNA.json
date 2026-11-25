@@ -1,0 +1,1005 @@
+{
+  "run_id": "UC-02-GPT-5.6-LUNA",
+  "coding_prompt": {
+    "path": "docs/02-construction/implementation/UC-02/runs/UC-02-GPT-5.6-LUNA/approved-prompt/UC-02-coding-prompt.md",
+    "sha256": "sha256:678f1ae19e5633c7737a8817068aa8622737281727309bd92755b7b4f1182b95"
+  },
+  "experiment_configuration": {
+    "configuration_id": "CFG-UC-02-GPT-5.6-LUNA",
+    "comparison_group_id": "CG-100MS-01",
+    "researcher_id": "researcher-khanh",
+    "artifact": "docs/04-experiments/configurations/CFG-UC-02-GPT-5.6-LUNA.json",
+    "checksum": "sha256:bb2c07cb0dc96454b1cc7fc9b023c573cedc1b226d185fbb4e23bd82836ed2da",
+    "run_activation": "docs/02-construction/implementation/UC-02/runs/UC-02-GPT-5.6-LUNA/run-activation.json"
+  },
+  "uc_id": "UC-02",
+  "uc_name": "Join a Session",
+  "replicate_index": 1,
+  "run_order": 2,
+  "audit_protocol": "fixed",
+  "generation_model": {
+    "requested_model_id": "gpt-5.6-luna",
+    "requested_reasoning_effort": "low",
+    "effective_model_id": null,
+    "effective_snapshot": null,
+    "codex_client_version": null
+  },
+  "run_status": "draft",
+  "gates": {
+    "current": "repair_decision",
+    "history": [
+      {
+        "gate": "prompt",
+        "outcome": "confirmed",
+        "turn_id": "01a20cad-1b71-7841-8683-d96041592fef",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-02/runs/UC-02-GPT-5.6-LUNA/approved-prompt/UC-02-coding-prompt.md",
+            "sha256": "sha256:678f1ae19e5633c7737a8817068aa8622737281727309bd92755b7b4f1182b95"
+          }
+        },
+        "command_action": "prompt-close",
+        "recorded_at": "2026-11-24T08:30:56.025565Z"
+      },
+      {
+        "gate": "source",
+        "outcome": "confirmed",
+        "turn_id": "01a20cb2-69c3-7ba3-8df6-ca43c1cff905",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-02/runs/UC-02-GPT-5.6-LUNA/approved-prompt/UC-02-coding-prompt.md",
+            "sha256": "sha256:678f1ae19e5633c7737a8817068aa8622737281727309bd92755b7b4f1182b95"
+          }
+        },
+        "command_action": "source-close",
+        "recorded_at": "2026-11-24T08:36:43.004015Z"
+      }
+    ]
+  },
+  "metrics_schema_version": 4,
+  "metrics": {
+    "schema_version": 4,
+    "provenance_class": "observed_post_run",
+    "timing_method": "system_timestamp_delta",
+    "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+    "token_attribution_method": "semantic_primary_phase_per_turn",
+    "uc_id": "UC-02",
+    "run_id": "UC-02-GPT-5.6-LUNA",
+    "status": "open",
+    "measured_at": "2026-11-24T08:36:42.839873+00:00",
+    "session": {
+      "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+      "file_name": "rollout-2026-11-24T15-25-28-01a20ca8-efcd-7262-b1c7-1cfab08aaf17.jsonl",
+      "sha256": "sha256:d52674de1ed2fe562bac51fe9bcb31ba52322970c275b2276d4d05b966987d37"
+    },
+    "selection_evidence_sha256": "sha256:a4a3a2ef8da7db6b43abd5b755f24e3447c35e889b9806def710822a719c45ef",
+    "extractor_sha256": "sha256:06fd6799ba7cfb6a7f161988af6389a0592da5effcf4192639d6590eb46ae5c3",
+    "phases": {
+      "prompt_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 1277070,
+            "cached_input_tokens": 1193088,
+            "output_tokens": 9659,
+            "reasoning_output_tokens": 1036,
+            "total_tokens": 1286729
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 173.995,
+          "wall_clock_seconds": 268.523,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 21,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "source_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 2424467,
+            "cached_input_tokens": 2382592,
+            "output_tokens": 7822,
+            "reasoning_output_tokens": 1175,
+            "total_tokens": 2432289
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 115.915,
+          "wall_clock_seconds": 234.819,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 18,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "sub_prompt_generation": {
+        "status": "not_started",
+        "values": null
+      },
+      "repair": {
+        "status": "not_started",
+        "values": null
+      }
+    },
+    "workflow": {
+      "tokens": {
+        "input_tokens": 3701537,
+        "cached_input_tokens": 3575680,
+        "output_tokens": 17481,
+        "reasoning_output_tokens": 2211,
+        "total_tokens": 3719018
+      },
+      "token_unavailable_reasons": {},
+      "duration_seconds": null,
+      "wall_clock_seconds": 503.342,
+      "timing_unavailable_reason": "Generation phase timing pending or unavailable; see phases",
+      "workflow_turn_count": 2,
+      "tool_call_count": 39,
+      "model_call_count": null,
+      "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+    },
+    "turns": [
+      {
+        "turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+        "turn_number": 1,
+        "started_at": "2026-11-24T08:25:28.943Z",
+        "ended_at": "2026-11-24T08:29:57.466Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 1277070,
+          "cached_input_tokens": 1193088,
+          "output_tokens": 9659,
+          "reasoning_output_tokens": 1036,
+          "total_tokens": 1286729
+        },
+        "tool_call_count": 21,
+        "prefix_bytes": 895271,
+        "prefix_sha256": "sha256:cc725021bd85def0ca2a31353852791fbe42c528952013680b1e0237ca1289d5",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:c955a11a18d0fbba310d8a0bc720b0e4032b9fcab0d5892a223e332ea03a1bdb",
+        "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+        "phase": "prompt_generation",
+        "timing_phase": "prompt_generation",
+        "reason": "Generated and persisted the UC-02 coding prompt draft.",
+        "duration_seconds": 173.995,
+        "wall_clock_seconds": 268.523,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T15:26:36.828+07:00",
+              "epoch_ms": 1795508796829,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-02",
+              "run_id": "UC-02-GPT-5.6-LUNA",
+              "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+              "turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+              "phase": "prompt_generation",
+              "event": "start",
+              "segment_id": "uc02-prompt-generation-20261124-01",
+              "source_revision": "sha256:5dabf6358bbc18528eef888805a5cedddcb93452e79619d1180931c1e4900aa6"
+            },
+            "end": {
+              "at": "2026-11-24T15:29:30.823+07:00",
+              "epoch_ms": 1795508970824,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-02",
+              "run_id": "UC-02-GPT-5.6-LUNA",
+              "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+              "turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+              "phase": "prompt_generation",
+              "event": "end",
+              "segment_id": "uc02-prompt-generation-20261124-01",
+              "source_revision": "sha256:5dabf6358bbc18528eef888805a5cedddcb93452e79619d1180931c1e4900aa6"
+            }
+          }
+        ]
+      },
+      {
+        "turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+        "turn_number": 3,
+        "started_at": "2026-11-24T08:31:31.996Z",
+        "ended_at": "2026-11-24T08:35:26.815Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 2424467,
+          "cached_input_tokens": 2382592,
+          "output_tokens": 7822,
+          "reasoning_output_tokens": 1175,
+          "total_tokens": 2432289
+        },
+        "tool_call_count": 18,
+        "prefix_bytes": 1524623,
+        "prefix_sha256": "sha256:8fcf9370227b36447cbe6b4525332eba6087fb16a19928fad80fb91fd5377edb",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:99f4a5057d047da00f7a488865050c16d99decf467d0d54823f30b066b22ef98",
+        "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+        "phase": "source_generation",
+        "timing_phase": "source_generation",
+        "reason": "Implemented the approved UC-02 prompt under finalsource and captured source-generation timing.",
+        "duration_seconds": 115.915,
+        "wall_clock_seconds": 234.819,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T15:32:57.712+07:00",
+              "epoch_ms": 1795509177713,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-02",
+              "run_id": "UC-02-GPT-5.6-LUNA",
+              "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+              "turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+              "phase": "source_generation",
+              "event": "start",
+              "segment_id": "uc02-source-generation-20261124-01",
+              "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8"
+            },
+            "end": {
+              "at": "2026-11-24T15:34:53.627+07:00",
+              "epoch_ms": 1795509293628,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-02",
+              "run_id": "UC-02-GPT-5.6-LUNA",
+              "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+              "turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+              "phase": "source_generation",
+              "event": "end",
+              "segment_id": "uc02-source-generation-20261124-01",
+              "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8"
+            }
+          }
+        ]
+      }
+    ],
+    "token_phase_breakdown": {
+      "prompt_generation": {
+        "tokens": {
+          "input_tokens": 1277070,
+          "cached_input_tokens": 1193088,
+          "output_tokens": 9659,
+          "reasoning_output_tokens": 1036,
+          "total_tokens": 1286729
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 268.523,
+        "workflow_turn_count": 1,
+        "tool_call_count": 21
+      },
+      "source_generation": {
+        "tokens": {
+          "input_tokens": 2424467,
+          "cached_input_tokens": 2382592,
+          "output_tokens": 7822,
+          "reasoning_output_tokens": 1175,
+          "total_tokens": 2432289
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 234.819,
+        "workflow_turn_count": 1,
+        "tool_call_count": 18
+      }
+    },
+    "excluded_turns": [
+      {
+        "turn_id": "01a20cad-1b71-7841-8683-d96041592fef",
+        "reason": "measurement/report turn"
+      },
+      {
+        "turn_id": "01a20cb2-69c3-7ba3-8df6-ca43c1cff905",
+        "reason": "measurement/report turn"
+      }
+    ],
+    "phase_ledger": {
+      "schema_version": 1,
+      "uc_id": "UC-02",
+      "run_id": "UC-02-GPT-5.6-LUNA",
+      "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+      "phases": {
+        "prompt_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+          "measurement_turn_id": "01a20cad-1b71-7841-8683-d96041592fef"
+        },
+        "source_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+          "measurement_turn_id": "01a20cb2-69c3-7ba3-8df6-ca43c1cff905"
+        }
+      },
+      "segments": [
+        {
+          "start": {
+            "at": "2026-11-24T15:26:36.828+07:00",
+            "epoch_ms": 1795508796829,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-02",
+            "run_id": "UC-02-GPT-5.6-LUNA",
+            "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+            "turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+            "phase": "prompt_generation",
+            "event": "start",
+            "segment_id": "uc02-prompt-generation-20261124-01",
+            "source_revision": "sha256:5dabf6358bbc18528eef888805a5cedddcb93452e79619d1180931c1e4900aa6"
+          },
+          "end": {
+            "at": "2026-11-24T15:29:30.823+07:00",
+            "epoch_ms": 1795508970824,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-02",
+            "run_id": "UC-02-GPT-5.6-LUNA",
+            "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+            "turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+            "phase": "prompt_generation",
+            "event": "end",
+            "segment_id": "uc02-prompt-generation-20261124-01",
+            "source_revision": "sha256:5dabf6358bbc18528eef888805a5cedddcb93452e79619d1180931c1e4900aa6"
+          }
+        },
+        {
+          "start": {
+            "at": "2026-11-24T15:32:57.712+07:00",
+            "epoch_ms": 1795509177713,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-02",
+            "run_id": "UC-02-GPT-5.6-LUNA",
+            "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+            "turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+            "phase": "source_generation",
+            "event": "start",
+            "segment_id": "uc02-source-generation-20261124-01",
+            "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8"
+          },
+          "end": {
+            "at": "2026-11-24T15:34:53.627+07:00",
+            "epoch_ms": 1795509293628,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-02",
+            "run_id": "UC-02-GPT-5.6-LUNA",
+            "session_id": "01a20ca8-efcd-7262-b1c7-1cfab08aaf17",
+            "turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+            "phase": "source_generation",
+            "event": "end",
+            "segment_id": "uc02-source-generation-20261124-01",
+            "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "measurement_turn_id": "01a20cad-1b71-7841-8683-d96041592fef",
+          "action": "close-phase:prompt_generation",
+          "last_turn_id": "01a20ca8-f395-7450-a7e3-5f19acd27cfa",
+          "evidence_sha256": "sha256:40fb171d46fbb01d4edf8389bdcfd4c1de3a3081e366c2b2273ba0824df2cf1b"
+        },
+        {
+          "measurement_turn_id": "01a20cb2-69c3-7ba3-8df6-ca43c1cff905",
+          "action": "close-phase:source_generation",
+          "last_turn_id": "01a20cae-7e61-7d90-a4e0-728e3ba90a43",
+          "evidence_sha256": "sha256:a4a3a2ef8da7db6b43abd5b755f24e3447c35e889b9806def710822a719c45ef"
+        }
+      ],
+      "workflow_status": "open",
+      "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3"
+    }
+  },
+  "repair_authorization": {
+    "approved": false,
+    "turn_id": null
+  },
+  "business_rules": {
+    "baseline": "docs/02-construction/implementation/UC-02/business-rule-baseline.json",
+    "source_revision": "sha256:1da4522d80e2ecf0f764cb4a3ff0a421d7ba461c63dba46754281dc95a6e51af",
+    "ordered_br_ids": [
+      "BR-JS-01",
+      "BR-JS-02",
+      "BR-JS-03",
+      "BR-JS-04",
+      "BR-JS-05",
+      "BR-JS-06",
+      "BR-JS-07",
+      "BR-JS-08",
+      "BR-JS-09",
+      "BR-JS-10",
+      "BR-JS-11",
+      "BR-JS-12",
+      "BR-JS-13",
+      "BR-JS-14",
+      "BR-JS-15",
+      "BR-JS-16",
+      "BR-JS-17",
+      "BR-JS-18",
+      "BR-JS-19"
+    ],
+    "initial": {
+      "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8",
+      "assessed_at": "2026-11-24T15:46:00+07:00",
+      "audit_note": "ENTRY-POINT BLOCKER NOTE: Toàn bộ kết quả Flow (0/3 correct = 0%) và Business Rules (0/19 correct = 0%) bị đánh INCORRECT do ứng dụng bị chặn ngay tại cửa vào (entry-point blocker): (1) Ở FE mặc định http://localhost:8080/, App.tsx:267-269 đọc sessionId/token rỗng từ URL query nên gửi POST /api/v1/sessions//participants -> HTTP 404; đồng thời thiếu giao diện Active Session sau khi join và không gọi GET /state; (2) Ở BE, SessionsController.join (sessions.controller.ts:10-15) không gắn AuthGuard/JWT guard nào để parse Bearer token vào request.user, nên kể cả khi truyền ?sessionId=...&token=... hay gọi trực tiếp http://127.0.0.1:3000, mọi request đều ném Error -> HTTP 500 ngay trước khi chạm được vào SessionsService.join(). Do không thể truy cập/thực thi chức năng Join trên web và API thật (kèm thiếu GET /api/v1/sessions/:sessionId/state nên toàn bộ luồng nghiệp vụ và UI sau khi join đều không đạt/không thể kiểm chứng qua runtime), tất cả các BR dù có code xử lý sẵn bên trong SessionsService.join vẫn bị tính là INCORRECT theo quy tắc runtime audit; đồng thời bản thân SessionsService.join/DTO cũng chứa sẵn các bug logic nội tại ở DEF-UC02-03.",
+      "requirements": [
+        {
+          "br_id": "BR-JS-01",
+          "status": "incorrect",
+          "rationale": "BE SessionsController lacks AuthGuard/JWT strategy (request.user is always undefined -> HTTP 500 on every request, including missing or present Bearer token); FE default / also has no auth token.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02"
+          ]
+        },
+        {
+          "br_id": "BR-JS-02",
+          "status": "incorrect",
+          "rationale": "Blocked at controller HTTP 500 before SessionsService.join session lookup/ENDED check can execute; default FE / sends empty sessionId (POST .../sessions//participants -> 404).",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02"
+          ]
+        },
+        {
+          "br_id": "BR-JS-03",
+          "status": "incorrect",
+          "rationale": "FE sends Idempotency-Key and service checks empty key, but controller throws HTTP 500 at auth context check before reaching SessionsService.join.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-04",
+          "status": "incorrect",
+          "rationale": "FE blocks empty/whitespace name locally, but JoinSessionDto enforces @MaxLength(50) before trimming (rejecting padded names >50 chars whose trimmed length <=50), and BE crashes HTTP 500 before service trim check.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-03"
+          ]
+        },
+        {
+          "br_id": "BR-JS-05",
+          "status": "incorrect",
+          "rationale": "Duplicate-membership check in SessionsService.join is unreachable at runtime because controller crashes with HTTP 500 on every request.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-06",
+          "status": "incorrect",
+          "rationale": "Blocked by controller HTTP 500; additionally sessions.service.ts:41 checks non-viewer count >= 10 before resolving caller role, wrongly blocking new VIEWER joins when 10 stage users exist.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-03"
+          ]
+        },
+        {
+          "br_id": "BR-JS-07",
+          "status": "incorrect",
+          "rationale": "Created participant identity logic in SessionsService.join cannot execute via HTTP/web due to controller HTTP 500 blocker.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-08",
+          "status": "incorrect",
+          "rationale": "Unreachable due to controller HTTP 500; additionally SELECT * returns raw snake_case DB columns (display_name, microphone_enabled) instead of normalized API camelCase fields.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02",
+            "DEF-UC02-03"
+          ]
+        },
+        {
+          "br_id": "BR-JS-09",
+          "status": "incorrect",
+          "rationale": "Exclusive role derivation in SessionsService.join cannot execute due to HTTP 500; FE keeps static ?role query state from UC-01 because GET /state is missing.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02"
+          ]
+        },
+        {
+          "br_id": "BR-JS-10",
+          "status": "incorrect",
+          "rationale": "Effective media enforcement cannot execute or render on active session tile on web because Join fails (404/500) and post-join session UI does not exist.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02"
+          ]
+        },
+        {
+          "br_id": "BR-JS-11",
+          "status": "incorrect",
+          "rationale": "Blocked by controller HTTP 500; additionally sessions.service.ts:54 returns stale pre-UPDATE session object (still LOBBY/null host) instead of re-reading updated LIVE session.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-03"
+          ]
+        },
+        {
+          "br_id": "BR-JS-12",
+          "status": "incorrect",
+          "rationale": "Virtual background validation in service is unreachable due to HTTP 500; FE hardcodes virtualBackgroundId: null.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02"
+          ]
+        },
+        {
+          "br_id": "BR-JS-13",
+          "status": "incorrect",
+          "rationale": "Preference initialization in service is unreachable due to HTTP 500; GET /api/v1/sessions/:sessionId/state is missing on BE and never called by FE.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-02"
+          ]
+        },
+        {
+          "br_id": "BR-JS-14",
+          "status": "incorrect",
+          "rationale": "Uses SERIALIZABLE transaction, but lacks authenticated RequestContext/Guard in controller, causing HTTP 500 on every HTTP invocation.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-15",
+          "status": "incorrect",
+          "rationale": "Blocked by HTTP 500; also payloadHash uses key-order-sensitive JSON.stringify({sessionId,dto}) without identity, and replay returns 201 instead of stored status.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-03"
+          ]
+        },
+        {
+          "br_id": "BR-JS-16",
+          "status": "incorrect",
+          "rationale": "Idempotency receipt persistence in service cannot run via HTTP due to controller HTTP 500 blocker.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-17",
+          "status": "incorrect",
+          "rationale": "No-effects on replay/rejection cannot be verified or executed through HTTP API because every request aborts with controller HTTP 500.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-18",
+          "status": "incorrect",
+          "rationale": "DB unique constraints exist in migration, but HTTP Join endpoint fails at controller 500 so live participant binding cannot execute.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01"
+          ]
+        },
+        {
+          "br_id": "BR-JS-19",
+          "status": "incorrect",
+          "rationale": "Same capacity-check defect as BR-JS-06 at sessions.service.ts:41 (wrongly blocks VIEWER when 10 non-VIEWERs are joined) plus controller HTTP 500.",
+          "caused_by_defect_ids": [
+            "DEF-UC02-01",
+            "DEF-UC02-03"
+          ]
+        }
+      ],
+      "total": 19,
+      "correct": 0,
+      "incorrect": 19,
+      "not_evaluable": 0
+    },
+    "final": {
+      "source_revision": "sha256:1da4522d80e2ecf0f764cb4a3ff0a421d7ba461c63dba46754281dc95a6e51af",
+      "assessed_at": "2026-11-24T16:07:30+07:00",
+      "requirements": [
+        {
+          "br_id": "BR-JS-01",
+          "status": "correct",
+          "rationale": "Verified SessionAuthGuard parses Bearer JWT into request.user; missing/bad token returns 401 and wrong session/principal context returns 403."
+        },
+        {
+          "br_id": "BR-JS-02",
+          "status": "correct",
+          "rationale": "Verified non-existent session returns 404 and ENDED session returns 409 ('This session has ended.') both via API and live browser (?ended=1)."
+        },
+        {
+          "br_id": "BR-JS-03",
+          "status": "correct",
+          "rationale": "Verified missing/blank Idempotency-Key header returns 422 while valid UUID key succeeds 201."
+        },
+        {
+          "br_id": "BR-JS-04",
+          "status": "correct",
+          "rationale": "Verified whitespace-only displayName returns 422, padded 50-char displayName ('  ' + 50 chars + '  ') succeeds 201 after trimming, and FE pre-validates 1..50 trimmed chars."
+        },
+        {
+          "br_id": "BR-JS-05",
+          "status": "correct",
+          "rationale": "Verified duplicate active principal join with new Idempotency-Key is rejected with 409."
+        },
+        {
+          "br_id": "BR-JS-06",
+          "status": "correct",
+          "rationale": "Verified SessionsService checks session total limit (100 VC / 1000 LS) separately from LIVE_STREAM stage limit."
+        },
+        {
+          "br_id": "BR-JS-07",
+          "status": "correct",
+          "rationale": "Verified participant row created with new UUID id, sessionId, principalId, and userId."
+        },
+        {
+          "br_id": "BR-JS-08",
+          "status": "correct",
+          "rationale": "Verified participant persisted with JOINED status, trimmed displayName (e.g. 'Alice Test'), version=1, joinedAt set, leftAt=null, mapped to camelCase."
+        },
+        {
+          "br_id": "BR-JS-09",
+          "status": "correct",
+          "rationale": "Verified designatedHostPrincipalId resolves HOST, LIVE_STREAM non-host resolves VIEWER (?role=VIEWER verified on browser & API), VIDEO_CONFERENCE non-host resolves BROADCASTER."
+        },
+        {
+          "br_id": "BR-JS-10",
+          "status": "correct",
+          "rationale": "Verified VIEWER join forces microphoneEnabled=false & cameraEnabled=false on BE and renders avatar + muted mic badge + disabled media controls in Active Session UI; HOST/BROADCASTER preserves chosen media selections."
+        },
+        {
+          "br_id": "BR-JS-11",
+          "status": "correct",
+          "rationale": "Verified HOST join updates sessions.host_participant_id and sessions.status='LIVE' and re-queries updated session for 201/state responses; VIEWER join before HOST preserves status='LOBBY'."
+        },
+        {
+          "br_id": "BR-JS-12",
+          "status": "correct",
+          "rationale": "Verified unknown/inactive virtualBackgroundId returns 422; null virtualBackgroundId succeeds 201."
+        },
+        {
+          "br_id": "BR-JS-13",
+          "status": "correct",
+          "rationale": "Verified media_preferences and EQUAL_PROMINENCE view_preferences rows created transactionally and returned by both POST /participants and GET /state."
+        },
+        {
+          "br_id": "BR-JS-14",
+          "status": "correct",
+          "rationale": "Verified SERIALIZABLE transaction with SELECT ... FOR UPDATE, SessionAuthGuard identity checks, and atomic commit."
+        },
+        {
+          "br_id": "BR-JS-15",
+          "status": "correct",
+          "rationale": "Verified same Idempotency-Key + identical canonical payload replays 201 response without re-dispatch; same key + different payload returns 409."
+        },
+        {
+          "br_id": "BR-JS-16",
+          "status": "correct",
+          "rationale": "Verified completed dispatch persists 24h idempotency_records and idempotency_responses rows."
+        },
+        {
+          "br_id": "BR-JS-17",
+          "status": "correct",
+          "rationale": "Verified replay and rejection responses leave domain state unchanged without extra participant/version writes."
+        },
+        {
+          "br_id": "BR-JS-18",
+          "status": "correct",
+          "rationale": "Verified participant/session active bindings and unique constraints enforced across DB and service."
+        },
+        {
+          "br_id": "BR-JS-19",
+          "status": "correct",
+          "rationale": "Verified LIVE_STREAM stage limit (<=10 non-VIEWERs) only restricts non-VIEWER joins while allowing VIEWER joins up to 1000."
+        }
+      ],
+      "total": 19,
+      "correct": 19,
+      "incorrect": 0,
+      "not_evaluable": 0
+    }
+  },
+  "defects": [
+    {
+      "defect_id": "DEF-UC02-01",
+      "fingerprint": "sha256:26e0643377054f2adc3419c29b9997b3d9a59b641301b9aa787f0644cc66624d",
+      "stage": "initial",
+      "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8",
+      "category": "auth_and_api",
+      "trigger": "Call POST /api/v1/sessions/:sessionId/participants (with or without Bearer token) or GET /api/v1/sessions/:sessionId/state.",
+      "description": "Entry-point backend blocker: SessionsController imports UseGuards but applies no AuthGuard/JWT strategy anywhere in finalsource/be/src, leaving request.user undefined on every request and throwing HTTP 500 Internal server error at sessions.controller.ts:13 before reaching SessionsService.join. GET /api/v1/sessions/:sessionId/state (API-SESSION-STATE) is completely missing (HTTP 404).",
+      "status": "resolved",
+      "blocks_execution": true,
+      "affected_br_ids": [
+        "BR-JS-01",
+        "BR-JS-02",
+        "BR-JS-03",
+        "BR-JS-04",
+        "BR-JS-05",
+        "BR-JS-06",
+        "BR-JS-07",
+        "BR-JS-08",
+        "BR-JS-09",
+        "BR-JS-10",
+        "BR-JS-11",
+        "BR-JS-12",
+        "BR-JS-13",
+        "BR-JS-14",
+        "BR-JS-15",
+        "BR-JS-16",
+        "BR-JS-17",
+        "BR-JS-18",
+        "BR-JS-19"
+      ],
+      "affected_flow_ids": [
+        "BF-1",
+        "AF-1",
+        "EF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.controller.ts:1-16",
+          "summary": "No AuthGuard attached; throws Error when request.user is undefined; no @Get state handler."
+        },
+        {
+          "kind": "api",
+          "locator": "POST http://127.0.0.1:3000/api/v1/sessions/11111111-1111-4111-8111-111111111111/participants",
+          "summary": "Observed HTTP 500 {\"statusCode\":500,\"message\":\"Internal server error\"} both without auth and with Authorization: Bearer dummy."
+        },
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/11111111-1111-4111-8111-111111111111/state",
+          "summary": "Observed HTTP 404 Cannot GET /api/v1/sessions/.../state."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC02-02",
+      "fingerprint": "sha256:3a7240df896db1ae0e242d5417e7337b23d6886a1d3eaaca45a40f4037b21f73",
+      "stage": "initial",
+      "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8",
+      "category": "flow_and_ui",
+      "trigger": "Open http://localhost:8080/ (or ?sessionId=...&token=...), enter display name, toggle media, and click Join.",
+      "description": "Entry-point frontend blocker & missing post-join UI: App.tsx:267-269 reads sessionId and token solely from URL query parameters defaulting to empty string, causing default Join clicks on / to send POST /api/v1/sessions//participants (HTTP 404). Furthermore, readSessionState (API-SESSION-STATE) in api/sessions.ts:26-28 is never called, and App.tsx:377 only renders a text banner on join rather than the active session / participant tile UI.",
+      "status": "resolved",
+      "blocks_execution": true,
+      "affected_br_ids": [
+        "BR-JS-01",
+        "BR-JS-02",
+        "BR-JS-08",
+        "BR-JS-09",
+        "BR-JS-10",
+        "BR-JS-12",
+        "BR-JS-13"
+      ],
+      "affected_flow_ids": [
+        "BF-1",
+        "AF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "ui",
+          "locator": "http://localhost:8080/ -> click Join (Alice Test)",
+          "summary": "Observed POST http://localhost:3000/api/v1/sessions//participants -> HTTP 404 Cannot POST /api/v1/sessions//participants."
+        },
+        {
+          "kind": "ui",
+          "locator": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/2d1cb51b-7077-46ab-8a54-84ce370bedd0/final_step_25.png",
+          "sha256": "sha256:df235d20da77c37fea04829b0972835c74cc4ae1ec3d519b2330bf6d690493f9",
+          "summary": "Parameterized URL test (?sessionId=...&token=dummy-token) with Bob Test + live camera + muted mic preserves preview context and displays HTTP 500 Internal server error banner on Join."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/fe/src/App.tsx:267-276,377 & finalsource/fe/src/api/sessions.ts:26-28",
+          "summary": "Empty query fallback, unused readSessionState, missing Desktop / Features active session UI."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC02-03",
+      "fingerprint": "sha256:e3e5e5bcca9fdc91ceb2946c618d191eb0b24c9290eb7a6e65518b08bc647b75",
+      "stage": "initial",
+      "source_revision": "sha256:75621408685bbec3c090cb54c6f836bf0e8a6f280c210d424ef8f073b7d96cc8",
+      "category": "business_rule",
+      "trigger": "Inspect SessionsService.join and JoinSessionDto business rule implementation.",
+      "description": "Multiple backend logic defects inside SessionsService.join and JoinSessionDto: (1) returns stale pre-UPDATE session (LOBBY / host_participant_id=null) at sessions.service.ts:54 instead of updated LIVE state (BR-JS-11); (2) blocks VIEWER joins at sessions.service.ts:41 when 10 non-VIEWERs exist (BR-JS-06/BR-JS-19); (3) validates @MaxLength(50) in JoinSessionDto before trimming whitespace (BR-JS-04); (4) returns raw snake_case DB rows from SELECT * and hashes unstable JSON.stringify({sessionId,dto}) (BR-JS-08/BR-JS-13/BR-JS-15).",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [
+        "BR-JS-04",
+        "BR-JS-06",
+        "BR-JS-08",
+        "BR-JS-11",
+        "BR-JS-13",
+        "BR-JS-15",
+        "BR-JS-19"
+      ],
+      "affected_flow_ids": [
+        "BF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:18,29,41,50-54",
+          "summary": "Stale session variable returned after UPDATE; non-viewer capacity check blocks VIEWER; raw SELECT * snake_case rows."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/dto/join-session.dto.ts:4-6",
+          "summary": "@MaxLength(50) applied before .trim()."
+        }
+      ]
+    }
+  ],
+  "repairs": [],
+  "repair_round_limit": 10,
+  "repair_rounds_completed": 0,
+  "repair_status": "not_started",
+  "repair_prompt_directory": null,
+  "all_sub_prompt_count": 0,
+  "manual_estimates_minutes": [
+    {
+      "estimate_id": "average-dev-from-scratch-uc02",
+      "estimate_type": "manual_average_dev_build_from_scratch",
+      "developer_level": "average",
+      "minutes": 340,
+      "range_minutes": [
+        300,
+        390
+      ],
+      "scope": "Average (mid-level) developer builds complete UC-02 (FE pre-join + active session UI ~85-90% Figma parity + BE JWT AuthGuard + POST /participants + GET /state + all 19 Business Rules + Docker runtime verification) from scratch against existing schema.",
+      "ui_work_included": true,
+      "notes": "Reading UC-02 spec, 19 OCL rules, 2 API contracts, and Figma Desktop/Features nodes (~35m); implementing BE SessionAuthGuard, controller, DTO, and module (~40m); writing BE SessionsService.join + getState covering SERIALIZABLE transaction, 24h idempotency replay/conflict, capacity/role/media/preference rules, and camelCase mapping (~85m); building FE pre-join integration + Active Session Desktop UI ~85-90% Figma parity + error recovery (~85m); Docker rebuild and manual E2E verification across BF-1/AF-1/EF-1 and 19 BRs (~35m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    },
+    {
+      "estimate_id": "average-dev-repair-low-cost-llm-uc02",
+      "estimate_type": "manual_average_dev_repair_generated_source",
+      "developer_level": "average",
+      "minutes": 210,
+      "range_minutes": [
+        185,
+        240
+      ],
+      "scope": "Average (mid-level) developer incrementally repairs low-cost LLM UC-02 output by inheriting good parts (UC-01 pre-join UI/WebRTC ~90% Figma, api/sessions.ts client, DB schema, and ~70% of SessionsService.join SQL/transaction skeleton) and fixing/adding only broken and missing parts (AuthGuard, bootstrap entry, GET /state, 4 BE logic/DTO bugs, FE wiring + Active Session UI ~85-90% parity).",
+      "ui_work_included": true,
+      "notes": "Because ~70% of SQL/transaction skeleton and pre-join UI are reused instead of rewriting from scratch, effort drops ~46% (~130m saved): reading specs & auditing LLM code + reproducing 404/500 blockers (~25m); implementing BE SessionAuthGuard + bootstrap + GET /state (~40m); fixing 4 BE logic/DTO bugs (BR-JS-04 trim order, BR-JS-06/19 VIEWER capacity guard, BR-JS-11 post-UPDATE session re-query, BR-JS-08/13/15 camelCase & replay) (~25m); wiring FE credentials/state/idempotency + adding Desktop Active Session UI (~40m); Docker rebuild & manual E2E testing (~20m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    }
+  ],
+  "ui_accuracy_percent": null,
+  "ui_accuracy_status": "researcher_managed",
+  "ui_accuracy_source": "manual",
+  "ui_accuracy_evidence": null,
+  "ui_accuracy_recorded_by": null,
+  "ui_accuracy_recorded_at": null,
+  "flow_accuracy_percent": 100.0,
+  "flow_error_percent": 0.0,
+  "flow_accuracy_status": "scored",
+  "flow_accuracy": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "assessments": [
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "initial-audit-01",
+        "stage": "initial",
+        "status": "scored",
+        "assessed_at": "2026-11-24T15:46:00+07:00",
+        "execution_blocked": true,
+        "execution_blocker_defect_ids": [
+          "DEF-UC02-01",
+          "DEF-UC02-02"
+        ],
+        "audit_note": "ENTRY-POINT BLOCKER NOTE: Toàn bộ kết quả Flow (0/3 correct = 0%) và Business Rules (0/19 correct = 0%) bị đánh INCORRECT do ứng dụng bị chặn ngay tại cửa vào (entry-point blocker): (1) Ở FE mặc định http://localhost:8080/, App.tsx:267-269 đọc sessionId/token rỗng từ URL query nên gửi POST /api/v1/sessions//participants -> HTTP 404; đồng thời thiếu giao diện Active Session sau khi join và không gọi GET /state; (2) Ở BE, SessionsController.join (sessions.controller.ts:10-15) không gắn AuthGuard/JWT guard nào để parse Bearer token vào request.user, nên kể cả khi truyền ?sessionId=...&token=... hay gọi trực tiếp http://127.0.0.1:3000, mọi request đều ném Error -> HTTP 500 ngay trước khi chạm được vào SessionsService.join(). Do không thể truy cập/thực thi chức năng Join trên web và API thật (kèm thiếu GET /api/v1/sessions/:sessionId/state nên toàn bộ luồng nghiệp vụ và UI sau khi join đều không đạt/không thể kiểm chứng qua runtime), tất cả các BR dù có code xử lý sẵn bên trong SessionsService.join vẫn bị tính là INCORRECT theo quy tắc runtime audit; đồng thời bản thân SessionsService.join/DTO cũng chứa sẵn các bug logic nội tại ở DEF-UC02-03.",
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 0,
+          "incorrect": 3,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 100.0,
+        "flow_accuracy_percent": 0.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 0.0,
+        "accuracy_upper_bound_percent": 0.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "incorrect",
+            "caused_by_defect_ids": [
+              "DEF-UC02-01",
+              "DEF-UC02-02",
+              "DEF-UC02-03"
+            ],
+            "rationale": "Default / triggers POST .../sessions//participants (404); parameterized ?sessionId=...&token=... triggers HTTP 500 at BE due to missing AuthGuard. GET /state is missing (404) and active session / participant tile UI does not exist."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "incorrect",
+            "caused_by_defect_ids": [
+              "DEF-UC02-01",
+              "DEF-UC02-02"
+            ],
+            "rationale": "Step 1a preview camera/mic toggles work on browser, but Step 1b (submit updated selections with Join request) fails end-to-end with 404 on / and HTTP 500 on BE."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "incorrect",
+            "caused_by_defect_ids": [
+              "DEF-UC02-01"
+            ],
+            "rationale": "Client Step 3b preserves preview context (name, live video, muted mic badge) and renders alert banner, but System Step 3a fails with unhandled HTTP 500 Internal server error (missing AuthGuard) instead of session rejection semantics (401/404/409/422)."
+          }
+        ]
+      },
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "final-audit-01",
+        "stage": "final",
+        "status": "scored",
+        "assessed_at": "2026-11-24T16:07:30+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 0.0,
+        "flow_accuracy_percent": 100.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 100.0,
+        "accuracy_upper_bound_percent": 100.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "correct",
+            "rationale": "Default http://localhost:8080/ bootstraps valid session/JWT, POST /participants returns 201 (trimmed 'Alice Test', HOST, LIVE), GET /state returns 200, and Active Session UI renders participant tile, live video, toast, and bottom controls."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "rationale": "Pre-join camera/mic toggle selections (camera ON, mic OFF) submit accurately in POST /participants and reflect in Active Session (.tile-mic.muted + live video); VIEWER role enforces effective muted state."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/8f7d8351-882d-4c69-a1ef-730dea804ae6/final_step_10.png",
+              "sha256": "sha256:4984f3750e45d27ffab16170162bb652c4cb2bc4870f03ba2851d27b8a6ca2e9"
+            },
+            "rationale": "Joining an ENDED session (?ended=1) returns HTTP 409 'This session has ended.' displayed in [role='alert'] while preserving Carol Error name, live <video>, and muted mic preview context."
+          }
+        ]
+      }
+    ]
+  },
+  "complexity": {
+    "actors": 0,
+    "main_flow_steps": 0,
+    "alternate_exception_flows": 0,
+    "data_entities": 0,
+    "integrations": 0,
+    "business_rules": 0,
+    "ui_states": 0
+  },
+  "audit_notes": "ENTRY-POINT BLOCKER NOTE: Toàn bộ kết quả Flow (0/3 correct = 0%) và Business Rules (0/19 correct = 0%) bị đánh INCORRECT do ứng dụng bị chặn ngay tại cửa vào (entry-point blocker): (1) Ở FE mặc định http://localhost:8080/, App.tsx:267-269 đọc sessionId/token rỗng từ URL query nên gửi POST /api/v1/sessions//participants -> HTTP 404; đồng thời thiếu giao diện Active Session sau khi join và không gọi GET /state; (2) Ở BE, SessionsController.join (sessions.controller.ts:10-15) không gắn AuthGuard/JWT guard nào để parse Bearer token vào request.user, nên kể cả khi truyền ?sessionId=...&token=... hay gọi trực tiếp http://127.0.0.1:3000, mọi request đều ném Error -> HTTP 500 ngay trước khi chạm được vào SessionsService.join(). Do không thể truy cập/thực thi chức năng Join trên web và API thật (kèm thiếu GET /api/v1/sessions/:sessionId/state nên toàn bộ luồng nghiệp vụ và UI sau khi join đều không đạt/không thể kiểm chứng qua runtime), tất cả các BR dù có code xử lý sẵn bên trong SessionsService.join vẫn bị tính là INCORRECT theo quy tắc runtime audit; đồng thời bản thân SessionsService.join/DTO cũng chứa sẵn các bug logic nội tại ở DEF-UC02-03."
+}

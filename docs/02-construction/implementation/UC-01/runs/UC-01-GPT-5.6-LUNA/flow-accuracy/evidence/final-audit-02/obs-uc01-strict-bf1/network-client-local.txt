@@ -1,0 +1,2 @@
+Post-Cleanup Network Observation: obs-uc01-strict-bf1
+6 static requests (GET /, ?role=VIEWER, index-DuVYTC2f.js, index-gXcGDzOv.css), 0 backend API calls, database_baseline PASS.

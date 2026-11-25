@@ -1,0 +1,8 @@
+Post-Repair Runtime Observation: obs-uc01-post-bf1 (BF-1 & BR-RJPP-01..04,07)
+Entry URL: http://localhost:8080/ (serving index-D6aG-63S.js & index-Bcq_H3yc.css)
+1. Initial load: Rendered 'Get Started', 'You are the first to join', avatar 'K', .tile-mic[data-muted='true'], Go Live disabled, 0 console errors.
+2. 'Open settings' (...): Opened 'Device settings' modal (with Camera & Microphone <select> + 'Done'/'Close settings'), did NOT open 'Allow camera and microphone'. Closed cleanly.
+3. Name validation (BR-RJPP-03): '   ' kept Go Live disabled; 'Alice Test' enabled Go Live and updated avatar to 'AT'.
+4. First 'Go Live': Granted permissions without denied dialog; both Toggle camera & Toggle microphone became .active; .video-tile video.preview-video count = 1 (visible live video stream); .tile-mic data-muted='false'.
+5. Second 'Go Live' while active: 0 dialogs opened; both controls stayed .active; <video> stayed visible (480x360).
+6. 'More options' (...) & '?role=VIEWER' (BR-RJPP-02): Opened role menu (HOST, BROADCASTER, VIEWER, STAGE_PARTICIPANT); selecting VIEWER or loading ?role=VIEWER updated chip to 'Viewer mode — camera and microphone disabled', removed <video>, set .tile-mic data-muted='true', disabled both Toggle camera & Toggle microphone, and clicking Go Live kept both disabled.

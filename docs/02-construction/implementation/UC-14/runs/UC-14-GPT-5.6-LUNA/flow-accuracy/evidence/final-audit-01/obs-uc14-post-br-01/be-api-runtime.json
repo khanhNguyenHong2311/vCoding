@@ -1,0 +1,57 @@
+{
+  "observation_id": "obs-uc14-post-br-01",
+  "captured_at": "2026-11-25T23:23:57+07:00",
+  "sanitized": true,
+  "cases": [
+    {
+      "case": "BR-CSL-01_layout_null",
+      "status": 400
+    },
+    {
+      "case": "BR-CSL-01_pip_null",
+      "status": 400
+    },
+    {
+      "case": "BR-CSL-02_presenter_no_share",
+      "status": 422
+    },
+    {
+      "case": "BR-CSL-03_invalid_panel",
+      "status": 400
+    },
+    {
+      "case": "BR-CSL-04_set_sidebar",
+      "status": 200,
+      "layout": "SIDEBAR"
+    },
+    {
+      "case": "BR-CSL-07_set_chat_panel",
+      "status": 200,
+      "sidePanel": "CHAT"
+    },
+    {
+      "case": "BR-CSL-05_06_enable_pip",
+      "status": 200,
+      "pictureInPicture": true,
+      "sidePanel": null
+    },
+    {
+      "case": "BR-CSL-06_pip_true_with_panel",
+      "status": 200,
+      "pictureInPicture": true,
+      "sidePanel": null
+    },
+    {
+      "case": "BR-CSL-05_07_disable_pip_and_set_settings",
+      "status": 200,
+      "pictureInPicture": false,
+      "sidePanel": "SETTINGS"
+    },
+    {
+      "case": "BR-CSL-07_keep_panel_on_layout_patch",
+      "status": 200,
+      "layout": "EQUAL_PROMINENCE",
+      "sidePanel": "SETTINGS"
+    }
+  ]
+}

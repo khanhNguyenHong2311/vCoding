@@ -1,0 +1,26 @@
+{
+  "captured_at": "2026-11-25T23:23:24+07:00",
+  "compose_version": "5.4.0",
+  "compose_project": "application-baseline",
+  "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+  "services": [
+    {
+      "name": "backend",
+      "container_id": "97dc0c279e5f",
+      "image_id": "sha256:4397a86ffba5570c8edcd6db296163b0174bd9e5c408e6e755e6b0ffb8240030",
+      "state": "healthy"
+    },
+    {
+      "name": "frontend",
+      "container_id": "cdf5faae8208",
+      "image_id": "sha256:636ec90a67907ec66447a9cf0d27f6d3b9fabb6d1f7a6b6b047d4943a9816b79",
+      "state": "running"
+    },
+    {
+      "name": "database",
+      "container_id": "4b912269e351",
+      "image_id": "sha256:1d6b6a8fcee8ff758ff151d017f5203cd06792a0e698f0a593c9dfcb14609cf0",
+      "state": "healthy"
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "run_id": "UC-09-GPT-5.6-LUNA",
+  "coding_prompt": {
+    "path": "docs/02-construction/implementation/UC-09/runs/UC-09-GPT-5.6-LUNA/approved-prompt/UC-09-coding-prompt.md",
+    "sha256": "sha256:946de2262e6c39733ec1d79ec5426768f0e85eb7ca95e2f71ebbb2fba02178b5"
+  },
+  "experiment_configuration": {
+    "configuration_id": "CFG-UC-09-GPT-5.6-LUNA",
+    "comparison_group_id": "CG-100MS-01",
+    "researcher_id": "researcher-khanh",
+    "artifact": "docs/04-experiments/configurations/CFG-UC-09-GPT-5.6-LUNA.json",
+    "checksum": "sha256:2cf0b2e9042795f1760c7bfe56d78f20525d3e6e819b64ec0e3c3de57aed7689",
+    "run_activation": "docs/02-construction/implementation/UC-09/runs/UC-09-GPT-5.6-LUNA/run-activation.json"
+  },
+  "uc_id": "UC-09",
+  "uc_name": "Send a Chat Message",
+  "replicate_index": 1,
+  "run_order": 4,
+  "audit_protocol": "fixed",
+  "generation_model": {
+    "requested_model_id": "gpt-5.6-luna",
+    "requested_reasoning_effort": "low",
+    "effective_model_id": null,
+    "effective_snapshot": null,
+    "codex_client_version": null
+  },
+  "run_status": "draft",
+  "gates": {
+    "current": "repair_decision",
+    "history": [
+      {
+        "gate": "prompt",
+        "outcome": "confirmed",
+        "turn_id": "01a20d14-e345-7b71-844e-354c2cf08911",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-09/runs/UC-09-GPT-5.6-LUNA/approved-prompt/UC-09-coding-prompt.md",
+            "sha256": "sha256:946de2262e6c39733ec1d79ec5426768f0e85eb7ca95e2f71ebbb2fba02178b5"
+          }
+        },
+        "command_action": "prompt-close",
+        "recorded_at": "2026-11-24T10:24:50.138118Z"
+      },
+      {
+        "gate": "source",
+        "outcome": "confirmed",
+        "turn_id": "01a20d1a-fe3c-7b81-ae2d-f188ef3a064a",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-09/runs/UC-09-GPT-5.6-LUNA/approved-prompt/UC-09-coding-prompt.md",
+            "sha256": "sha256:946de2262e6c39733ec1d79ec5426768f0e85eb7ca95e2f71ebbb2fba02178b5"
+          }
+        },
+        "command_action": "source-close",
+        "recorded_at": "2026-11-24T10:30:38.982084Z"
+      }
+    ]
+  },
+  "metrics_schema_version": 4,
+  "metrics": {
+    "schema_version": 4,
+    "provenance_class": "observed_post_run",
+    "timing_method": "system_timestamp_delta",
+    "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+    "token_attribution_method": "semantic_primary_phase_per_turn",
+    "uc_id": "UC-09",
+    "run_id": "UC-09-GPT-5.6-LUNA",
+    "status": "open",
+    "measured_at": "2026-11-24T10:30:38.875176+00:00",
+    "session": {
+      "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+      "file_name": "rollout-2026-11-24T17-19-45-01a20d11-94b2-73e1-b7ca-d73bd0ddc06a.jsonl",
+      "sha256": "sha256:66342e8f866ce829c2ce44934019910f11b31b22614aafac5daec6f25e342a8c"
+    },
+    "selection_evidence_sha256": "sha256:087dbf0cca394cea60408c40007d431942a0d8429fe71f7d5a20d9f9a52e7479",
+    "extractor_sha256": "sha256:06fd6799ba7cfb6a7f161988af6389a0592da5effcf4192639d6590eb46ae5c3",
+    "phases": {
+      "prompt_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 891859,
+            "cached_input_tokens": 810752,
+            "output_tokens": 7351,
+            "reasoning_output_tokens": 888,
+            "total_tokens": 899210
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 115.867,
+          "wall_clock_seconds": 211.748,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 16,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "source_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 3137657,
+            "cached_input_tokens": 3090432,
+            "output_tokens": 9865,
+            "reasoning_output_tokens": 1110,
+            "total_tokens": 3147522
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 151.489,
+          "wall_clock_seconds": 278.053,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 23,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "sub_prompt_generation": {
+        "status": "not_started",
+        "values": null
+      },
+      "repair": {
+        "status": "not_started",
+        "values": null
+      }
+    },
+    "workflow": {
+      "tokens": {
+        "input_tokens": 4029516,
+        "cached_input_tokens": 3901184,
+        "output_tokens": 17216,
+        "reasoning_output_tokens": 1998,
+        "total_tokens": 4046732
+      },
+      "token_unavailable_reasons": {},
+      "duration_seconds": null,
+      "wall_clock_seconds": 489.801,
+      "timing_unavailable_reason": "Generation phase timing pending or unavailable; see phases",
+      "workflow_turn_count": 2,
+      "tool_call_count": 39,
+      "model_call_count": null,
+      "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+    },
+    "turns": [
+      {
+        "turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+        "turn_number": 1,
+        "started_at": "2026-11-24T10:19:46.674Z",
+        "ended_at": "2026-11-24T10:23:18.422Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 891859,
+          "cached_input_tokens": 810752,
+          "output_tokens": 7351,
+          "reasoning_output_tokens": 888,
+          "total_tokens": 899210
+        },
+        "tool_call_count": 16,
+        "prefix_bytes": 871326,
+        "prefix_sha256": "sha256:c72427d7160fdfd69dde486f581a33662512fb35285339c3adaa01e50ba2da06",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:371ed61d12b8cba4239324da9be772476038ebb61029e259bbe005cf973db36d",
+        "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+        "phase": "prompt_generation",
+        "timing_phase": "prompt_generation",
+        "reason": "Generated and validated the UC-09 coding prompt Draft.",
+        "duration_seconds": 115.867,
+        "wall_clock_seconds": 211.748,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T17:20:59.428+07:00",
+              "epoch_ms": 1795515659428,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-09",
+              "run_id": "UC-09-GPT-5.6-LUNA",
+              "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+              "turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+              "phase": "prompt_generation",
+              "event": "start",
+              "segment_id": "UC-09-prompt-generation-20261124T",
+              "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+            },
+            "end": {
+              "at": "2026-11-24T17:22:55.294+07:00",
+              "epoch_ms": 1795515775295,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-09",
+              "run_id": "UC-09-GPT-5.6-LUNA",
+              "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+              "turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+              "phase": "prompt_generation",
+              "event": "end",
+              "segment_id": "UC-09-prompt-generation-20261124T",
+              "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+            }
+          }
+        ]
+      },
+      {
+        "turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+        "turn_number": 3,
+        "started_at": "2026-11-24T10:25:13.212Z",
+        "ended_at": "2026-11-24T10:29:51.265Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 3137657,
+          "cached_input_tokens": 3090432,
+          "output_tokens": 9865,
+          "reasoning_output_tokens": 1110,
+          "total_tokens": 3147522
+        },
+        "tool_call_count": 23,
+        "prefix_bytes": 1605624,
+        "prefix_sha256": "sha256:6032151ab50d97b4f56f7fcbfa7d8cd9a8f20b38238f89c75b410e42f24d0088",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:2a0929d86740d7af6a4e74e443a2e758683b1a8e0125a6608dbc44e837416605",
+        "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+        "phase": "source_generation",
+        "timing_phase": "source_generation",
+        "reason": "Implemented the approved UC-09 coding prompt under finalsource and captured source-generation timing.",
+        "duration_seconds": 151.489,
+        "wall_clock_seconds": 278.053,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T17:26:44.656+07:00",
+              "epoch_ms": 1795516004656,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-09",
+              "run_id": "UC-09-GPT-5.6-LUNA",
+              "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+              "turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+              "phase": "source_generation",
+              "event": "start",
+              "segment_id": "UC-09-source-generation-20261124T",
+              "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+            },
+            "end": {
+              "at": "2026-11-24T17:29:16.144+07:00",
+              "epoch_ms": 1795516156145,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-09",
+              "run_id": "UC-09-GPT-5.6-LUNA",
+              "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+              "turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+              "phase": "source_generation",
+              "event": "end",
+              "segment_id": "UC-09-source-generation-20261124T",
+              "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+            }
+          }
+        ]
+      }
+    ],
+    "token_phase_breakdown": {
+      "prompt_generation": {
+        "tokens": {
+          "input_tokens": 891859,
+          "cached_input_tokens": 810752,
+          "output_tokens": 7351,
+          "reasoning_output_tokens": 888,
+          "total_tokens": 899210
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 211.748,
+        "workflow_turn_count": 1,
+        "tool_call_count": 16
+      },
+      "source_generation": {
+        "tokens": {
+          "input_tokens": 3137657,
+          "cached_input_tokens": 3090432,
+          "output_tokens": 9865,
+          "reasoning_output_tokens": 1110,
+          "total_tokens": 3147522
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 278.053,
+        "workflow_turn_count": 1,
+        "tool_call_count": 23
+      }
+    },
+    "excluded_turns": [
+      {
+        "turn_id": "01a20d14-e345-7b71-844e-354c2cf08911",
+        "reason": "measurement/report turn"
+      },
+      {
+        "turn_id": "01a20d1a-fe3c-7b81-ae2d-f188ef3a064a",
+        "reason": "measurement/report turn"
+      }
+    ],
+    "phase_ledger": {
+      "schema_version": 1,
+      "uc_id": "UC-09",
+      "run_id": "UC-09-GPT-5.6-LUNA",
+      "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+      "phases": {
+        "prompt_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+          "measurement_turn_id": "01a20d14-e345-7b71-844e-354c2cf08911"
+        },
+        "source_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+          "measurement_turn_id": "01a20d1a-fe3c-7b81-ae2d-f188ef3a064a"
+        }
+      },
+      "segments": [
+        {
+          "start": {
+            "at": "2026-11-24T17:20:59.428+07:00",
+            "epoch_ms": 1795515659428,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-09",
+            "run_id": "UC-09-GPT-5.6-LUNA",
+            "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+            "turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+            "phase": "prompt_generation",
+            "event": "start",
+            "segment_id": "UC-09-prompt-generation-20261124T",
+            "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+          },
+          "end": {
+            "at": "2026-11-24T17:22:55.294+07:00",
+            "epoch_ms": 1795515775295,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-09",
+            "run_id": "UC-09-GPT-5.6-LUNA",
+            "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+            "turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+            "phase": "prompt_generation",
+            "event": "end",
+            "segment_id": "UC-09-prompt-generation-20261124T",
+            "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+          }
+        },
+        {
+          "start": {
+            "at": "2026-11-24T17:26:44.656+07:00",
+            "epoch_ms": 1795516004656,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-09",
+            "run_id": "UC-09-GPT-5.6-LUNA",
+            "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+            "turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+            "phase": "source_generation",
+            "event": "start",
+            "segment_id": "UC-09-source-generation-20261124T",
+            "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+          },
+          "end": {
+            "at": "2026-11-24T17:29:16.144+07:00",
+            "epoch_ms": 1795516156145,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-09",
+            "run_id": "UC-09-GPT-5.6-LUNA",
+            "session_id": "01a20d11-94b2-73e1-b7ca-d73bd0ddc06a",
+            "turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+            "phase": "source_generation",
+            "event": "end",
+            "segment_id": "UC-09-source-generation-20261124T",
+            "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "measurement_turn_id": "01a20d14-e345-7b71-844e-354c2cf08911",
+          "action": "close-phase:prompt_generation",
+          "last_turn_id": "01a20d11-975b-7b52-960c-3138899240d3",
+          "evidence_sha256": "sha256:b35e94b8472a1475c64e79682b1e91d15c46dc417a1ae7b8f8204aa80ac5552d"
+        },
+        {
+          "measurement_turn_id": "01a20d1a-fe3c-7b81-ae2d-f188ef3a064a",
+          "action": "close-phase:source_generation",
+          "last_turn_id": "01a20d16-93b8-7592-8882-69f8dffbc3aa",
+          "evidence_sha256": "sha256:087dbf0cca394cea60408c40007d431942a0d8429fe71f7d5a20d9f9a52e7479"
+        }
+      ],
+      "workflow_status": "open",
+      "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3"
+    }
+  },
+  "repair_authorization": {
+    "approved": false,
+    "turn_id": null
+  },
+  "business_rules": {
+    "baseline": "docs/02-construction/implementation/UC-09/business-rule-baseline.json",
+    "source_revision": "sha256:50331e4771544791b713c2ac0475095c62751064214eeaf4ad8a375e384f6de4",
+    "ordered_br_ids": [
+      "BR-SCM-01",
+      "BR-SCM-02",
+      "BR-SCM-03",
+      "BR-SCM-04",
+      "BR-SCM-05",
+      "BR-SCM-06",
+      "BR-SCM-07",
+      "BR-SCM-08",
+      "BR-SCM-09"
+    ],
+    "initial": {
+      "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151",
+      "assessed_at": "2026-11-24T17:37:00+07:00",
+      "audit_note": "UC-09 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ scored 1/3 correct (33.33% flow accuracy, 66.67% flow error): BF-1 failed because POST /api/v1/sessions/:sessionId/chat/messages fails 100% with HTTP 400 Bad Request (\"Unexpected token '\\\"', ... is not valid JSON\") from Express default strict JSON body-parser in finalsource/be/src/main.ts:6 before reaching SessionAuthGuard/SessionsService.createChatMessage (DEF-UC09-01); EF-1 failed because although client renders .chat-error[role='alert'] and preserves input text, step 5a never reaches CollaborationService due to the same Express 400 wire-parser crash; AF-1 passed at desktop 1440x1000 (Close chat hides panel and restores active session layout), though .chat-panel height:790px in index.css:68 overflows <=800px viewports. Business rules (live BE API + DB + UI) scored 2/9 correct (22.22%) and 7/9 incorrect (77.78%): BR-SCM-01..06 all failed due to DEF-UC09-01 blocking every POST /chat/messages request at Express body-parser (400); BR-SCM-07 passed (401/403/200 on listChatMessages); BR-SCM-08 failed (DEF-UC09-02: ?cursor= empty string returns 200 instead of 400 at sessions.service.ts:541); BR-SCM-09 passed (3 DB-seeded messages paginated ascending with pageSize=1).",
+      "requirements": [
+        {
+          "br_id": "BR-SCM-01",
+          "status": "incorrect",
+          "rationale": "Unreachable at runtime: POST /chat/messages fails HTTP 400 in Express JSON strict body parser before reaching SessionAuthGuard or createChatMessage (even unauth/pre-join return 400 instead of 401/403).",
+          "caused_by_defect_ids": [
+            "DEF-UC09-01"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-02",
+          "status": "incorrect",
+          "rationale": "Unreachable at runtime: POST /chat/messages on an ENDED session returns HTTP 400 parser error instead of 409/404 from createChatMessage.",
+          "caused_by_defect_ids": [
+            "DEF-UC09-01"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-03",
+          "status": "incorrect",
+          "rationale": "Unreachable at runtime: missing/blank Idempotency-Key and idempotency replay/conflict all abort at HTTP 400 Express JSON parser before createChatMessage.",
+          "caused_by_defect_ids": [
+            "DEF-UC09-01"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-04",
+          "status": "incorrect",
+          "rationale": "Unreachable at runtime: blank, 1000-char valid, and 1001-char invalid message bodies all fail HTTP 400 Express JSON parser before body validation runs.",
+          "caused_by_defect_ids": [
+            "DEF-UC09-01"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-05",
+          "status": "incorrect",
+          "rationale": "Unreachable at runtime: no chat message row can be created via HTTP API (chat_messages stays empty after valid send attempt).",
+          "caused_by_defect_ids": [
+            "DEF-UC09-01"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-06",
+          "status": "incorrect",
+          "rationale": "Unreachable at runtime: trimmed body, sentAt, and sequence = session.version@pre + 1 cannot be produced via HTTP API (session version stayed 1).",
+          "caused_by_defect_ids": [
+            "DEF-UC09-01"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-07",
+          "status": "correct",
+          "rationale": "Verified live on GET /api/v1/sessions/:sessionId/chat/messages: 401 unauthenticated, 403 pre-join, 403 LEFT participant, and 200 JOINED participant."
+        },
+        {
+          "br_id": "BR-SCM-08",
+          "status": "incorrect",
+          "rationale": "Verified live: pageSize=0/51/1.5 return 400, ENDED returns 404, cursor=bad returns 400, but supplied empty ?cursor= returns HTTP 200 instead of 400 because sessions.service.ts:541 checks truthiness `if (cursor)`.",
+          "caused_by_defect_ids": [
+            "DEF-UC09-02"
+          ]
+        },
+        {
+          "br_id": "BR-SCM-09",
+          "status": "correct",
+          "rationale": "Verified live with 3 DB-seeded chat_messages (sequences 2, 3, 4) and ?pageSize=1: Pages 1..3 all returned HTTP 200 in ascending sequence order (hasNext: true -> true -> null) scoped to sessionId."
+        }
+      ],
+      "total": 9,
+      "correct": 2,
+      "incorrect": 7,
+      "not_evaluable": 0
+    },
+    "final": {
+      "source_revision": "sha256:50331e4771544791b713c2ac0475095c62751064214eeaf4ad8a375e384f6de4",
+      "assessed_at": "2026-11-24T17:54:30+07:00",
+      "requirements": [
+        {
+          "br_id": "BR-SCM-01",
+          "status": "correct",
+          "rationale": "Post-repair verified live on POST /chat/messages: 401 unauthenticated, 403 pre-join, 403 wrong session, 403 LEFT participant, and 201 JOINED participant."
+        },
+        {
+          "br_id": "BR-SCM-02",
+          "status": "correct",
+          "rationale": "Post-repair verified live: POST /chat/messages returns 409 ('This session has ended.') on ENDED session and 201 on active session."
+        },
+        {
+          "br_id": "BR-SCM-03",
+          "status": "correct",
+          "rationale": "Post-repair verified live: missing or blank Idempotency-Key returns 422; same key + same body replays 201 with identical message id; same key + different body returns 409."
+        },
+        {
+          "br_id": "BR-SCM-04",
+          "status": "correct",
+          "rationale": "Post-repair verified live: whitespace-only and 1001-char bodies return 422; non-string JSON body returns 400; 1000-char boundary and padded strings succeed 201."
+        },
+        {
+          "br_id": "BR-SCM-05",
+          "status": "correct",
+          "rationale": "Post-repair verified live: created ChatMessage carries non-null UUID id, matching sessionId, and matching senderParticipantId."
+        },
+        {
+          "br_id": "BR-SCM-06",
+          "status": "correct",
+          "rationale": "Post-repair verified live: padded '  Hello UC09!  ' persisted trimmed as 'Hello UC09!' with ISO sentAt and sequential version (verBefore=2 -> sequence=3 -> next sequence=4)."
+        },
+        {
+          "br_id": "BR-SCM-07",
+          "status": "correct",
+          "rationale": "Post-repair verified live on GET /chat/messages: 401 unauthenticated, 403 pre-join, 403 LEFT participant, and 200 JOINED participant."
+        },
+        {
+          "br_id": "BR-SCM-08",
+          "status": "correct",
+          "rationale": "Post-repair verified live: pageSize=0/51, bad cursor, and supplied empty ?cursor= all return 400; ENDED session returns 404; valid request returns 200."
+        },
+        {
+          "br_id": "BR-SCM-09",
+          "status": "correct",
+          "rationale": "Post-repair verified live with ?pageSize=1 across 2 created messages: Page 1 (seq 3, hasNext=true) and Page 2 (seq 4, nextCursor=null) returned 200 in ascending sequence order scoped to sessionId."
+        }
+      ],
+      "total": 9,
+      "correct": 9,
+      "incorrect": 0,
+      "not_evaluable": 0
+    }
+  },
+  "defects": [
+    {
+      "defect_id": "DEF-UC09-01",
+      "fingerprint": "sha256:a9f728a97076d38dbbc515e8173d7be5188cbd56a1013521b54addcb84b3df86",
+      "stage": "initial",
+      "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151",
+      "category": "technical",
+      "trigger": "Send any chat message from http://localhost:8080/ or call POST /api/v1/sessions/{sessionId}/chat/messages with Content-Type: application/json and a JSON string body (per API-CHAT-MESSAGE-CREATE).",
+      "description": "Endpoint-blocking JSON parser mismatch: API-CHAT-MESSAGE-CREATE specifies Request Body 'body' as a bare JSON string (e.g. \"Hello everyone!\"), and Axios/FE sends the JSON-stringified primitive literal, but NestFactory.create(AppModule) in finalsource/be/src/main.ts:6 uses Express's default strict JSON parser (strict: true, accepting only {} or []). Every POST /chat/messages request fails at HTTP body parsing with HTTP 400 (\"Unexpected token '\\\"', ... is not valid JSON\") before reaching SessionAuthGuard, SessionsController.createChatMessage, or SessionsService.createChatMessage, blocking all 6 sendMessage Business Rules (BR-SCM-01..06), BF-1, and CollaborationService failure semantics in EF-1.",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [
+        "BR-SCM-01",
+        "BR-SCM-02",
+        "BR-SCM-03",
+        "BR-SCM-04",
+        "BR-SCM-05",
+        "BR-SCM-06"
+      ],
+      "affected_flow_ids": [
+        "BF-1",
+        "EF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "ui",
+          "locator": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/b245cbc3-b9ea-4382-bc99-48c31f495b84/final_step_38.png",
+          "sha256": "sha256:ca87d6b9167f0229144ac5d1b108f51ee68ec7f3cd4d38b2c4009a6592f29295",
+          "summary": "Live UI send attempt ('Hello everyone from audit!') triggered POST .../chat/messages -> HTTP 400, showing raw JSON syntax error in .chat-error[role='alert'] while preserving input text."
+        },
+        {
+          "kind": "api",
+          "locator": "POST http://127.0.0.1:3000/api/v1/sessions/<sid>/chat/messages",
+          "summary": "Observed HTTP 400 {\"message\":\"Unexpected token '\\\"', ... is not valid JSON\",\"statusCode\":400} across unauth, pre-join, valid JSON string, 1000-char, 1001-char, blank, replay, and ENDED calls."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/main.ts:6 & finalsource/be/src/modules/sessions/sessions.controller.ts:65-77",
+          "summary": "NestFactory.create(AppModule) leaves Express json strict=true enabled, rejecting primitive JSON string bodies expected by @Body() body: string."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC09-02",
+      "fingerprint": "sha256:ebca6ea94e10a2fc278198307cf878f2633700358269829e5699c18ee71b81e9",
+      "stage": "initial",
+      "source_revision": "sha256:cb42b2a6e3e2347d951f416b036c52da123232413126eab936b6907a7c77b151",
+      "category": "business_rule",
+      "trigger": "Call GET /api/v1/sessions/{sessionId}/chat/messages?cursor= (supplied empty cursor string).",
+      "description": "Paging::validCursor violation in SessionsService.listChatMessages: sessions.service.ts:541 guards cursor verification with `if (cursor)` instead of `if (cursor !== undefined)`, so supplying an empty `?cursor=` string skips HMAC/format validation and returns HTTP 200 instead of HTTP 400 Bad Request.",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [
+        "BR-SCM-08"
+      ],
+      "affected_flow_ids": [],
+      "evidence": [
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/<sid>/chat/messages?cursor=",
+          "summary": "Observed HTTP 200 (expected HTTP 400 Bad Request per Paging::validCursor)."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:541",
+          "summary": "`if (cursor)` treats empty supplied cursor string as absent."
+        }
+      ]
+    }
+  ],
+  "repairs": [],
+  "repair_round_limit": 10,
+  "repair_rounds_completed": 0,
+  "repair_status": "not_started",
+  "repair_prompt_directory": null,
+  "all_sub_prompt_count": 0,
+  "manual_estimates_minutes": [
+    {
+      "estimate_id": "average-dev-from-scratch-uc09",
+      "estimate_type": "manual_average_dev_build_from_scratch",
+      "developer_level": "average",
+      "minutes": 235,
+      "range_minutes": [
+        210,
+        270
+      ],
+      "scope": "Average (mid-level) developer builds complete UC-09 from scratch on top of the active session shell: API-CHAT-MESSAGE-CREATE (JSON string body, SERIALIZABLE tx, 24h idempotency replay/conflict, 1..1000 trim, sequence=version+1) + API-CHAT-MESSAGE-LIST (signed cursor pagination) + FE Chat drawer (~90% Figma parity, history load, compose, close without sending, error notice preserving draft) + Docker verification.",
+      "ui_work_included": true,
+      "notes": "Reading UC-09 spec, 9 OCL BRs, 2 API contracts, and 4 Figma Chat frames (~25m); implementing BE POST/GET chat/messages endpoints, non-strict JSON string body handling, SERIALIZABLE transaction with 24h idempotency and session version increment, and signed cursor pagination (~65m); building FE Chat panel, tabs, recipient badge, message list, compose input/send/enter, failure banner preserving draft, and panel open/close layout to ~90% parity (~55m); Docker rebuild and manual verification across BF-1/AF-1/EF-1 and BR-SCM-01..09 (~30m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    },
+    {
+      "estimate_id": "average-dev-repair-low-cost-llm-uc09",
+      "estimate_type": "manual_average_dev_repair_generated_source",
+      "developer_level": "average",
+      "minutes": 92,
+      "range_minutes": [
+        85,
+        102
+      ],
+      "scope": "Average (mid-level) developer repairs low-cost LLM UC-09 output using selective inheritance: reusing the accepted 90% Chat UI, FE API client, and complete SessionsService.createChatMessage/listChatMessages core logic untouched, and fixing only DEF-UC09-01 (Express strict JSON parser in main.ts) and DEF-UC09-02 (empty ?cursor= check in sessions.service.ts) to reach 100% BR & Flow accuracy.",
+      "ui_work_included": false,
+      "notes": "Following the inherited-repair rule (only fixing broken/missing parts without re-implementing or charging time for valid LLM code/UI, saving ~82% / ~143m): reading UC-09 specs and auditing LLM main.ts/sessions.controller.ts/sessions.service.ts + reproducing POST 400 strict JSON error and ?cursor= empty 200 (~12m); applying minimal fixes app.useBodyParser('json', { strict: false }) in main.ts and cursor !== undefined in sessions.service.ts (~6m); Docker backend rebuild and manual verification across BF-1/AF-1/EF-1 and all 9 BRs including replay/conflict, 1000/1001 boundaries, ENDED 409, and pagination (~14m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    }
+  ],
+  "ui_accuracy_percent": 90.0,
+  "ui_accuracy_status": "researcher_managed",
+  "ui_accuracy_source": "manual",
+  "ui_accuracy_evidence": "Researcher-scored UC-09 UI fidelity at 90% on live Docker UI (Session chat panel, Chat/Participants tabs, empty state, recipient badge, and compose bar accepted).",
+  "ui_accuracy_recorded_by": "researcher-khanh",
+  "ui_accuracy_recorded_at": "2026-11-24T17:48:32+07:00",
+  "flow_accuracy_percent": 100.0,
+  "flow_error_percent": 0.0,
+  "flow_accuracy_status": "scored",
+  "flow_accuracy": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "assessments": [
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "initial-audit-01",
+        "stage": "initial",
+        "status": "scored",
+        "assessed_at": "2026-11-24T17:37:00+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "audit_note": "UC-09 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ scored 1/3 correct (33.33% flow accuracy, 66.67% flow error): BF-1 failed because POST /api/v1/sessions/:sessionId/chat/messages fails 100% with HTTP 400 Bad Request (\"Unexpected token '\\\"', ... is not valid JSON\") from Express default strict JSON body-parser in finalsource/be/src/main.ts:6 before reaching SessionAuthGuard/SessionsService.createChatMessage (DEF-UC09-01); EF-1 failed because although client renders .chat-error[role='alert'] and preserves input text, step 5a never reaches CollaborationService due to the same Express 400 wire-parser crash; AF-1 passed at desktop 1440x1000 (Close chat hides panel and restores active session layout), though .chat-panel height:790px in index.css:68 overflows <=800px viewports. Business rules (live BE API + DB + UI) scored 2/9 correct (22.22%) and 7/9 incorrect (77.78%): BR-SCM-01..06 all failed due to DEF-UC09-01 blocking every POST /chat/messages request at Express body-parser (400); BR-SCM-07 passed (401/403/200 on listChatMessages); BR-SCM-08 failed (DEF-UC09-02: ?cursor= empty string returns 200 instead of 400 at sessions.service.ts:541); BR-SCM-09 passed (3 DB-seeded messages paginated ascending with pageSize=1).",
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 1,
+          "incorrect": 2,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 66.67,
+        "flow_accuracy_percent": 33.33,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 33.33,
+        "accuracy_upper_bound_percent": 33.33,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "incorrect",
+            "caused_by_defect_ids": [
+              "DEF-UC09-01"
+            ],
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/b245cbc3-b9ea-4382-bc99-48c31f495b84/final_step_38.png",
+              "sha256": "sha256:ca87d6b9167f0229144ac5d1b108f51ee68ec7f3cd4d38b2c4009a6592f29295"
+            },
+            "rationale": "Opening Chat sends GET .../chat/messages?pageSize=50 (HTTP 200) and displays 'Start a conversation', but submitting 'Hello everyone from audit!' fails with POST .../chat/messages -> HTTP 400 ('Unexpected token \\'\"\\', \"\"Hello eve\"... is not valid JSON'); no message is created or appended."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/b245cbc3-b9ea-4382-bc99-48c31f495b84/final_step_32.png",
+              "sha256": "sha256:f7b225d07cb46a33908797c7e3012384ccbb58a7ecb195dbe0dee6a9f09428df"
+            },
+            "rationale": "Verified live at 1440x1000 on http://localhost:8080/ ('Host Chat', session e8abf4dd-68e6-489a-a223-5882ee2819e7): with unsent draft in #chat-message, clicking button[aria-label='Close chat'] closes aside[aria-label='Session chat'] (aria-expanded='false') and restores active session layout. Note CSS caveat: .chat-panel height:790px in index.css:68 overflows off-screen on shorter (<800px) panes."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "incorrect",
+            "caused_by_defect_ids": [
+              "DEF-UC09-01"
+            ],
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/b245cbc3-b9ea-4382-bc99-48c31f495b84/final_step_38.png",
+              "sha256": "sha256:ca87d6b9167f0229144ac5d1b108f51ee68ec7f3cd4d38b2c4009a6592f29295"
+            },
+            "rationale": "Client step 5b displays .chat-error[role='alert'] and preserves 'Hello everyone from audit!' in #chat-message, however step 5a fails at Express HTTP 400 strict JSON parser BEFORE reaching CollaborationService (leaking JSON syntax error text and blocking genuine CollaborationService error semantics)."
+          }
+        ]
+      },
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "final-audit-01",
+        "stage": "final",
+        "status": "scored",
+        "assessed_at": "2026-11-24T17:54:30+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 0.0,
+        "flow_accuracy_percent": 100.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 100.0,
+        "accuracy_upper_bound_percent": 100.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/b245cbc3-b9ea-4382-bc99-48c31f495b84/final_step_55.png",
+              "sha256": "sha256:ff777fea4e4045a5ba7a32ff6aeef13ab78f36a3c981993c4dc212e307e5b083"
+            },
+            "rationale": "Post-repair verified live on http://localhost:8080/ ('PostFix ChatHost', session 2a413487-a4c5-48ba-94d1-cb8cc755bc05): opening Chat triggers GET .../chat/messages?pageSize=50 (200), sending 'Hello from post-repair UI!' triggers POST .../chat/messages (201, sequence 2), appends 'You / Hello from post-repair UI!' cleanly, and clears #chat-message."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "rationale": "Post-repair verified live at 1440x1000 ('PostFix ChatHost'): typing 'Draft unsent message' and clicking Close chat closes aside[aria-label='Session chat'] (aria-expanded='false') without sending and restores active session layout cleanly."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/b245cbc3-b9ea-4382-bc99-48c31f495b84/final_step_61.png",
+              "sha256": "sha256:f9c0ec12a807f5e6a80c127a3c203d2a9e9c2b64fba980d8627365656c0e202c"
+            },
+            "rationale": "Post-repair verified authentically without mocks on session 2a413487-a4c5-48ba-94d1-cb8cc755bc05 after marking ENDED in DB: submitting 'Message while ended' received HTTP 409 'This session has ended.', displayed the error in .chat-error[role='alert'], preserved 'Message while ended' in #chat-message, and kept existing history intact."
+          }
+        ]
+      }
+    ]
+  },
+  "complexity": {
+    "actors": 0,
+    "main_flow_steps": 0,
+    "alternate_exception_flows": 0,
+    "data_entities": 0,
+    "integrations": 0,
+    "business_rules": 0,
+    "ui_states": 0
+  },
+  "audit_notes": "UC-09 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ scored 1/3 correct (33.33% flow accuracy, 66.67% flow error): BF-1 failed because POST /api/v1/sessions/:sessionId/chat/messages fails 100% with HTTP 400 Bad Request (\"Unexpected token '\\\"', ... is not valid JSON\") from Express default strict JSON body-parser in finalsource/be/src/main.ts:6 before reaching SessionAuthGuard/SessionsService.createChatMessage (DEF-UC09-01); EF-1 failed because although client renders .chat-error[role='alert'] and preserves input text, step 5a never reaches CollaborationService due to the same Express 400 wire-parser crash; AF-1 passed at desktop 1440x1000 (Close chat hides panel and restores active session layout), though .chat-panel height:790px in index.css:68 overflows <=800px viewports. Business rules (live BE API + DB + UI) scored 2/9 correct (22.22%) and 7/9 incorrect (77.78%): BR-SCM-01..06 all failed due to DEF-UC09-01 blocking every POST /chat/messages request at Express body-parser (400); BR-SCM-07 passed (401/403/200 on listChatMessages); BR-SCM-08 failed (DEF-UC09-02: ?cursor= empty string returns 200 instead of 400 at sessions.service.ts:541); BR-SCM-09 passed (3 DB-seeded messages paginated ascending with pageSize=1)."
+}

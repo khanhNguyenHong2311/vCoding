@@ -1,0 +1,22 @@
+{
+  "uc_id": "UC-08",
+  "run_id": "UC-08-GPT-5.6-LUNA",
+  "turns": [
+    {"turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50", "phase": "prompt_generation", "reason": "Generated and validated the UC-08 coding prompt draft."},
+    {"turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b", "phase": "source_generation", "reason": "Implemented the approved UC-08 backend and frontend source changes."}
+  ],
+  "excluded_turns": [
+    {"turn_id": "01a20ce1-c603-73b3-8de5-36021aa28747", "reason": "measurement/report turn"},
+    {"turn_id": "01a20cec-6f3e-7532-af48-4d3313b296e6", "reason": "measurement/report turn"}
+  ],
+  "workflow_evidence": {
+    "start": {
+      "turn_id": "01a20cde-5496-73e1-acab-8e91ead11e50",
+      "required_terms": ["UC-08"]
+    },
+    "terminal": {
+      "turn_id": "01a20cee-b8da-7f20-a6be-7fdf82628b0b",
+      "required_terms": ["UC-08"]
+    }
+  }
+}

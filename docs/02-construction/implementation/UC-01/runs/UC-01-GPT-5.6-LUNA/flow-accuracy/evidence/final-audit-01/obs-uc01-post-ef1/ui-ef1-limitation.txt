@@ -1,0 +1,2 @@
+Post-Repair Runtime Observation: obs-uc01-post-ef1 (EF-1)
+Limitation: Automated headless Chromium worker auto-grants navigator.mediaDevices.getUserMedia({video:true, audio:true}), so authentic Chrome permission denial on initial grant (EF-1.4a) was not re-triggered on this post-repair revision without browser permission blocking. Prior researcher follow-up followup-uc01-01 verified EF-1, BR-RJPP-05, and BR-RJPP-06 as correct under Chrome Block -> Retry -> Allow.

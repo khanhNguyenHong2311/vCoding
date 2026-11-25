@@ -1,0 +1,12 @@
+Runtime Observation: obs-uc01-bf1 (BF-1)
+Entry URL: http://localhost:8080/
+1. Initial load: Heading 'Get Started', chip 'You are the first to join', avatar 'K', unmuted .tile-mic, 'Toggle camera', 'Toggle microphone', 'Open settings', 'More options', input 'Enter name' (maxLength=50), disabled 'Go Live'. Zero role selector or VIEWER option rendered anywhere on page.
+2. Name validation (BR-RJPP-03):
+   - Whitespace '   ': Go Live remained disabled.
+   - 55-char input: truncated to 50 chars by maxLength=50; Go Live enabled.
+   - Clearing input: Go Live returned to disabled.
+   - Valid name 'Alice Test': avatar updated to 'AT'; Go Live enabled.
+3. Pre-permission clicks: Clicking 'Toggle camera' and 'Toggle microphone' before 'Go Live' produced no state/DOM change (.active absent; no getUserMedia invoked).
+4. First 'Go Live' click: Chromium headless auto-granted getUserMedia({video: true, audio: true}); both 'Toggle camera' and 'Toggle microphone' turned active (blue). However, DOM videoCount remained 0 and audioCount remained 0; .video-tile continued rendering only static 'AT' avatar + static mic icon (see obs-uc01-bf1/final_step_18.png).
+5. Second 'Go Live' click while active: Page triggered getUserMedia({video: false, audio: false}), caught rejection, deactivated both buttons, and opened 'Allow camera and microphone' dialog ('Permission was denied. Allow access in your browser settings, then retry.').
+6. 'Open settings' click: Clicking '...' ('Open settings') directly opened the 'Allow camera and microphone' permission-denied dialog instead of device settings. 'More options' did nothing.

@@ -1,0 +1,24 @@
+{
+  "capture_schema_version": 2,
+  "dataset_version": "100ms-2026-11-24-002",
+  "file_key": "lCvn1rB7IdRchqAuEatJJp",
+  "node_id": "6007:87241",
+  "natural_width": 1512,
+  "natural_height": 982,
+  "context_kind": "mcp-design-context-and-download-assets",
+  "screenshot_method": "mcp-get-design-context-inline",
+  "export_method": "mcp-download-assets-export",
+  "captured_at": "2026-11-24T06:04:18Z",
+  "truncation": {
+    "rawImagesTruncated": false,
+    "svgAssetsTruncated": true
+  },
+  "status": "complete",
+  "frame_name": "Notification - Multiple Raise Hand",
+  "node_type": "FRAME",
+  "page_id": "6007:86770",
+  "page_name": "-> Desktop / Features",
+  "screenshot_node_id": "6007:87241",
+  "required_download_failures": 0,
+  "truncation_handled": true
+}

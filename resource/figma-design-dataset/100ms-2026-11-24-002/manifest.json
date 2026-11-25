@@ -1,0 +1,2514 @@
+{
+  "dataset_id": "100ms-2026-11-24-002",
+  "dataset_version": "100ms-2026-11-24-002",
+  "project_id": "100ms-video-conferencing",
+  "created_at": "2026-11-24T06:23:19.433828+00:00",
+  "derived_from_dataset": "100ms-2026-10-02-001",
+  "overall_status": "complete",
+  "frozen": true,
+  "scope": "desktop-uc-sufficient-v2",
+  "platforms": [
+    "desktop"
+  ],
+  "excluded_platforms": [
+    "mobile"
+  ],
+  "coverage_path": "uc-design-coverage.json",
+  "mapping_authority_path": "docs/00-context/FIGMA-LINK-REVIEW.md",
+  "mapping_authority_sha256": "sha256:3682554d2e6fd9db134b8a27513d4dcaceb0205405287818bced213824a638b8",
+  "complete_nodes": 82,
+  "pending_nodes": 0,
+  "payload_nodes": 82,
+  "export_policy": "Live Figma MCP capture (get_design_context + download_assets) with screenshot.png and export.png per scoped node.",
+  "blocker": null,
+  "use_cases": {
+    "UC-001": {
+      "node_id": "6007:51246",
+      "required_node_ids": [
+        "6007:51246",
+        "6007:51266",
+        "6007:51296",
+        "6007:51317",
+        "6066:89729",
+        "6066:89749",
+        "6066:89779"
+      ],
+      "supplementary_node_ids": [
+        "6007:51266",
+        "6007:51296",
+        "6007:51317",
+        "6066:89729",
+        "6066:89749",
+        "6066:89779"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md",
+      "source_uc_sha256": "sha256:f1af557b4f5cd918ef663a755f0327270a59ed6601b71d0573b7e02af6383910",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-002": {
+      "node_id": "6007:57830",
+      "required_node_ids": [
+        "6007:57830",
+        "6007:57987",
+        "6007:57867",
+        "6007:87174"
+      ],
+      "supplementary_node_ids": [
+        "6007:57987",
+        "6007:57867",
+        "6007:87174"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-02-join-a-session.md",
+      "source_uc_sha256": "sha256:00d409b5786d9656f81eac908aa764e9d058dfedf9693c4d4c0d7f00e42eb14f",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-003": {
+      "node_id": "6007:87452",
+      "required_node_ids": [
+        "6007:87452",
+        "6007:51102",
+        "6007:87457",
+        "6007:87462",
+        "6007:87294"
+      ],
+      "supplementary_node_ids": [
+        "6007:51102",
+        "6007:87457",
+        "6007:87462",
+        "6007:87294"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-03-start-a-live-stream.md",
+      "source_uc_sha256": "sha256:4b78773498363d2b01e917f8cf961a60dab24d125e80bba989954bff7f02a251",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-004": {
+      "node_id": "6007:87446",
+      "required_node_ids": [
+        "6007:87446",
+        "6007:87130"
+      ],
+      "supplementary_node_ids": [
+        "6007:87130"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-04-stop-a-live-stream.md",
+      "source_uc_sha256": "sha256:1b56c8e4d4bf2a18921ff15ea42c6fb2d516441dd46f7149b07adee090b9f2b2",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-005": {
+      "node_id": "6007:87420",
+      "required_node_ids": [
+        "6007:87420",
+        "6007:51398",
+        "6007:87410",
+        "6007:87425",
+        "6007:87430"
+      ],
+      "supplementary_node_ids": [
+        "6007:51398",
+        "6007:87410",
+        "6007:87425",
+        "6007:87430"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-05-watch-a-live-stream.md",
+      "source_uc_sha256": "sha256:aa148d8f48e7c30417d6d059683bb496d080804aba97c6b76eaddb3d07f5cb7c",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-006": {
+      "node_id": "6007:87266",
+      "required_node_ids": [
+        "6007:87266",
+        "6007:87261",
+        "6007:87286"
+      ],
+      "supplementary_node_ids": [
+        "6007:87261",
+        "6007:87286"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-06-request-stage-access.md",
+      "source_uc_sha256": "sha256:2bbd27ee272ee476eb7860cacb26a76a92f4599acb4c6c6ec5376f85c764ff19",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-007": {
+      "node_id": "6007:87235",
+      "required_node_ids": [
+        "6007:87235",
+        "6007:87241",
+        "6007:87247",
+        "6007:87253"
+      ],
+      "supplementary_node_ids": [
+        "6007:87241",
+        "6007:87247",
+        "6007:87253"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-07-respond-to-a-stage-request.md",
+      "source_uc_sha256": "sha256:ba203aab674e75e20455aaf241ed56beaf783efe59aba9058995598aa78cacc3",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-008": {
+      "node_id": "6007:58204",
+      "required_node_ids": [
+        "6007:58204",
+        "6007:58211",
+        "6007:58218",
+        "6007:58225"
+      ],
+      "supplementary_node_ids": [
+        "6007:58211",
+        "6007:58218",
+        "6007:58225"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-08-view-session-participants.md",
+      "source_uc_sha256": "sha256:f359a802430f88c7f0c739d5d59298df737e74febe6f9a3debd753442bdabfb1",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-009": {
+      "node_id": "6007:58181",
+      "required_node_ids": [
+        "6007:58181",
+        "6007:58174",
+        "6007:58188",
+        "6007:58195"
+      ],
+      "supplementary_node_ids": [
+        "6007:58174",
+        "6007:58188",
+        "6007:58195"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-09-send-a-chat-message.md",
+      "source_uc_sha256": "sha256:e5dcf5f8a97681a622b6138038e1c25f35ce294bcac520d50c9cb609bf5ee066",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-010": {
+      "node_id": "6007:58047",
+      "required_node_ids": [
+        "6007:58047",
+        "6007:58041",
+        "6045:42131"
+      ],
+      "supplementary_node_ids": [
+        "6007:58041",
+        "6045:42131"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-10-send-an-emoji-reaction.md",
+      "source_uc_sha256": "sha256:07156e4b1ccfd9abd5141daf599a58b12103382b3e7afb63ee6f5da758a5fd06",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-011": {
+      "node_id": "6007:58057",
+      "required_node_ids": [
+        "6007:58057",
+        "6007:58063",
+        "6007:58070",
+        "6007:87336",
+        "6007:87343",
+        "6007:77993"
+      ],
+      "supplementary_node_ids": [
+        "6007:58063",
+        "6007:58070",
+        "6007:87336",
+        "6007:87343",
+        "6007:77993"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-11-share-presentation-content.md",
+      "source_uc_sha256": "sha256:7a9e5e0ceb45686da75a5436be0ba67e906f7ea6094a5a5ba38b92c49387afbc",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-012": {
+      "node_id": "6007:51133",
+      "required_node_ids": [
+        "6007:51133",
+        "6007:51161",
+        "6066:89800"
+      ],
+      "supplementary_node_ids": [
+        "6007:51161",
+        "6066:89800"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-12-configure-audio-and-video-devices.md",
+      "source_uc_sha256": "sha256:24ed6409c1f75c6003e3d05d5cf211e21bc512f710fd114dd221432f08a0d13b",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-013": {
+      "node_id": "6026:1184330",
+      "required_node_ids": [
+        "6026:1184330",
+        "6026:1184356"
+      ],
+      "supplementary_node_ids": [
+        "6026:1184356"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-13-select-a-virtual-background.md",
+      "source_uc_sha256": "sha256:9d4cfa53d97290773429310abb42e8a81fc62f6740fd60eb7e528326caf81dfc",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-014": {
+      "node_id": "6007:96237",
+      "required_node_ids": [
+        "6007:96237",
+        "6007:96344",
+        "6007:96540",
+        "6007:96324",
+        "6007:87353",
+        "6007:87359",
+        "6007:77668",
+        "6007:77774",
+        "6007:77874",
+        "6007:78001",
+        "6007:58080"
+      ],
+      "supplementary_node_ids": [
+        "6007:96344",
+        "6007:96540",
+        "6007:96324",
+        "6007:87353",
+        "6007:87359",
+        "6007:77668",
+        "6007:77774",
+        "6007:77874",
+        "6007:78001",
+        "6007:58080"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-14-change-session-layout.md",
+      "source_uc_sha256": "sha256:82ee190347e00edef052cbec0a6546a7752b29f1b3c0ed779a0cb1214ccdc48a",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-015": {
+      "node_id": "6007:57911",
+      "required_node_ids": [
+        "6007:57911",
+        "6007:57904",
+        "6007:58234",
+        "6073:21769"
+      ],
+      "supplementary_node_ids": [
+        "6007:57904",
+        "6007:58234",
+        "6073:21769"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-15-pin-or-spotlight-a-participant.md",
+      "source_uc_sha256": "sha256:00fe1482b3858aaa5dc82845b63cb35dfc7a075234cca92cfe7540e09b32fdc7",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-016": {
+      "node_id": "6007:57969",
+      "required_node_ids": [
+        "6007:57969",
+        "6007:57964",
+        "6007:57974",
+        "6007:57979"
+      ],
+      "supplementary_node_ids": [
+        "6007:57964",
+        "6007:57974",
+        "6007:57979"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-16-control-session-recording.md",
+      "source_uc_sha256": "sha256:2b1c145baa029e28df6f86d338f8e295eeafb8ebdc770a6d033314d9dfb2b226",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-017": {
+      "node_id": "6007:58149",
+      "required_node_ids": [
+        "6007:58149",
+        "6007:58163",
+        "6007:87165",
+        "6007:87163"
+      ],
+      "supplementary_node_ids": [
+        "6007:58163",
+        "6007:87165",
+        "6007:87163"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-17-leave-a-session.md",
+      "source_uc_sha256": "sha256:185d0646d5b90b48cd48e3c95f4de3b2ca1f3888c1131e932747097b170c8dc3",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    },
+    "UC-018": {
+      "node_id": "6007:58165",
+      "required_node_ids": [
+        "6007:58165",
+        "6007:58147",
+        "6007:87132",
+        "6007:87130"
+      ],
+      "supplementary_node_ids": [
+        "6007:58147",
+        "6007:87132",
+        "6007:87130"
+      ],
+      "status": "complete",
+      "platforms": [
+        "desktop"
+      ],
+      "excluded_platforms": [
+        "mobile"
+      ],
+      "source_uc": "docs/01-inception/use-cases/uc-18-end-a-session-for-everyone.md",
+      "source_uc_sha256": "sha256:06f9af2fb19290f47fd76e95592553455dc480d2e4eb9c8fbcfbdbb2651cc5d2",
+      "design_limitations": [
+        "No dedicated Figma screen is asserted for every server/device failure, cancellation or receipt state. Implement behavior/message semantics from this frozen UC/API using the captured controls and feedback styles.",
+        "Desktop only by researcher instruction; mobile UI references in the frozen UC are outside this dataset scope. This dataset does not establish mobile design readiness.",
+        "Representative desktop peer-count layouts preserve selected modes; redundant count variants are outside mandatory capture."
+      ]
+    }
+  },
+  "nodes": {
+    "6007:51102": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Details Filled",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51102",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51133": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Device Settings",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51133",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51161": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Notifications",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51161",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51246": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "A/V Muted",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51246",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51266": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Permission Denied Dialog",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51266",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51296": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Permission",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51296",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51317": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51317",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51341": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Details Filled",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51341",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51391": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Starting",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51391",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51398": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Live Preview",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51398",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:51418": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Details Filled",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-51418",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57904": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Remote Tile: Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57904",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57911": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Remote Tile: Spotlighted",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57911",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57964": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Default",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57964",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57969": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Recording",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57969",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57974": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Starting",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57974",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57979": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Stop Recording",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57979",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58041": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "1 peer",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58041",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58047": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Reactions",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58047",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58057": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Share Screen Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58057",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58063": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Share PDF",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58063",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58070": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Share Screen",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58070",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58080": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "PiP - Default",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58080",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58147": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Ended",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58147",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": false
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58149": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Dialog",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58149",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58163": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Left",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58163",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": false
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58165": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Dialog",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58165",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58174": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Empty",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58174",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58181": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Messages & Pinned",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58181",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58188": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "New Messages",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58188",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58195": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Send to List",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58195",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58204": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Default",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58204",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58211": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Participant Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58211",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58218": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Group Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58218",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58225": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Large Scale",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58225",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": true,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:58234": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "2 peers",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-58234",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:77668": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "2 Peers",
+      "node_type": "FRAME",
+      "page_id": "6007:77656",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-77668",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:77774": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "2 Peers",
+      "node_type": "FRAME",
+      "page_id": "6007:77656",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-77774",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:77874": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "2 Peers",
+      "node_type": "FRAME",
+      "page_id": "6007:77656",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-77874",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:77993": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Single Screenshare",
+      "node_type": "FRAME",
+      "page_id": "6007:77656",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-77993",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:78001": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Screenshare without Chat",
+      "node_type": "FRAME",
+      "page_id": "6007:77656",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-78001",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87130": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Ended",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87130",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": false
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87132": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Dialog",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87132",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87163": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Left",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87163",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": false
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87165": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Dialog",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87165",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87235": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Notification",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87235",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87241": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Notification - Multiple Raise Hand",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87241",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87247": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Joined",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87247",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87253": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Participant Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87253",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87261": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Notification",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87261",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87266": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Join",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87266",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87286": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Joined",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87286",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87294": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Session Menu",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87294",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87336": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Share PDF",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87336",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87343": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Share Screen",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87343",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87353": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "PiP - Default",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87353",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87359": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "PiP - Hover",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87359",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87410": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Empty Session",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87410",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87420": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Playing",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87420",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87425": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Paused",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87425",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87430": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Paused",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87430",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87446": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "End Dialog",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87446",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87452": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Go Live",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87452",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87457": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Live",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87457",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87462": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Starting",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87462",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:96237": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "1 peer",
+      "node_type": "FRAME",
+      "page_id": "6007:96234",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-96237",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:96324": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "9 Peers+",
+      "node_type": "FRAME",
+      "page_id": "6007:96234",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-96324",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:96344": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "1 peer",
+      "node_type": "FRAME",
+      "page_id": "6007:96234",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-96344",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:96540": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "1 peer",
+      "node_type": "FRAME",
+      "page_id": "6007:96234",
+      "page_name": "-> Desktop / Layouts",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-96540",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6026:1184330": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Preview",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6026-1184330",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6026:1184356": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Preview",
+      "node_type": "FRAME",
+      "page_id": "6007:49584",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6026-1184356",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6045:42131": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Emoji Reactions",
+      "node_type": "FRAME",
+      "page_id": "6012:273081",
+      "page_name": "Modal/Emoji Reactions",
+      "status": "complete",
+      "snapshot_dir": "nodes/6045-42131",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": false
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6066:89729": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "A/V Muted",
+      "node_type": "FRAME",
+      "page_id": "6066:89727",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6066-89729",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6066:89749": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Permission Denied Dialog",
+      "node_type": "FRAME",
+      "page_id": "6066:89727",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6066-89749",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6066:89779": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Permission",
+      "node_type": "FRAME",
+      "page_id": "6066:89727",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6066-89779",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6066:89800": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Menu",
+      "node_type": "FRAME",
+      "page_id": "6066:89727",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6066-89800",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6066:89824": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Details Filled",
+      "node_type": "FRAME",
+      "page_id": "6066:89727",
+      "page_name": "-> Desktop / Preview",
+      "status": "complete",
+      "snapshot_dir": "nodes/6066-89824",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6073:21769": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Tile Menu",
+      "node_type": "COMPONENT_SET",
+      "page_id": "6073:15912",
+      "page_name": "Panel/Tile Menu",
+      "status": "complete",
+      "snapshot_dir": "nodes/6073-21769",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57830": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "On Hover",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57830",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57987": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "Join",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57987",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:57867": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "No Video State",
+      "node_type": "FRAME",
+      "page_id": "6007:55138",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-57867",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    },
+    "6007:87174": {
+      "file_key": "lCvn1rB7IdRchqAuEatJJp",
+      "frame_name": "On Hover",
+      "node_type": "FRAME",
+      "page_id": "6007:86770",
+      "page_name": "-> Desktop / Features",
+      "status": "complete",
+      "snapshot_dir": "nodes/6007-87174",
+      "missing_reasons": [],
+      "context_kind": "mcp-design-context-and-download-assets",
+      "truncation": {
+        "rawImagesTruncated": false,
+        "svgAssetsTruncated": true
+      },
+      "truncation_handled": true,
+      "captured_files": [
+        "asset-map.json",
+        "assets/index.json",
+        "design-context.md",
+        "export.png",
+        "metadata.json",
+        "screenshot.png"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "artifact_type": "flow-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-14",
+  "use_case_path": "docs/01-inception/use-cases/uc-14-change-session-layout.md",
+  "use_case_sha256": "sha256:82ee190347e00edef052cbec0a6546a7752b29f1b3c0ed779a0cb1214ccdc48a",
+  "ordered_flow_ids": [
+    "BF-1",
+    "AF-1",
+    "AF-2",
+    "EF-1"
+  ],
+  "frozen_at": "2026-11-25T22:39:00+07:00"
+}

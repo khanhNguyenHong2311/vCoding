@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "uc_id": "UC-03",
+  "run_id": "UC-03-GPT-5.6-LUNA",
+  "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+  "phases": {
+    "prompt_generation": {
+      "status": "closed",
+      "first_turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+      "measurement_turn_id": "01a20d51-ebf5-79e0-8a36-caf979d8022b"
+    },
+    "source_generation": {
+      "status": "closed",
+      "first_turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+      "measurement_turn_id": "01a20d59-3787-7b41-9e01-acbacbe2c173"
+    }
+  },
+  "segments": [
+    {
+      "start": {
+        "at": "2026-11-24T18:25:55.224+07:00",
+        "epoch_ms": 1795519555225,
+        "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+        "uc_id": "UC-03",
+        "run_id": "UC-03-GPT-5.6-LUNA",
+        "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+        "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+        "phase": "prompt_generation",
+        "event": "start",
+        "segment_id": "prompt-generation-uc03-20261124-01",
+        "source_revision": "sha256:21ac81c9cd491ed3235f0eeb9b0d6a55b5e8cce4711afd6f6734361ff94cb8d5"
+      },
+      "end": {
+        "at": "2026-11-24T18:28:14.657+07:00",
+        "epoch_ms": 1795519694657,
+        "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+        "uc_id": "UC-03",
+        "run_id": "UC-03-GPT-5.6-LUNA",
+        "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+        "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+        "phase": "prompt_generation",
+        "event": "end",
+        "segment_id": "prompt-generation-uc03-20261124-01",
+        "source_revision": "sha256:21ac81c9cd491ed3235f0eeb9b0d6a55b5e8cce4711afd6f6734361ff94cb8d5"
+      }
+    },
+    {
+      "start": {
+        "at": "2026-11-24T18:33:13.960+07:00",
+        "epoch_ms": 1795519993961,
+        "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+        "uc_id": "UC-03",
+        "run_id": "UC-03-GPT-5.6-LUNA",
+        "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+        "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+        "phase": "source_generation",
+        "event": "start",
+        "segment_id": "source-generation-uc03-20261124-01",
+        "source_revision": "sha256:9512ed3add1048f4ec2a8adc642ff7531414b4f487d22ca7f51e82ed7be578b0"
+      },
+      "end": {
+        "at": "2026-11-24T18:35:23.799+07:00",
+        "epoch_ms": 1795520123800,
+        "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+        "uc_id": "UC-03",
+        "run_id": "UC-03-GPT-5.6-LUNA",
+        "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+        "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+        "phase": "source_generation",
+        "event": "end",
+        "segment_id": "source-generation-uc03-20261124-01",
+        "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "measurement_turn_id": "01a20d51-ebf5-79e0-8a36-caf979d8022b",
+      "action": "close-phase:prompt_generation",
+      "last_turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+      "evidence_sha256": "sha256:c52d72ed3914529033577265436986975190c2e01bfe413bd1ce030e0d1186f2"
+    },
+    {
+      "measurement_turn_id": "01a20d59-3787-7b41-9e01-acbacbe2c173",
+      "action": "close-phase:source_generation",
+      "last_turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+      "evidence_sha256": "sha256:0b96be82d1f55a908d544d3c884264b3e51448018c5167107b7317bc700a50f8"
+    }
+  ],
+  "workflow_status": "open",
+  "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3"
+}

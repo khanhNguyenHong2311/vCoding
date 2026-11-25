@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Generation Metrics"
+  short_description: "Audit the active run"
+  default_prompt: "Use $audit-generation-metrics for the active run and follow only that skill's audit contract."

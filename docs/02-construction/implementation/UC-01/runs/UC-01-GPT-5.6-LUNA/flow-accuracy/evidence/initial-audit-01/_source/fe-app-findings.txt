@@ -1,0 +1,16 @@
+Sanitized Source Findings (source_revision: sha256:e3917a3de5654cc63353e2de58e3705258e14739abc9b3e048a5d672865f8515)
+
+1. finalsource/fe/src/App.tsx
+- L37-46: initialState hardcodes participantKey: 'local-preview', cameraAvailable: true, microphoneAvailable: true, cameraPermission: 'UNKNOWN', microphonePermission: 'UNKNOWN'.
+- L50: const [role] = useState<ParticipantRole>('HOST'); -> Role is hardcoded to 'HOST'. Zero UI control, URL param, or setter allows entering VIEWER role (making L74 and L106 VIEWER guards unreachable to users).
+- L61-66: updateName sets isReadyToJoin = trimmed.length > 0 && trimmed.length <= 50.
+- L68-103: requestPermissions computes requestCamera = preview.cameraAvailable && !preview.cameraEnabled and requestMicrophone = preview.microphoneAvailable && !preview.microphoneEnabled.
+  - L81: Calls navigator.mediaDevices.getUserMedia({ video: requestCamera, audio: requestMicrophone }). When both are already enabled (cameraEnabled: true, microphoneEnabled: true), clicking 'Go Live' or 'Retry' sends { video: false, audio: false }, throwing TypeError and entering catch (L91-99), falsely resetting active devices to false and opening dialog.
+  - L82: stream.getTracks().forEach((track) => track.stop()); immediately stops every acquired media track without attaching any MediaStream to a <video> element.
+- L105-110: toggle(kind) only toggles if permission === 'GRANTED'; pre-grant clicks are silent no-ops.
+- L124-127: .video-tile renders only static <div className="avatar">{initials}</div> and <div className="tile-mic"><Icon name="mic" /></div>. Zero <video> or <audio> elements exist, and .tile-mic never renders a muted badge or slashed icon when microphoneEnabled is false.
+- L136: <button className="icon-button" onClick={() => setDialog(true)} aria-label="Open settings"> erroneously opens the Permission Denied dialog instead of settings.
+- L145-148: 'Go Live' button disabled when !preview.isReadyToJoin (no standalone permission trigger without name).
+
+2. finalsource/be/src/app.module.ts
+- L1-9: Imports only DatabaseModule and HealthController. Zero UC-01 preview/participant mutation endpoints or generated tables exist.

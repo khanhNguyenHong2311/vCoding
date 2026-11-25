@@ -1,0 +1,585 @@
+{
+  "assets": [
+    {
+      "identifier": "0eb63.svg",
+      "url_sha256": "27b8f8396b7ce635df05f7c4c1b7ade5b0aef555eea71831d27fe96105d9556d",
+      "local_path": "../../assets/ca0d9f4c4b19c9bbd06990fb433756944bb7dfd19353f3bfc5deb2741b67fa99.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 3368,
+      "sha256": "sha256:ca0d9f4c4b19c9bbd06990fb433756944bb7dfd19353f3bfc5deb2741b67fa99",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "1760e.svg",
+      "url_sha256": "5c313c03dc92f2fd3d3704d1d23d210d9e141ee549222e700c968c1c3230923a",
+      "local_path": "../../assets/361b2362fedca038aa04d3d7c8a2e21897f4b89856425d8649b4690d7769ddea.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 913,
+      "sha256": "sha256:361b2362fedca038aa04d3d7c8a2e21897f4b89856425d8649b4690d7769ddea",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "1dadf.svg",
+      "url_sha256": "5523da2eac8d0805bd32e6d06d332c122d79dcd2e18eeb0e28f4198d7e458a2f",
+      "local_path": "../../assets/3d3bd6be116020b85d1c9526c20bf1779ff792378fecd7e9f7d3418b78e140a7.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1689,
+      "sha256": "sha256:3d3bd6be116020b85d1c9526c20bf1779ff792378fecd7e9f7d3418b78e140a7",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "200cc.svg",
+      "url_sha256": "56f047dfa31a8d79c4af91f3aa18b994b278ecab5d4753d239401aa5cf3270b3",
+      "local_path": "../../assets/2d92501e8b3f1d0e43fc23c4ee21ec58f03f2460631054948c374bf8b67d1651.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 672,
+      "sha256": "sha256:2d92501e8b3f1d0e43fc23c4ee21ec58f03f2460631054948c374bf8b67d1651",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "2e364.svg",
+      "url_sha256": "5cb308ebcb2673443cbec174ae6419977479c981bf5aeab71640be743ee0fba8",
+      "local_path": "../../assets/14bfeb60df43f765772b779f75566a425d0755c3333ec4a984209d49e5c100f5.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 674,
+      "sha256": "sha256:14bfeb60df43f765772b779f75566a425d0755c3333ec4a984209d49e5c100f5",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "2f4e8.svg",
+      "url_sha256": "c9396c741799266d27d815750c884907882beb3343386ff3c7c237360d3dd6b4",
+      "local_path": "../../assets/476bbae09d4ca8f360a1ede2c271c37650ed174ba6eda131f93cc67478a646ad.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1392,
+      "sha256": "sha256:476bbae09d4ca8f360a1ede2c271c37650ed174ba6eda131f93cc67478a646ad",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "304e5.svg",
+      "url_sha256": "1cc72871a5a3d1e7b2a721ee2e19f9156db9d87febf9a6fdad0a201c17f02a7d",
+      "local_path": "../../assets/652517d002b171d3e22eaf1e7087ae9bc5d38516f6485adfb6c22559b5da4d03.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 430,
+      "sha256": "sha256:652517d002b171d3e22eaf1e7087ae9bc5d38516f6485adfb6c22559b5da4d03",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "38ca9.svg",
+      "url_sha256": "87ff9a85deeee15f7ab94c5ac852b9f4ca3f71a319a71d45e411612e5a260dc1",
+      "local_path": "../../assets/061b9bc588a8c5919f63423e57d20b95c98416108677bb89d1c48c1458546db9.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 865,
+      "sha256": "sha256:061b9bc588a8c5919f63423e57d20b95c98416108677bb89d1c48c1458546db9",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "3f237.png",
+      "url_sha256": "b73320fb9b7163f6ee98827b1d526354ed6406439e8823c6d12e2ca512e6552d",
+      "local_path": "../../assets/9367a4f165d47739b3a32e1bb1c16972ca8b8ea878466aaeaf596ae1872381f2.png",
+      "mime_type": "image/png",
+      "byte_size": 1602592,
+      "sha256": "sha256:9367a4f165d47739b3a32e1bb1c16972ca8b8ea878466aaeaf596ae1872381f2",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "4babf.svg",
+      "url_sha256": "606aef2078842eaa1fe8110c8cc830c1ed774a42bf774eef5ca5701ed9bb530d",
+      "local_path": "../../assets/4a6b85b6c35e8f2b299a9026f20068198544a2b6ec840156ffa2a1f671afdfe7.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 340,
+      "sha256": "sha256:4a6b85b6c35e8f2b299a9026f20068198544a2b6ec840156ffa2a1f671afdfe7",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "5c5bc.png",
+      "url_sha256": "6d7ae73f5c4d0863d724939eab58b5b56c4ffe1c87dcd1f6abc8bcee1031e7bc",
+      "local_path": "../../assets/f636a96f30d27d7213160b41c20e7b6164d369583ca597560990c08d347a8bec.png",
+      "mime_type": "image/png",
+      "byte_size": 1933896,
+      "sha256": "sha256:f636a96f30d27d7213160b41c20e7b6164d369583ca597560990c08d347a8bec",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "61320.svg",
+      "url_sha256": "bb6d81eb5413448679c7063ab85d3b20a9955aee70ba7496642687fb339e300b",
+      "local_path": "../../assets/f1127a5f1cddb7c987c82f8d9c3d6101f25f110c50c469ca3e78f1e798263dd5.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 430,
+      "sha256": "sha256:f1127a5f1cddb7c987c82f8d9c3d6101f25f110c50c469ca3e78f1e798263dd5",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "6b43a.svg",
+      "url_sha256": "c73bff5ecb21cb0714e56105b6ac26180a1aef1733602fc8252551ff0980045e",
+      "local_path": "../../assets/bce2a8615d376719fd918fa88b181cf368659666d21bec33c2f6719fc47c695b.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1186,
+      "sha256": "sha256:bce2a8615d376719fd918fa88b181cf368659666d21bec33c2f6719fc47c695b",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "70626.png",
+      "url_sha256": "84e7f906101f4dfa47700e69c6e35d0f6a35360eee05a4f6c8cf83457d138281",
+      "local_path": "../../assets/62565362e5c77cd20444b0726229aa71dce391f7d9a52cd83755052b64e4c368.png",
+      "mime_type": "image/png",
+      "byte_size": 2024051,
+      "sha256": "sha256:62565362e5c77cd20444b0726229aa71dce391f7d9a52cd83755052b64e4c368",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "708e4.svg",
+      "url_sha256": "d9e0512adcd510a3766496879e7e704be65c6b814bce0ca3fc1402e96ec18043",
+      "local_path": "../../assets/da4fe1790a27d2bdd59c090e027ed52659b2f11c2d4319db181c777067386d4d.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 2372,
+      "sha256": "sha256:da4fe1790a27d2bdd59c090e027ed52659b2f11c2d4319db181c777067386d4d",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "7757b.png",
+      "url_sha256": "4fc17bdb11e4d0f1bfc69701eb4be4ab09fc44a7efaea4ff864bfc6e41e521c8",
+      "local_path": "../../assets/7f6ce079a39eb8f7c375bebe6a2f4496e42d2e18e72e0513010f74cbded91876.png",
+      "mime_type": "image/png",
+      "byte_size": 1977801,
+      "sha256": "sha256:7f6ce079a39eb8f7c375bebe6a2f4496e42d2e18e72e0513010f74cbded91876",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "7ef98.png",
+      "url_sha256": "9a68133c193cddacbcfc341e94dcf14867e3370eb52139ba46ac979f6b27e5fb",
+      "local_path": "../../assets/b057d86729dfa591353e7620f1f02eb2b1d6560e5edcea0359f7826f6804fb0a.png",
+      "mime_type": "image/png",
+      "byte_size": 1952623,
+      "sha256": "sha256:b057d86729dfa591353e7620f1f02eb2b1d6560e5edcea0359f7826f6804fb0a",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "86b83.svg",
+      "url_sha256": "f903f3a810da9c3cbfa45111722fc6653402ddf48d4cc5b09b8ca05dfffac332",
+      "local_path": "../../assets/ac7fe8ddeff602a2395857542a9dd19ae2167324787d9729719ed28abbca05f9.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 979,
+      "sha256": "sha256:ac7fe8ddeff602a2395857542a9dd19ae2167324787d9729719ed28abbca05f9",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "a9566.svg",
+      "url_sha256": "bd65293156a6e46665545b5beb580cce224c8c0f1a48a19c039fab70273713e0",
+      "local_path": "../../assets/d40020579518d3772026e28f4927a7aec5c7ecb55c5a4cea3f1e4dae5c03a755.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 3513,
+      "sha256": "sha256:d40020579518d3772026e28f4927a7aec5c7ecb55c5a4cea3f1e4dae5c03a755",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "ab05c.svg",
+      "url_sha256": "af368be1504b9f70fb5a15328e8cef15f134bcfa94460776418c01be44a6d409",
+      "local_path": "../../assets/bdc185dc0c747d5078cf62f94259ce8e8d006455719795ac17128cd231e80d42.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 311,
+      "sha256": "sha256:bdc185dc0c747d5078cf62f94259ce8e8d006455719795ac17128cd231e80d42",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "b649d.svg",
+      "url_sha256": "264b14bb4691dca19aebe93ece1a45236a20a98708e7a672743a684156a7234e",
+      "local_path": "../../assets/ded864456b2e5fea7dd3a0fb6c45a3b5b1f1e6c6760ef5acac71bdd5cd12a7c5.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 311,
+      "sha256": "sha256:ded864456b2e5fea7dd3a0fb6c45a3b5b1f1e6c6760ef5acac71bdd5cd12a7c5",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "bc4d0.svg",
+      "url_sha256": "2c272244ef325be25b6d3099c8320cf4cb9735e78e1a5f25dbf0bf8e695dc081",
+      "local_path": "../../assets/7b7934723e4471adce34fb6cbd102db5b5b4ea531c969fd22df2ca9630e934ae.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 792,
+      "sha256": "sha256:7b7934723e4471adce34fb6cbd102db5b5b4ea531c969fd22df2ca9630e934ae",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "dd9fa.png",
+      "url_sha256": "79955f359ee483487da907816cc011d62cc47aafd76381c3e1da227d366dcb7c",
+      "local_path": "../../assets/6f07044a0471bcd4ae22918b6656b876e1349225c1fc61a1a6ddcdfa6c2f65f7.png",
+      "mime_type": "image/png",
+      "byte_size": 451209,
+      "sha256": "sha256:6f07044a0471bcd4ae22918b6656b876e1349225c1fc61a1a6ddcdfa6c2f65f7",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "e1dfe.svg",
+      "url_sha256": "697d44fe7ca127c4867a9b76b71f2f855041885536bd4b6c4af532d31435ac0a",
+      "local_path": "../../assets/1d84b407b0fc6ac745f9c5de21c1664812b19f9701e911c2e8ea649b6c7dbe7e.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 792,
+      "sha256": "sha256:1d84b407b0fc6ac745f9c5de21c1664812b19f9701e911c2e8ea649b6c7dbe7e",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "e30a7.svg",
+      "url_sha256": "f3616faf8e0f618ca34645862160ef3a22998cc8bee3f44a7de90ba157f31fd8",
+      "local_path": "../../assets/f79f18901c74f213bf9b3566a55b09dd4b47a196ad2b9d98c631a95901dadc41.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1097,
+      "sha256": "sha256:f79f18901c74f213bf9b3566a55b09dd4b47a196ad2b9d98c631a95901dadc41",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "e72a8.svg",
+      "url_sha256": "496c47088070cde16afe7b5492881ab8a73207032d0bce297c1abbc1717d53d7",
+      "local_path": "../../assets/93ff6b0765ae553b1a4148f8ff6d89e26221330f7827271cee1cd654153e3729.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1089,
+      "sha256": "sha256:93ff6b0765ae553b1a4148f8ff6d89e26221330f7827271cee1cd654153e3729",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "f1859.svg",
+      "url_sha256": "df7ee983385f9255cd19603d8dc50ce1b51a2a15912d1bd7f9dfdd2b58e3e057",
+      "local_path": "../../assets/cb77def623e37d0fa6c4f87d7ddaf3481ecebcecfdad6dd8b444564bdb8de805.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 2315,
+      "sha256": "sha256:cb77def623e37d0fa6c4f87d7ddaf3481ecebcecfdad6dd8b444564bdb8de805",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "f604e.svg",
+      "url_sha256": "465c08ee9af39d14c6e118bec0d60d7986a2635053c0b0019f6262915172df25",
+      "local_path": "../../assets/40ffbf121a4171778a16fe46d42350c593c9393e765825bd01ed092c7939f1bb.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1560,
+      "sha256": "sha256:40ffbf121a4171778a16fe46d42350c593c9393e765825bd01ed092c7939f1bb",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "f8cb6.png",
+      "url_sha256": "0e72317c4c9bb0a13dcbbb5da6b753569735b73ee6b659491a7e477f5d9aa162",
+      "local_path": "../../assets/3830118b7ca27c4fbaeee5fcccc0ac4496f23e70a3b2fcfdc0578134ff00c597.png",
+      "mime_type": "image/png",
+      "byte_size": 8502778,
+      "sha256": "sha256:3830118b7ca27c4fbaeee5fcccc0ac4496f23e70a3b2fcfdc0578134ff00c597",
+      "source_kind": "design-context"
+    },
+    {
+      "identifier": "dcc47d7fb060af86e86ab15513c09cbafdd2942d",
+      "url_sha256": "143e0bf7ec35d7f1e09f27a21d0ebb21577759de3886cbfc79019e256e015057",
+      "local_path": "../../assets/d34cb731aab93d1f160cbb07299b025c76aa9c209e7a3e91b44f7905fdf6e698.png",
+      "mime_type": "image/png",
+      "byte_size": 57,
+      "sha256": "sha256:d34cb731aab93d1f160cbb07299b025c76aa9c209e7a3e91b44f7905fdf6e698",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "afa08a6050dcd64932ee9668957266eb4254f35c",
+      "url_sha256": "eb98277f45a60cedfe7ef82ace24dc8c77dda468af76ab795b2b7232011804a1",
+      "local_path": "../../assets/91a63cc40a38473f2e254bcb9626f769559900dfa2b60fc372fa943ca1ee1a62.png",
+      "mime_type": "image/png",
+      "byte_size": 171949,
+      "sha256": "sha256:91a63cc40a38473f2e254bcb9626f769559900dfa2b60fc372fa943ca1ee1a62",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "fb0f365811bb95457bbe3338202b02c98e9850c2",
+      "url_sha256": "e6a61e5bf1e156fd264d7ed52caa8c4a0662d801ceec96fcf0de266c01f6d1b2",
+      "local_path": "../../assets/9367a4f165d47739b3a32e1bb1c16972ca8b8ea878466aaeaf596ae1872381f2.png",
+      "mime_type": "image/png",
+      "byte_size": 1602592,
+      "sha256": "sha256:9367a4f165d47739b3a32e1bb1c16972ca8b8ea878466aaeaf596ae1872381f2",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "bf1396496b4a830e7b0a29b406bff006ad61ab65",
+      "url_sha256": "817c55b43b9792da8350f40844cfad3b0da4026add0dc83edd412ea6e777a102",
+      "local_path": "../../assets/6f07044a0471bcd4ae22918b6656b876e1349225c1fc61a1a6ddcdfa6c2f65f7.png",
+      "mime_type": "image/png",
+      "byte_size": 451209,
+      "sha256": "sha256:6f07044a0471bcd4ae22918b6656b876e1349225c1fc61a1a6ddcdfa6c2f65f7",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "1f30cdcb409a06f5b2aa2f5da320ac17a6dbbe98",
+      "url_sha256": "58a54bd85a2fb4b796b29dc3144715a1022e0b4d42e20926b43ceda6a56959c9",
+      "local_path": "../../assets/f636a96f30d27d7213160b41c20e7b6164d369583ca597560990c08d347a8bec.png",
+      "mime_type": "image/png",
+      "byte_size": 1933896,
+      "sha256": "sha256:f636a96f30d27d7213160b41c20e7b6164d369583ca597560990c08d347a8bec",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "f3725a1b342901dc5643865df6c418a1270272d1",
+      "url_sha256": "7781e098d29b82e312eb41b38305cd8c000e5a41c5908f17584a9274d7388aa5",
+      "local_path": "../../assets/c865194af399766f1bef3593f91ff726e37af637478fc43cc90ed0640635a8ff.png",
+      "mime_type": "image/png",
+      "byte_size": 169293,
+      "sha256": "sha256:c865194af399766f1bef3593f91ff726e37af637478fc43cc90ed0640635a8ff",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "92da95004106a67db7548e4f9a3a34c923f21b4c",
+      "url_sha256": "5658ed867554d0ebf69003e626133ee095f66b1d3091c252d28c17e076fa187b",
+      "local_path": "../../assets/b057d86729dfa591353e7620f1f02eb2b1d6560e5edcea0359f7826f6804fb0a.png",
+      "mime_type": "image/png",
+      "byte_size": 1952623,
+      "sha256": "sha256:b057d86729dfa591353e7620f1f02eb2b1d6560e5edcea0359f7826f6804fb0a",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "86628dfca3f4c7417245b4347697e824a430bfc3",
+      "url_sha256": "0d1a6f8bc5e1964cf34508c41342e2a8dd23cd650cf43b80085741996e735ab5",
+      "local_path": "../../assets/626c225f35be60f0cfb3ca44ddcc1799bfa5ac7a498deda6e491c50e766821e9.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 200718,
+      "sha256": "sha256:626c225f35be60f0cfb3ca44ddcc1799bfa5ac7a498deda6e491c50e766821e9",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "d82db830611b62cd96a20e2fdd14c22a87a86c77",
+      "url_sha256": "f1754096d422da5df0f32783b3961b31f4f768eea550b5911649effe4908258b",
+      "local_path": "../../assets/76bed1b9b7dc197c33ade365aaf062f2653e2917b7fd5d22196cae33084a77f5.png",
+      "mime_type": "image/png",
+      "byte_size": 137553,
+      "sha256": "sha256:76bed1b9b7dc197c33ade365aaf062f2653e2917b7fd5d22196cae33084a77f5",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "150419ff68fd5c828cc264dbce78bfe2c68bf358",
+      "url_sha256": "bc35a155cdd8af7a08918e8b5bb2d55b13c044b42f2c41cabbad548b77f8fa76",
+      "local_path": "../../assets/dadeb9a8c06141a86203d39ffe0c869153202648f1b1d3dc8fb3d923d265f1b7.png",
+      "mime_type": "image/png",
+      "byte_size": 143121,
+      "sha256": "sha256:dadeb9a8c06141a86203d39ffe0c869153202648f1b1d3dc8fb3d923d265f1b7",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "66e29c7fee4c97922687b51542ded4d8b13049f3",
+      "url_sha256": "c5f4b9cec3216a376d4a1e219ef536e5b8ff609bec45b2554aaae5b8eb2938f5",
+      "local_path": "../../assets/62565362e5c77cd20444b0726229aa71dce391f7d9a52cd83755052b64e4c368.png",
+      "mime_type": "image/png",
+      "byte_size": 2024051,
+      "sha256": "sha256:62565362e5c77cd20444b0726229aa71dce391f7d9a52cd83755052b64e4c368",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "3b58e283f8513a6f69c06a6090dd097b43bf8cf8",
+      "url_sha256": "20d6deba27f8e2af6774fbb9b1d52c071961f16ee06f2ea5612a7f1bc1434b4e",
+      "local_path": "../../assets/9ef8492a951f19033580da96a89ca4475b345c151f13bd53bb1c99b4325432f0.png",
+      "mime_type": "image/png",
+      "byte_size": 173091,
+      "sha256": "sha256:9ef8492a951f19033580da96a89ca4475b345c151f13bd53bb1c99b4325432f0",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "9c826ad54478ff47ef7941c80fc7a36af942f308",
+      "url_sha256": "f97f273ec4f5859c8c391b690ae72966cdb18be3abd1ba091725aeae5f390b92",
+      "local_path": "../../assets/b7e6ac63259a66935d2c4302618534d3ba654764c2bd92599bebff096a841b89.png",
+      "mime_type": "image/png",
+      "byte_size": 152753,
+      "sha256": "sha256:b7e6ac63259a66935d2c4302618534d3ba654764c2bd92599bebff096a841b89",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "1e49400b7163c5e05639dbf10f837058c16b462d",
+      "url_sha256": "dfea4904b7401507981b3b78ef9780a721cb191f83318ff0705dbe3de2a23a59",
+      "local_path": "../../assets/3830118b7ca27c4fbaeee5fcccc0ac4496f23e70a3b2fcfdc0578134ff00c597.jpg",
+      "mime_type": "image/jpeg",
+      "byte_size": 8502778,
+      "sha256": "sha256:3830118b7ca27c4fbaeee5fcccc0ac4496f23e70a3b2fcfdc0578134ff00c597",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "32863cc0311522a0e08c924f71a5ff85e060a2e1",
+      "url_sha256": "871124ce6a2490e0b7e509472174d6accc23e8042313092238e32acd77c2aeb8",
+      "local_path": "../../assets/7f6ce079a39eb8f7c375bebe6a2f4496e42d2e18e72e0513010f74cbded91876.png",
+      "mime_type": "image/png",
+      "byte_size": 1977801,
+      "sha256": "sha256:7f6ce079a39eb8f7c375bebe6a2f4496e42d2e18e72e0513010f74cbded91876",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "28b5bd5cda815a0651e206ed0ca32660c851084f5763b9e7172a46e47fbcc0cd",
+      "local_path": "../../assets/c75e016ceffdc55d41c60df4ffb74acbb5cbd7a239fd66cb5ca6664224b3c41b.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 811,
+      "sha256": "sha256:c75e016ceffdc55d41c60df4ffb74acbb5cbd7a239fd66cb5ca6664224b3c41b",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "528d658752288d0c021c1965c00535a47326991036a4c7f6ebe99e4cd8957f93",
+      "local_path": "../../assets/e5a3493f7bf6f70b15609f65d59383d669029b821884b5f946c970fbd0ce9858.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 706,
+      "sha256": "sha256:e5a3493f7bf6f70b15609f65d59383d669029b821884b5f946c970fbd0ce9858",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "87397c2014e8356610b9ab0fe5f150e889420b69f44a33106fd4c322edcfad96",
+      "local_path": "../../assets/c08760179d789942d91487f5d9a5c96614fcecef39c0f5c9dde33e2f40e66b8e.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1403,
+      "sha256": "sha256:c08760179d789942d91487f5d9a5c96614fcecef39c0f5c9dde33e2f40e66b8e",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "ad22aa40b3ab6998ac02ab24b5063e8bea220847a3ffa6681d2946088e9480f2",
+      "local_path": "../../assets/db86c029dbcc6079d1a05497ae0aac0a1cbe30f779ec8791001f084a31d79f34.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 926,
+      "sha256": "sha256:db86c029dbcc6079d1a05497ae0aac0a1cbe30f779ec8791001f084a31d79f34",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "f9318c23dc201c4d8d53f81340c897741ff275c2e8eebe3c0a7c0e2430460ada",
+      "local_path": "../../assets/0c4eee8e9b346a2c415669a2028205a5e503b5ba2b7e27042a2f8554b3e1cc7f.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 998,
+      "sha256": "sha256:0c4eee8e9b346a2c415669a2028205a5e503b5ba2b7e27042a2f8554b3e1cc7f",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "cba0fc6c1d9d088c4b38171a5c2b40848eb03f04174255850d71bc96516ea215",
+      "local_path": "../../assets/1627c2b3c1bce481081c3a968c9808c57dfbfd41d30fa567f6d8b1a8f62dc861.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 3879,
+      "sha256": "sha256:1627c2b3c1bce481081c3a968c9808c57dfbfd41d30fa567f6d8b1a8f62dc861",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "a3959acfa4efbbf2283d0ee92d7403a9f1fdf48c165fba919992c4233e481451",
+      "local_path": "../../assets/3e5a425a268584a9110f534e026d68a5ca033991e2a9810a8567b95900c2b061.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 918,
+      "sha256": "sha256:3e5a425a268584a9110f534e026d68a5ca033991e2a9810a8567b95900c2b061",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "2c89864576f2d76b8d67605f76c0430d294d2d02528c76f6cdf323730b14bfae",
+      "local_path": "../../assets/d07afc2b92b7e18c49b3c3905c9733cb6a614e817bce2e2eb7351e6e9f647ba1.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 927,
+      "sha256": "sha256:d07afc2b92b7e18c49b3c3905c9733cb6a614e817bce2e2eb7351e6e9f647ba1",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "90166919ca5eab9f20c438c313d848610c1d45c924c4ef8ebe83313ca88695b4",
+      "local_path": "../../assets/a2452ff453de54b8a178a0cf3d1f2c23e303d07a0d9d9a90da724aa38f8fb54f.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 2398,
+      "sha256": "sha256:a2452ff453de54b8a178a0cf3d1f2c23e303d07a0d9d9a90da724aa38f8fb54f",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "7d277a26ecab112e048a6ac9ad869c9478d0fac38a3ad9c4450378a52f636fef",
+      "local_path": "../../assets/41fe99113d4ac5cafab149578ddc93ac4350b8807a8130285beb29c4eab5cd22.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 886,
+      "sha256": "sha256:41fe99113d4ac5cafab149578ddc93ac4350b8807a8130285beb29c4eab5cd22",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "df95489483e2cc8846b33b47093648f203d8e969cc89596fa090426e0ada08cd",
+      "local_path": "../../assets/c3c5a6cd2cf43a5f8081cf444d3e77a5877070e8030827186b000433596fa1e8.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 738,
+      "sha256": "sha256:c3c5a6cd2cf43a5f8081cf444d3e77a5877070e8030827186b000433596fa1e8",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "e62aa9021ad26951aa4a96bda8054e00a71c35ff6d5b282fb4290c1f88dbbdfa",
+      "local_path": "../../assets/9656f472324d70d15d6ec3df5af4b2dd92d90d937e0df71d1d60154fe8833407.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 871,
+      "sha256": "sha256:9656f472324d70d15d6ec3df5af4b2dd92d90d937e0df71d1d60154fe8833407",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "bb43bbdad28b09d10626eb76288129d8a755f6f51805047741a3b6150eae8bbd",
+      "local_path": "../../assets/7a50bbf791554e6155899e5e695d82f886a3b3ef3d83beb44a2b233d02a1b7e4.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 3311,
+      "sha256": "sha256:7a50bbf791554e6155899e5e695d82f886a3b3ef3d83beb44a2b233d02a1b7e4",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "311335661a595dd999e7839c213d749d522eaca1c4f04e71141d54fd21582fb5",
+      "local_path": "../../assets/064069707a27055d72920da5b0cd70ff0560c29a5581857b77eb95419333f6bd.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 783,
+      "sha256": "sha256:064069707a27055d72920da5b0cd70ff0560c29a5581857b77eb95419333f6bd",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "42680e8627d3e5466e93dc5724ddb6ec8c044208633f12a7020f84f90d2ead19",
+      "local_path": "../../assets/28752342332719f630cb0b3466e61fbdd59e7bbaab2eb1418d712334a218fb97.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 883,
+      "sha256": "sha256:28752342332719f630cb0b3466e61fbdd59e7bbaab2eb1418d712334a218fb97",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "b1f2476e48464e90b299c265293aaf8065cb27332a11a8855ea2db3458832fbd",
+      "local_path": "../../assets/705c62db4f0f7338aa5e8413cfd245314f16d231c34e284d1cb28a5037305a74.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 922,
+      "sha256": "sha256:705c62db4f0f7338aa5e8413cfd245314f16d231c34e284d1cb28a5037305a74",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "c896ccf79b5e7c079fee3bb1e88ffae555d22758b4166a4ca93147547a169628",
+      "local_path": "../../assets/1ad6e6fe206f91510a13e5698ffdf66c93e5f6f3e2f4f855e34a724c67e80976.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 353,
+      "sha256": "sha256:1ad6e6fe206f91510a13e5698ffdf66c93e5f6f3e2f4f855e34a724c67e80976",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "c65ba996a96012972e869d8b31c2c3cd438153a906e90474ea11342ca5eb42c8",
+      "local_path": "../../assets/31f4fd3784e619bae2ce8983a9abe89573051333e73ae0ade6be8891948bf31e.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 1071,
+      "sha256": "sha256:31f4fd3784e619bae2ce8983a9abe89573051333e73ae0ade6be8891948bf31e",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "63e5977e00746b7a2054b77f84c6621d313653c84408ce451cbb46b8223f22f2",
+      "local_path": "../../assets/dfa969100739c013724bb4771d2b531c72c5a01d3b46d555df5155aaf17cc79b.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 2336,
+      "sha256": "sha256:dfa969100739c013724bb4771d2b531c72c5a01d3b46d555df5155aaf17cc79b",
+      "source_kind": "download-assets"
+    },
+    {
+      "identifier": "svg-asset",
+      "url_sha256": "2119e135c43d378eb1bbec5190b0a941a1adb50b20c08b475dd4553e2591049b",
+      "local_path": "../../assets/bdc185dc0c747d5078cf62f94259ce8e8d006455719795ac17128cd231e80d42.svg",
+      "mime_type": "image/svg+xml",
+      "byte_size": 311,
+      "sha256": "sha256:bdc185dc0c747d5078cf62f94259ce8e8d006455719795ac17128cd231e80d42",
+      "source_kind": "download-assets"
+    }
+  ],
+  "truncation": {
+    "rawImagesTruncated": false,
+    "svgAssetsTruncated": true
+  },
+  "context_assets_complete": true
+}

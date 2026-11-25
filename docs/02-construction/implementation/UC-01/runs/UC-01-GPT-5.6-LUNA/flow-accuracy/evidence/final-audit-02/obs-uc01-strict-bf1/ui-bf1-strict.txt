@@ -1,0 +1,5 @@
+Post-Cleanup Runtime Observation: obs-uc01-strict-bf1 (index-DuVYTC2f.js)
+1. Fresh load http://localhost:8080/: 'You are the first to join', Go Live disabled; clicking 'Open settings' and 'More options' opens 0 dialogs/menus.
+2. 'Alice Test' + 'Go Live': Microphone activated (.active, .tile-mic data-muted='false'), dialogCount=0 (no false Permission Denied modal); camera encountered host hardware NotReadableError (physical webcam locked by external app/tab) showing field-error 'Camera or microphone is unavailable or in use by another app.' instead of misreporting Denied.
+3. Repeat 'Go Live': dialogCount=0, microphone remained active and unmuted.
+4. http://localhost:8080/?role=VIEWER: Toggle camera & Toggle microphone disabled, videoCount=0, .tile-mic data-muted='true', clicking Go Live kept both disabled.

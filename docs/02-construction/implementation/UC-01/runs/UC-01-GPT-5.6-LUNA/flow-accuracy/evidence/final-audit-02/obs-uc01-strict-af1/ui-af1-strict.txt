@@ -1,0 +1,4 @@
+Post-Cleanup Runtime Observation: obs-uc01-strict-af1
+1. Toggled microphone OFF: Toggle microphone lost .active, .tile-mic updated to data-muted='true' ('Microphone muted'), dialogCount=0.
+2. Toggled microphone back ON: Toggle microphone restored .active, .tile-mic updated to data-muted='false' ('Microphone unmuted'), dialogCount=0.
+3. Camera toggle could not be exercised on this specific pass because the physical Windows webcam returned NotReadableError (external app lock).

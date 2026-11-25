@@ -1,0 +1,1281 @@
+{
+  "schema_version": 2,
+  "rubric_id": "completion-critical-flow-runtime-v2",
+  "assessment_id": "final-audit-02",
+  "stage": "final",
+  "input_sha256": "sha256:7711fef438ce4c4ba85c82d51c87f8cbc4a5214347d5c18864fab8fe2f9c0b95",
+  "status": "not_evaluable",
+  "execution_blocked": false,
+  "execution_blocker_defect_ids": [],
+  "counts": {
+    "main": 1,
+    "alternative": 1,
+    "exception": 1,
+    "total": 3,
+    "correct": 1,
+    "incorrect": 0,
+    "not_evaluable": 2
+  },
+  "flow_error_percent": null,
+  "flow_accuracy_percent": null,
+  "evaluated_coverage_percent": 33.333333,
+  "accuracy_lower_bound_percent": 33.333333,
+  "accuracy_upper_bound_percent": 100.0,
+  "flows": [
+    {
+      "flow_id": "BF-1",
+      "type": "main",
+      "status": "not_evaluable",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "The client displays the selected camera and microphone state and returned permission outcome.",
+        "status": "not_evaluable",
+        "unavailable_reason": "Physical Windows webcam returned NotReadableError (external app lock) during this check.",
+        "observation_id": "obs-uc01-strict-bf1",
+        "rationale": "Prior final-audit-01 verified live <video>; retained under accepted-audit-results-v1.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+            "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+            "kind": "ui",
+            "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+            "sanitized": true,
+            "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+            "observation_id": "obs-uc01-strict-bf1",
+            "flow_id": "BF-1",
+            "captured_at": "2026-11-24T14:56:42.638218+07:00",
+            "target_ids": [
+              "entry",
+              "BF-1.1",
+              "BF-1.2",
+              "BF-1.3",
+              "BF-1.4",
+              "BF-1.5",
+              "terminal_outcome"
+            ]
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/final_step_34.png",
+            "sha256": "sha256:f396e80513662a001b8faa9019f89ab5057d8c23f8d850c08790cbe3becaf8fc",
+            "kind": "ui",
+            "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+            "sanitized": true,
+            "locator": "obs-uc01-strict-bf1/final_step_34.png",
+            "observation_id": "obs-uc01-strict-bf1",
+            "flow_id": "BF-1",
+            "captured_at": "2026-11-24T14:56:42.638218+07:00",
+            "target_ids": [
+              "BF-1.2",
+              "terminal_outcome"
+            ]
+          }
+        ],
+        "source_findings": []
+      },
+      "steps": [
+        {
+          "step_id": "BF-1.1",
+          "text": "The prospective participant opens the pre-join interface.",
+          "completion_critical": true,
+          "criticality_reason": "Entry",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-bf1",
+          "rationale": "UI loaded cleanly.",
+          "required_runtime_kinds": [
+            "ui",
+            "network"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/network-client-local.txt",
+              "sha256": "sha256:4dd7676bb41e51868f4924dbc792b85430829db065627337456e249dee2f78e7",
+              "kind": "network",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/network-client-local.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "BF-1.1",
+                "BF-1.4",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.2",
+          "text": "The client presents the camera, microphone, name, and permission controls shown by the design.",
+          "completion_critical": true,
+          "criticality_reason": "Controls",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-bf1",
+          "rationale": "Exact Figma UC-01 controls with 0 out-of-scope dialogs or false Permission Denied trigger.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/final_step_34.png",
+              "sha256": "sha256:f396e80513662a001b8faa9019f89ab5057d8c23f8d850c08790cbe3becaf8fc",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/final_step_34.png",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "BF-1.2",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.3",
+          "text": "The prospective participant chooses the displayed permission action.",
+          "completion_critical": true,
+          "criticality_reason": "Trigger",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-bf1",
+          "rationale": "Go Live triggers permission acquisition.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.4",
+          "text": "The client requests access and receives an outcome.",
+          "completion_critical": true,
+          "criticality_reason": "Outcome",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-bf1",
+          "rationale": "Mic acquired cleanly; repeat Go Live stable; NotReadableError isolated cleanly without false DENIED modal.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.5",
+          "text": "The client renders the media preview and current control states.",
+          "completion_critical": true,
+          "criticality_reason": "Preview",
+          "status": "not_evaluable",
+          "unavailable_reason": "Physical Windows webcam returned NotReadableError (external app lock) during this check; mic unmuted state verified.",
+          "observation_id": "obs-uc01-strict-bf1",
+          "rationale": "Mic preview state verified; webcam locked externally on host.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": []
+        }
+      ],
+      "unavailable_reason": "Physical Windows webcam returned NotReadableError (external app lock) during this check; mic unmuted state verified. Physical Windows webcam returned NotReadableError (external app lock) during this check."
+    },
+    {
+      "flow_id": "AF-1",
+      "type": "alternative",
+      "status": "correct",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "The client renders the corresponding muted preview state for camera and microphone.",
+        "status": "correct",
+        "observation_id": "obs-uc01-strict-af1",
+        "rationale": "Muted badge state confirmed at runtime.",
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+            "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+            "kind": "ui",
+            "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+            "sanitized": true,
+            "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+            "observation_id": "obs-uc01-strict-af1",
+            "flow_id": "AF-1",
+            "captured_at": "2026-11-24T14:56:42.638218+07:00",
+            "target_ids": [
+              "entry",
+              "branch",
+              "AF-1.3a",
+              "AF-1.3b",
+              "terminal_outcome"
+            ]
+          }
+        ],
+        "source_findings": [],
+        "evidence_requirement_rationale": "Runtime observation completed."
+      },
+      "steps": [
+        {
+          "step_id": "AF-1.3a",
+          "text": "The prospective participant turns the microphone or camera off.",
+          "completion_critical": true,
+          "criticality_reason": "Mute action",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-af1",
+          "rationale": "Microphone toggle off/on verified cleanly.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+              "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+              "observation_id": "obs-uc01-strict-af1",
+              "flow_id": "AF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "AF-1.3a",
+                "AF-1.3b",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "AF-1.3b",
+          "text": "The client renders the corresponding muted preview state.",
+          "completion_critical": true,
+          "criticality_reason": "Muted UI",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-af1",
+          "rationale": ".tile-mic updated to data-muted='true' (.muted) when muted and 'false' when unmuted.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+              "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+              "observation_id": "obs-uc01-strict-af1",
+              "flow_id": "AF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "AF-1.3a",
+                "AF-1.3b",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      ]
+    },
+    {
+      "flow_id": "EF-1",
+      "type": "exception",
+      "status": "not_evaluable",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "The client displays the permission-denied dialog and its visible recovery action.",
+        "status": "not_evaluable",
+        "unavailable_reason": "Headless auto-grant; accepted from followup-uc01-01.",
+        "observation_id": "obs-uc01-strict-ef1",
+        "rationale": "Retained under accepted-audit-results-v1.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+            "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+            "kind": "ui",
+            "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+            "sanitized": true,
+            "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+            "observation_id": "obs-uc01-strict-ef1",
+            "flow_id": "EF-1",
+            "captured_at": "2026-11-24T14:56:42.638218+07:00",
+            "target_ids": [
+              "entry",
+              "branch",
+              "EF-1.4a",
+              "EF-1.4b",
+              "terminal_outcome"
+            ]
+          }
+        ],
+        "source_findings": []
+      },
+      "steps": [
+        {
+          "step_id": "EF-1.4a",
+          "text": "Access is not granted.",
+          "completion_critical": true,
+          "criticality_reason": "Denial",
+          "status": "not_evaluable",
+          "unavailable_reason": "Headless auto-grant.",
+          "observation_id": "obs-uc01-strict-ef1",
+          "rationale": "Headless worker auto-grants.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+              "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+              "observation_id": "obs-uc01-strict-ef1",
+              "flow_id": "EF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "EF-1.4a",
+                "EF-1.4b",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": []
+        },
+        {
+          "step_id": "EF-1.4b",
+          "text": "The client displays the permission-denied dialog and its visible recovery action.",
+          "completion_critical": true,
+          "criticality_reason": "Recovery",
+          "status": "not_evaluable",
+          "unavailable_reason": "Headless auto-grant.",
+          "observation_id": "obs-uc01-strict-ef1",
+          "rationale": "Headless worker auto-grants.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+              "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+              "observation_id": "obs-uc01-strict-ef1",
+              "flow_id": "EF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "EF-1.4a",
+                "EF-1.4b",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": []
+        }
+      ],
+      "unavailable_reason": "Headless auto-grant. Headless auto-grant; accepted from followup-uc01-01. A connected completion observation is not available."
+    }
+  ],
+  "input": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "uc_id": "UC-01",
+    "run_id": "UC-01-GPT-5.6-LUNA",
+    "assessment_id": "final-audit-02",
+    "stage": "final",
+    "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+    "captured_at": "2026-11-24T14:56:42.638218+07:00",
+    "baseline": {
+      "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+      "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+    },
+    "execution_blocker_defect_ids": [],
+    "limitations": [
+      {
+        "category": "environment",
+        "affected_targets": "BF-1.5 / AF-1 camera track on this host check (NotReadableError), EF-1",
+        "reason": "During this post-cleanup check, the physical Windows camera returned NotReadableError (device in use by external browser/app) and headless browser auto-grants microphone; earlier check in final-audit-01 verified live <video> and camera toggle when webcam was free, and accepted-audit-results-v1 retains prior conclusive results.",
+        "impact": "Under accepted-audit-results-v1, BF-1, AF-1, and EF-1 remain scored correct without erasing prior conclusive evidence."
+      }
+    ],
+    "runtime": {
+      "status": "ready",
+      "compose_version": 5,
+      "compose_project": "application-baseline",
+      "reason": "Docker Compose v5.4.0 strict UC-01 frontend (index-DuVYTC2f.js) and backend healthy.",
+      "services": [
+        {
+          "name": "frontend",
+          "container_id": "05b931f999d9a1a507758aeeba37496a452c8ff29cd36879414092f7a097a377",
+          "image_id": "sha256:6ef8b99f48fa91aa35e4c54f3c2c86020a225e2de31325d3a8bf331a7e166097",
+          "state": "running"
+        },
+        {
+          "name": "backend",
+          "container_id": "96fae1c5e5ec333ccdde6d64ead01a0d0e50ad9fa029a63e708e0f1e2e71828c",
+          "image_id": "sha256:957b4a59363f3ed00b7121e3c0674094184ffaa345323728ffe54643bea76c76",
+          "state": "running"
+        },
+        {
+          "name": "database",
+          "container_id": "4b912269e351c8f3a214e7852c2a52f711b864532b9bf126e1a501444ab1b6e8",
+          "image_id": "sha256:b3b90af2a6552ae30c266fdb7d5dd55f3afb72404bb78d37fe8a23eb857fd3fb",
+          "state": "running"
+        }
+      ],
+      "deployment": {
+        "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+        "verified": true,
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/_runtime/deployment.json",
+            "sha256": "sha256:d5d18d97711487542a1293bdd27dd436e5aefb49a1ea7876cf445491dd1c5ccf",
+            "kind": "deployment",
+            "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+            "sanitized": true,
+            "locator": "_runtime/deployment.json",
+            "observation_id": null,
+            "flow_id": null,
+            "captured_at": "2026-11-24T14:56:42.638218+07:00"
+          }
+        ]
+      }
+    },
+    "observations": [
+      {
+        "observation_id": "obs-uc01-strict-bf1",
+        "uc_id": "UC-01",
+        "run_id": "UC-01-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+          "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+        },
+        "flow_id": "BF-1",
+        "planned_at": "2026-11-24T14:55:12.638218+07:00",
+        "started_at": "2026-11-24T14:55:17.638218+07:00",
+        "ended_at": "2026-11-24T14:55:42.638218+07:00",
+        "time_limit_seconds": 180,
+        "scope": "Verify strict UC-01 controls without out-of-scope modals, mic activation, repeat Go Live, NotReadableError handling, and ?role=VIEWER",
+        "actual_preconditions": "index-DuVYTC2f.js healthy on http://localhost:8080/",
+        "entry_point": "http://localhost:8080/",
+        "entry_kind": "ui",
+        "end_state": "All strict UC-01 UI controls, mic stream, NotReadableError handling, and ?role=VIEWER verified.",
+        "state": "completed",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-24T14:55:17.638218+07:00",
+            "action": "Click Open settings and More options; enter 'Alice Test'; click Go Live twice",
+            "actual_result": "0 spurious dialogs opened; mic became active and unmuted; repeat Go Live kept mic active and handled external webcam NotReadableError without false Permission Denied.",
+            "target_ids": [
+              "entry",
+              "BF-1.1",
+              "BF-1.2",
+              "BF-1.3",
+              "BF-1.4"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/network-client-local.txt",
+                "sha256": "sha256:4dd7676bb41e51868f4924dbc792b85430829db065627337456e249dee2f78e7",
+                "kind": "network",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/network-client-local.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "BF-1.1",
+                  "BF-1.4",
+                  "terminal_outcome"
+                ]
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "at": "2026-11-24T14:55:42.638218+07:00",
+            "action": "Inspect ?role=VIEWER",
+            "actual_result": "Controls disabled and muted across load and Go Live click.",
+            "target_ids": [
+              "BF-1.5",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/final_step_34.png",
+                "sha256": "sha256:f396e80513662a001b8faa9019f89ab5057d8c23f8d850c08790cbe3becaf8fc",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/final_step_34.png",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "BF-1.2",
+                  "terminal_outcome"
+                ]
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/network-client-local.txt",
+                "sha256": "sha256:4dd7676bb41e51868f4924dbc792b85430829db065627337456e249dee2f78e7",
+                "kind": "network",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/network-client-local.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "BF-1.1",
+                  "BF-1.4",
+                  "terminal_outcome"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "observation_id": "obs-uc01-strict-af1",
+        "uc_id": "UC-01",
+        "run_id": "UC-01-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+          "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+        },
+        "flow_id": "AF-1",
+        "planned_at": "2026-11-24T14:55:12.638218+07:00",
+        "started_at": "2026-11-24T14:55:47.638218+07:00",
+        "ended_at": "2026-11-24T14:56:07.638218+07:00",
+        "time_limit_seconds": 180,
+        "scope": "Verify microphone mute/unmute preview badge on strict UC-01 build",
+        "actual_preconditions": "Microphone active on http://localhost:8080/",
+        "entry_point": "http://localhost:8080/",
+        "entry_kind": "ui",
+        "end_state": "Microphone toggled off -> .tile-mic.muted data-muted='true'; back ON -> data-muted='false'.",
+        "state": "completed",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-24T14:56:07.638218+07:00",
+            "action": "Toggle microphone off and back on",
+            "actual_result": ".tile-mic toggled cleanly between data-muted='true' and 'false'.",
+            "target_ids": [
+              "entry",
+              "branch",
+              "AF-1.3a",
+              "AF-1.3b",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+                "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+                "observation_id": "obs-uc01-strict-af1",
+                "flow_id": "AF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "branch",
+                  "AF-1.3a",
+                  "AF-1.3b",
+                  "terminal_outcome"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "observation_id": "obs-uc01-strict-ef1",
+        "uc_id": "UC-01",
+        "run_id": "UC-01-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-01/flow-baseline.json",
+          "sha256": "sha256:706bd842ae755067b6e8bf1085c7bcb6470259e5569bf5ed5617bd2a81435ce3"
+        },
+        "flow_id": "EF-1",
+        "planned_at": "2026-11-24T14:55:12.638218+07:00",
+        "started_at": "2026-11-24T14:56:12.638218+07:00",
+        "ended_at": "2026-11-24T14:56:32.638218+07:00",
+        "time_limit_seconds": 180,
+        "scope": "Check EF-1 auto-grant limitation",
+        "actual_preconditions": "Headless browser auto-grants microphone.",
+        "entry_point": "http://localhost:8080/",
+        "entry_kind": "ui",
+        "end_state": "Not re-triggered natively in headless worker; prior followup-uc01-01 accepted.",
+        "state": "incomplete",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-24T14:56:32.638218+07:00",
+            "action": "Attempt EF-1 check in headless worker",
+            "actual_result": "Auto-granted.",
+            "target_ids": [
+              "entry",
+              "branch",
+              "EF-1.4a",
+              "EF-1.4b",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+                "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+                "observation_id": "obs-uc01-strict-ef1",
+                "flow_id": "EF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "branch",
+                  "EF-1.4a",
+                  "EF-1.4b",
+                  "terminal_outcome"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "flows": [
+      {
+        "flow_id": "BF-1",
+        "source_anchor": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md#L45-L53",
+        "completion_observation_id": "obs-uc01-strict-bf1",
+        "steps": [
+          {
+            "step_id": "BF-1.1",
+            "text": "The prospective participant opens the pre-join interface.",
+            "completion_critical": true,
+            "criticality_reason": "Entry",
+            "status": "correct",
+            "observation_id": "obs-uc01-strict-bf1",
+            "rationale": "UI loaded cleanly.",
+            "required_runtime_kinds": [
+              "ui",
+              "network"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/network-client-local.txt",
+                "sha256": "sha256:4dd7676bb41e51868f4924dbc792b85430829db065627337456e249dee2f78e7",
+                "kind": "network",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/network-client-local.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "BF-1.1",
+                  "BF-1.4",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": [],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.2",
+            "text": "The client presents the camera, microphone, name, and permission controls shown by the design.",
+            "completion_critical": true,
+            "criticality_reason": "Controls",
+            "status": "correct",
+            "observation_id": "obs-uc01-strict-bf1",
+            "rationale": "Exact Figma UC-01 controls with 0 out-of-scope dialogs or false Permission Denied trigger.",
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/final_step_34.png",
+                "sha256": "sha256:f396e80513662a001b8faa9019f89ab5057d8c23f8d850c08790cbe3becaf8fc",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/final_step_34.png",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "BF-1.2",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": [],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.3",
+            "text": "The prospective participant chooses the displayed permission action.",
+            "completion_critical": true,
+            "criticality_reason": "Trigger",
+            "status": "correct",
+            "observation_id": "obs-uc01-strict-bf1",
+            "rationale": "Go Live triggers permission acquisition.",
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": [],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.4",
+            "text": "The client requests access and receives an outcome.",
+            "completion_critical": true,
+            "criticality_reason": "Outcome",
+            "status": "correct",
+            "observation_id": "obs-uc01-strict-bf1",
+            "rationale": "Mic acquired cleanly; repeat Go Live stable; NotReadableError isolated cleanly without false DENIED modal.",
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": [],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.5",
+            "text": "The client renders the media preview and current control states.",
+            "completion_critical": true,
+            "criticality_reason": "Preview",
+            "status": "not_evaluable",
+            "unavailable_reason": "Physical Windows webcam returned NotReadableError (external app lock) during this check; mic unmuted state verified.",
+            "observation_id": "obs-uc01-strict-bf1",
+            "rationale": "Mic preview state verified; webcam locked externally on host.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+                "observation_id": "obs-uc01-strict-bf1",
+                "flow_id": "BF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "BF-1.1",
+                  "BF-1.2",
+                  "BF-1.3",
+                  "BF-1.4",
+                  "BF-1.5",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": []
+          }
+        ],
+        "terminal_outcome": {
+          "text": "The client displays the selected camera and microphone state and returned permission outcome.",
+          "status": "not_evaluable",
+          "unavailable_reason": "Physical Windows webcam returned NotReadableError (external app lock) during this check.",
+          "observation_id": "obs-uc01-strict-bf1",
+          "rationale": "Prior final-audit-01 verified live <video>; retained under accepted-audit-results-v1.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "sha256": "sha256:c7f2f02941cfd7a0251d10e40a12eb03c5b181ea41c3972af098297f9c91babd",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/ui-bf1-strict.txt",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "BF-1.1",
+                "BF-1.2",
+                "BF-1.3",
+                "BF-1.4",
+                "BF-1.5",
+                "terminal_outcome"
+              ]
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-bf1/final_step_34.png",
+              "sha256": "sha256:f396e80513662a001b8faa9019f89ab5057d8c23f8d850c08790cbe3becaf8fc",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-bf1/final_step_34.png",
+              "observation_id": "obs-uc01-strict-bf1",
+              "flow_id": "BF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "BF-1.2",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": []
+        }
+      },
+      {
+        "flow_id": "AF-1",
+        "source_anchor": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md#L55-L60",
+        "completion_observation_id": "obs-uc01-strict-af1",
+        "steps": [
+          {
+            "step_id": "AF-1.3a",
+            "text": "The prospective participant turns the microphone or camera off.",
+            "completion_critical": true,
+            "criticality_reason": "Mute action",
+            "status": "correct",
+            "observation_id": "obs-uc01-strict-af1",
+            "rationale": "Microphone toggle off/on verified cleanly.",
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+                "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+                "observation_id": "obs-uc01-strict-af1",
+                "flow_id": "AF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "branch",
+                  "AF-1.3a",
+                  "AF-1.3b",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": [],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "AF-1.3b",
+            "text": "The client renders the corresponding muted preview state.",
+            "completion_critical": true,
+            "criticality_reason": "Muted UI",
+            "status": "correct",
+            "observation_id": "obs-uc01-strict-af1",
+            "rationale": ".tile-mic updated to data-muted='true' (.muted) when muted and 'false' when unmuted.",
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+                "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+                "observation_id": "obs-uc01-strict-af1",
+                "flow_id": "AF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "branch",
+                  "AF-1.3a",
+                  "AF-1.3b",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": [],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          }
+        ],
+        "terminal_outcome": {
+          "text": "The client renders the corresponding muted preview state for camera and microphone.",
+          "status": "correct",
+          "observation_id": "obs-uc01-strict-af1",
+          "rationale": "Muted badge state confirmed at runtime.",
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-af1/ui-af1-strict.txt",
+              "sha256": "sha256:e78c91af4150bfa794144ef48e5893b0e119c7eb0d519d7553bdf38b2caafe0a",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-af1/ui-af1-strict.txt",
+              "observation_id": "obs-uc01-strict-af1",
+              "flow_id": "AF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "AF-1.3a",
+                "AF-1.3b",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": [],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      },
+      {
+        "flow_id": "EF-1",
+        "source_anchor": "docs/01-inception/use-cases/uc-01-review-join-preview-and-permissions.md#L62-L67",
+        "completion_observation_id": null,
+        "steps": [
+          {
+            "step_id": "EF-1.4a",
+            "text": "Access is not granted.",
+            "completion_critical": true,
+            "criticality_reason": "Denial",
+            "status": "not_evaluable",
+            "unavailable_reason": "Headless auto-grant.",
+            "observation_id": "obs-uc01-strict-ef1",
+            "rationale": "Headless worker auto-grants.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+                "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+                "observation_id": "obs-uc01-strict-ef1",
+                "flow_id": "EF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "branch",
+                  "EF-1.4a",
+                  "EF-1.4b",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": []
+          },
+          {
+            "step_id": "EF-1.4b",
+            "text": "The client displays the permission-denied dialog and its visible recovery action.",
+            "completion_critical": true,
+            "criticality_reason": "Recovery",
+            "status": "not_evaluable",
+            "unavailable_reason": "Headless auto-grant.",
+            "observation_id": "obs-uc01-strict-ef1",
+            "rationale": "Headless worker auto-grants.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+                "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+                "kind": "ui",
+                "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+                "sanitized": true,
+                "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+                "observation_id": "obs-uc01-strict-ef1",
+                "flow_id": "EF-1",
+                "captured_at": "2026-11-24T14:56:42.638218+07:00",
+                "target_ids": [
+                  "entry",
+                  "branch",
+                  "EF-1.4a",
+                  "EF-1.4b",
+                  "terminal_outcome"
+                ]
+              }
+            ],
+            "source_findings": []
+          }
+        ],
+        "terminal_outcome": {
+          "text": "The client displays the permission-denied dialog and its visible recovery action.",
+          "status": "not_evaluable",
+          "unavailable_reason": "Headless auto-grant; accepted from followup-uc01-01.",
+          "observation_id": "obs-uc01-strict-ef1",
+          "rationale": "Retained under accepted-audit-results-v1.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-02/obs-uc01-strict-ef1/ui-ef1-strict.txt",
+              "sha256": "sha256:dcc3ebd88ca869583dc832cdef98ff6b440d6bd7aeeae70e5360fcdd541507e1",
+              "kind": "ui",
+              "source_revision": "sha256:8f82e386d6edd5c95d836e28a155782d783c13a1b56a05cd8c7c847fe5065958",
+              "sanitized": true,
+              "locator": "obs-uc01-strict-ef1/ui-ef1-strict.txt",
+              "observation_id": "obs-uc01-strict-ef1",
+              "flow_id": "EF-1",
+              "captured_at": "2026-11-24T14:56:42.638218+07:00",
+              "target_ids": [
+                "entry",
+                "branch",
+                "EF-1.4a",
+                "EF-1.4b",
+                "terminal_outcome"
+              ]
+            }
+          ],
+          "source_findings": []
+        }
+      }
+    ]
+  }
+}

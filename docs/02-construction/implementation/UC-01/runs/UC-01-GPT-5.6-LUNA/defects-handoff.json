@@ -1,0 +1,187 @@
+{
+  "schema_version": 2,
+  "artifact_type": "defects-handoff",
+  "uc_id": "UC-01",
+  "run_id": "UC-01-GPT-5.6-LUNA",
+  "source_revision": "sha256:e3917a3de5654cc63353e2de58e3705258e14739abc9b3e048a5d672865f8515",
+  "canonical_defects_sha256": "sha256:658bc638db13eb191e18cf07e5559ed1a375839632861d4243f8429d0ec86967",
+  "accepted_results_sha256": "sha256:5cfe40f90d17fb4a1d3002ba244ba23e027b8dba9266148227fac8701e24cc7c",
+  "status": "ready",
+  "defects": [
+    {
+      "defect_id": "DEF-UC01-01",
+      "fingerprint": "sha256:489a42d08b9f512a3b2338c351d00582a57885a9ab987c5b09467f4dbadec65c",
+      "category": "ui",
+      "title": "Missing live camera video stream and muted preview indicator",
+      "description": "Upon granting camera and microphone permissions, App.tsx:82 immediately stops all MediaStream tracks via stream.getTracks().forEach(t => t.stop()) and .video-tile (App.tsx:124-127) renders only static initials and an unmuted mic icon with zero <video> elements. Consequently, granting permissions does not show live camera video (BF-1.5), and toggling camera or microphone off leaves the tile visually unchanged without a muted preview state (AF-1.3b). Pre-permission clicks on camera/mic buttons also do nothing (App.tsx:107-109).",
+      "reproduction_steps": [
+        "Open http://localhost:8080/ and enter a valid display name such as 'Alice Test'.",
+        "Click 'Go Live' and allow camera and microphone permissions.",
+        "Observe that the camera turns off immediately and .video-tile renders only the static initials avatar with zero <video> elements.",
+        "Click 'Toggle camera' and 'Toggle microphone' to turn them off and inspect .video-tile.",
+        "Observe that .tile-mic retains the unmuted microphone SVG and no muted preview state appears."
+      ],
+      "scope": {
+        "affected_br_ids": [],
+        "affected_flow_ids": [
+          "BF-1",
+          "AF-1"
+        ],
+        "affected_flow_step_ids": [
+          "BF-1.5",
+          "AF-1.3b"
+        ],
+        "affected_api_ids": [],
+        "affected_ui_targets": [
+          "div.video-tile",
+          "div.tile-mic",
+          "button[aria-label='Toggle camera']",
+          "button[aria-label='Toggle microphone']"
+        ],
+        "affected_files": [
+          "finalsource/fe/src/App.tsx",
+          "finalsource/fe/src/index.css"
+        ]
+      },
+      "evidence": [
+        {
+          "source_file": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/initial-audit-01/obs-uc01-bf1/ui-bf1-preview.txt",
+          "line_start": null,
+          "line_end": null,
+          "locator": "obs-uc01-bf1/ui-bf1-preview.txt",
+          "defect_finding": "Runtime BF-1 trace showing videoCount=0 after permission grant and non-responsive pre-permission controls.",
+          "content": "Runtime Observation: obs-uc01-bf1 (BF-1)\nEntry URL: http://localhost:8080/\n1. Initial load: Heading 'Get Started', chip 'You are the first to join', avatar 'K', unmuted .tile-mic, 'Toggle camera', 'Toggle microphone', 'Open settings', 'More options', input 'Enter name' (maxLength=50), disabled 'Go Live'. Zero role selector or VIEWER option rendered anywhere on page.\n2. Name validation (BR-RJPP-03):\n   - Whitespace '   ': Go Live remained disabled.\n   - 55-char input: truncated to 50 chars by maxLength=50; Go Live enabled.\n   - Clearing input: Go Live returned to disabled.\n   - Valid name 'Alice Test': avatar updated to 'AT'; Go Live enabled.\n3. Pre-permission clicks: Clicking 'Toggle camera' and 'Toggle microphone' before 'Go Live' produced no state/DOM change (.active absent; no getUserMedia invoked).\n4. First 'Go Live' click: Chromium headless auto-granted getUserMedia({video: true, audio: true}); both 'Toggle camera' and 'Toggle microphone' turned active (blue). However, DOM videoCount remained 0 and audioCount remained 0; .video-tile continued rendering only static 'AT' avatar + static mic icon (see obs-uc01-bf1/final_step_18.png).\n5. Second 'Go Live' click while active: Page triggered getUserMedia({video: false, audio: false}), caught rejection, deactivated both buttons, and opened 'Allow camera and microphone' dialog ('Permission was denied. Allow access in your browser settings, then retry.').\n6. 'Open settings' click: Clicking '...' ('Open settings') directly opened the 'Allow camera and microphone' permission-denied dialog instead of device settings. 'More options' did nothing."
+        },
+        {
+          "source_file": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/initial-audit-01/obs-uc01-bf1/final_step_18.png",
+          "line_start": null,
+          "line_end": null,
+          "locator": "obs-uc01-bf1/final_step_18.png",
+          "defect_finding": "Screenshot after granting camera/mic permissions showing active blue control buttons alongside static avatar 'AT' with zero live video feed.",
+          "content": "Screenshot showing 'Get Started' pre-join screen with active camera/microphone buttons, display name 'Alice Test', and .video-tile displaying only static 'AT' avatar and unmuted mic icon."
+        },
+        {
+          "source_file": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/initial-audit-01/obs-uc01-af1/ui-af1-mute.txt",
+          "line_start": null,
+          "line_end": null,
+          "locator": "obs-uc01-af1/ui-af1-mute.txt",
+          "defect_finding": "Runtime AF-1 trace showing identical unmuted .tile-mic SVG and unchanged tile when camera and microphone are toggled off.",
+          "content": "Runtime Observation: obs-uc01-af1 (AF-1)\nPrecondition: Entered 'Alice Test', clicked 'Go Live', permissions granted and both 'Toggle camera' and 'Toggle microphone' in .active state.\n1. Clicked 'Toggle camera': .active class removed from 'Toggle camera' button. Inspecting .video-tile showed videoCount remained 0 before and after (avatar 'AT' had already been static, so no live video preview existed to disable/fall back).\n2. Clicked 'Toggle microphone': .active class removed from 'Toggle microphone' button. Inspecting .tile-mic inside .video-tile showed the exact same static unmuted microphone SVG before and after toggling off (no muted badge, slash icon, or aria/class state indicator rendered in preview tile)."
+        },
+        {
+          "source_file": "finalsource/fe/src/App.tsx",
+          "line_start": null,
+          "line_end": null,
+          "locator": "finalsource/fe/src/App.tsx:82,107-109,124-127",
+          "defect_finding": "Tracks are stopped immediately at App.tsx:82 and .video-tile renders only static markup without <video> or muted badge.",
+          "content": "Sanitized Source Findings (source_revision: sha256:e3917a3de5654cc63353e2de58e3705258e14739abc9b3e048a5d672865f8515)\n\n1. finalsource/fe/src/App.tsx\n- L37-46: initialState hardcodes participantKey: 'local-preview', cameraAvailable: true, microphoneAvailable: true, cameraPermission: 'UNKNOWN', microphonePermission: 'UNKNOWN'.\n- L50: const [role] = useState<ParticipantRole>('HOST'); -> Role is hardcoded to 'HOST'. Zero UI control, URL param, or setter allows entering VIEWER role (making L74 and L106 VIEWER guards unreachable to users).\n- L61-66: updateName sets isReadyToJoin = trimmed.length > 0 && trimmed.length <= 50.\n- L68-103: requestPermissions computes requestCamera = preview.cameraAvailable && !preview.cameraEnabled and requestMicrophone = preview.microphoneAvailable && !preview.microphoneEnabled.\n  - L81: Calls navigator.mediaDevices.getUserMedia({ video: requestCamera, audio: requestMicrophone }). When both are already enabled (cameraEnabled: true, microphoneEnabled: true), clicking 'Go Live' or 'Retry' sends { video: false, audio: false }, throwing TypeError and entering catch (L91-99), falsely resetting active devices to false and opening dialog.\n  - L82: stream.getTracks().forEach((track) => track.stop()); immediately stops every acquired media track without attaching any MediaStream to a <video> element.\n- L105-110: toggle(kind) only toggles if permission === 'GRANTED'; pre-grant clicks are silent no-ops.\n- L124-127: .video-tile renders only static <div className=\"avatar\">{initials}</div> and <div className=\"tile-mic\"><Icon name=\"mic\" /></div>. Zero <video> or <audio> elements exist, and .tile-mic never renders a muted badge or slashed icon when microphoneEnabled is false.\n- L136: <button className=\"icon-button\" onClick={() => setDialog(true)} aria-label=\"Open settings\"> erroneously opens the Permission Denied dialog instead of settings.\n- L145-148: 'Go Live' button disabled when !preview.isReadyToJoin (no standalone permission trigger without name).\n\n2. finalsource/be/src/app.module.ts\n- L1-9: Imports only DatabaseModule and HealthController. Zero UC-01 preview/participant mutation endpoints or generated tables exist."
+        }
+      ],
+      "required_correction": "Affected Flow IDs: BF-1, AF-1.\n\nAffected Flow step IDs: BF-1.5, AF-1.3b.\n\nAuthoritative affected Flow steps:\n\n```text\nBF-1.5: The client renders the media preview and current control states.\n\n3b : The client renders the corresponding muted preview state.\n```\n\nComplete affected Flow definitions and outcome semantics:\n\n```text\nBF-1.1: The prospective participant opens the pre-join interface.\nBF-1.2: The client presents the camera, microphone, name, and permission controls shown by the design.\nBF-1.3: The prospective participant chooses the displayed permission action.\nBF-1.4: The client requests access and receives an outcome.\nBF-1.5: The client renders the media preview and current control states.\n\nAF-1: Turn off microphone or camera\n\n3a : The prospective participant turns the microphone or camera off.\n3b : The client renders the corresponding muted preview state.\n```\n\nAffected functional UI targets: div.video-tile, div.tile-mic, button[aria-label='Toggle camera'], button[aria-label='Toggle microphone'].\n\nRequired observable behavior after repair:\n\nAttach active MediaStream tracks to a live <video> element inside .video-tile when cameraEnabled is true (BF-1.5), properly stop/detach the video feed back to the avatar fallback when cameraEnabled is turned off, and render an explicit muted preview state/icon inside .tile-mic when microphoneEnabled is false (AF-1.3b)."
+    },
+    {
+      "defect_id": "DEF-UC01-02",
+      "fingerprint": "sha256:feff7daa70f91117e43ca091930d45ae63eff265ce4757638dfdf8a996162ad9",
+      "category": "flow",
+      "title": "Settings button opens permission-denied modal and repeat Go Live falsely resets permissions",
+      "description": "App.tsx:136 wires the 'Open settings' (...) icon button to setDialog(true), causing it to open the 'Allow camera and microphone' error dialog instead of device settings (BF-1.2), while other '...' controls have no action. Additionally, App.tsx:77-78 derives requestCamera = cameraAvailable && !cameraEnabled and requestMicrophone = microphoneAvailable && !microphoneEnabled, so clicking 'Go Live' or 'Retry' while both devices are active calls getUserMedia({ video: false, audio: false }), throws TypeError into catch (App.tsx:91-99), disables both devices, and opens the permission-denied dialog (BF-1.4).",
+      "reproduction_steps": [
+        "Open http://localhost:8080/ and click the '...' ('Open settings') button next to the microphone control.",
+        "Observe that the 'Allow camera and microphone' permission-denied modal opens erroneously.",
+        "Enter a valid name, click 'Go Live' to activate camera and microphone, then click 'Go Live' again (or open settings and click 'Retry').",
+        "Observe getUserMedia({ video: false, audio: false }) failing, turning both controls inactive, and opening the permission-denied modal."
+      ],
+      "scope": {
+        "affected_br_ids": [],
+        "affected_flow_ids": [
+          "BF-1"
+        ],
+        "affected_flow_step_ids": [
+          "BF-1.2",
+          "BF-1.4"
+        ],
+        "affected_api_ids": [],
+        "affected_ui_targets": [
+          "button[aria-label='Open settings']",
+          "button[aria-label='More options']",
+          "button.join-button",
+          "button.retry-button"
+        ],
+        "affected_files": [
+          "finalsource/fe/src/App.tsx"
+        ]
+      },
+      "evidence": [
+        {
+          "source_file": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/initial-audit-01/obs-uc01-bf1/ui-bf1-preview.txt",
+          "line_start": null,
+          "line_end": null,
+          "locator": "obs-uc01-bf1/ui-bf1-preview.txt",
+          "defect_finding": "Live observations of 'Open settings' opening the permission-denied modal and second 'Go Live' click reverting permissions.",
+          "content": "Runtime Observation: obs-uc01-bf1 (BF-1)\nEntry URL: http://localhost:8080/\n1. Initial load: Heading 'Get Started', chip 'You are the first to join', avatar 'K', unmuted .tile-mic, 'Toggle camera', 'Toggle microphone', 'Open settings', 'More options', input 'Enter name' (maxLength=50), disabled 'Go Live'. Zero role selector or VIEWER option rendered anywhere on page.\n2. Name validation (BR-RJPP-03):\n   - Whitespace '   ': Go Live remained disabled.\n   - 55-char input: truncated to 50 chars by maxLength=50; Go Live enabled.\n   - Clearing input: Go Live returned to disabled.\n   - Valid name 'Alice Test': avatar updated to 'AT'; Go Live enabled.\n3. Pre-permission clicks: Clicking 'Toggle camera' and 'Toggle microphone' before 'Go Live' produced no state/DOM change (.active absent; no getUserMedia invoked).\n4. First 'Go Live' click: Chromium headless auto-granted getUserMedia({video: true, audio: true}); both 'Toggle camera' and 'Toggle microphone' turned active (blue). However, DOM videoCount remained 0 and audioCount remained 0; .video-tile continued rendering only static 'AT' avatar + static mic icon (see obs-uc01-bf1/final_step_18.png).\n5. Second 'Go Live' click while active: Page triggered getUserMedia({video: false, audio: false}), caught rejection, deactivated both buttons, and opened 'Allow camera and microphone' dialog ('Permission was denied. Allow access in your browser settings, then retry.').\n6. 'Open settings' click: Clicking '...' ('Open settings') directly opened the 'Allow camera and microphone' permission-denied dialog instead of device settings. 'More options' did nothing."
+        },
+        {
+          "source_file": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/initial-audit-01/obs-uc01-ef1/final_step_34.png",
+          "line_start": null,
+          "line_end": null,
+          "locator": "obs-uc01-ef1/final_step_34.png",
+          "defect_finding": "Screenshot of the 'Allow camera and microphone' dialog falsely triggered when clicking 'Open settings' or re-clicking 'Go Live' while active.",
+          "content": "Screenshot showing modal dialog titled 'Allow camera and microphone' with text 'Permission was denied. Allow access in your browser settings, then retry.' and Close/Retry buttons."
+        },
+        {
+          "source_file": "finalsource/fe/src/App.tsx",
+          "line_start": null,
+          "line_end": null,
+          "locator": "finalsource/fe/src/App.tsx:77-99,136",
+          "defect_finding": "App.tsx:136 directly triggers permission dialog and App.tsx:77-99 calls getUserMedia({video:false,audio:false}) when already active.",
+          "content": "Sanitized Source Findings (source_revision: sha256:e3917a3de5654cc63353e2de58e3705258e14739abc9b3e048a5d672865f8515)\n\n1. finalsource/fe/src/App.tsx\n- L37-46: initialState hardcodes participantKey: 'local-preview', cameraAvailable: true, microphoneAvailable: true, cameraPermission: 'UNKNOWN', microphonePermission: 'UNKNOWN'.\n- L50: const [role] = useState<ParticipantRole>('HOST'); -> Role is hardcoded to 'HOST'. Zero UI control, URL param, or setter allows entering VIEWER role (making L74 and L106 VIEWER guards unreachable to users).\n- L61-66: updateName sets isReadyToJoin = trimmed.length > 0 && trimmed.length <= 50.\n- L68-103: requestPermissions computes requestCamera = preview.cameraAvailable && !preview.cameraEnabled and requestMicrophone = preview.microphoneAvailable && !preview.microphoneEnabled.\n  - L81: Calls navigator.mediaDevices.getUserMedia({ video: requestCamera, audio: requestMicrophone }). When both are already enabled (cameraEnabled: true, microphoneEnabled: true), clicking 'Go Live' or 'Retry' sends { video: false, audio: false }, throwing TypeError and entering catch (L91-99), falsely resetting active devices to false and opening dialog.\n  - L82: stream.getTracks().forEach((track) => track.stop()); immediately stops every acquired media track without attaching any MediaStream to a <video> element.\n- L105-110: toggle(kind) only toggles if permission === 'GRANTED'; pre-grant clicks are silent no-ops.\n- L124-127: .video-tile renders only static <div className=\"avatar\">{initials}</div> and <div className=\"tile-mic\"><Icon name=\"mic\" /></div>. Zero <video> or <audio> elements exist, and .tile-mic never renders a muted badge or slashed icon when microphoneEnabled is false.\n- L136: <button className=\"icon-button\" onClick={() => setDialog(true)} aria-label=\"Open settings\"> erroneously opens the Permission Denied dialog instead of settings.\n- L145-148: 'Go Live' button disabled when !preview.isReadyToJoin (no standalone permission trigger without name).\n\n2. finalsource/be/src/app.module.ts\n- L1-9: Imports only DatabaseModule and HealthController. Zero UC-01 preview/participant mutation endpoints or generated tables exist."
+        }
+      ],
+      "required_correction": "Affected Flow IDs: BF-1.\n\nAffected Flow step IDs: BF-1.2, BF-1.4.\n\nAuthoritative affected Flow steps:\n\n```text\nBF-1.2: The client presents the camera, microphone, name, and permission controls shown by the design.\n\nBF-1.4: The client requests access and receives an outcome.\n```\n\nComplete affected Flow definitions and outcome semantics:\n\n```text\nBF-1.1: The prospective participant opens the pre-join interface.\nBF-1.2: The client presents the camera, microphone, name, and permission controls shown by the design.\nBF-1.3: The prospective participant chooses the displayed permission action.\nBF-1.4: The client requests access and receives an outcome.\nBF-1.5: The client renders the media preview and current control states.\n```\n\nAffected functional UI targets: button[aria-label='Open settings'], button[aria-label='More options'], button.join-button, button.retry-button.\n\nRequired observable behavior after repair:\n\nRemove the erroneous setDialog(true) binding from the settings/options controls (BF-1.2) and ensure the permission-denied dialog only opens on real permission/media denial. Ensure invoking 'Go Live' or 'Retry' when permissions are already granted or active does not call getUserMedia({ video: false, audio: false }) or falsely mark permissions as DENIED (BF-1.4)."
+    },
+    {
+      "defect_id": "DEF-UC01-03",
+      "fingerprint": "sha256:9ed7f4f4ce09f1fa6a4a323c3141aa70aa186f6c3443187a972d3c8e9d5c3457",
+      "category": "ui",
+      "title": "Viewer role is unreachable from the pre-join web UI",
+      "description": "Although App.tsx:74,106 contain conditional guards checking role === 'VIEWER', App.tsx:50 hardcodes const [role] = useState<ParticipantRole>('HOST') with no UI control, route, or query parameter to select VIEWER. Real users on the web page cannot access or verify VIEWER muted-preview behavior (BR-RJPP-02).",
+      "reproduction_steps": [
+        "Open http://localhost:8080/ and inspect all visible UI controls and URL parameters.",
+        "Verify there is no control or parameter to switch participant role from HOST to VIEWER."
+      ],
+      "scope": {
+        "affected_br_ids": [
+          "BR-RJPP-02"
+        ],
+        "affected_flow_ids": [],
+        "affected_flow_step_ids": [],
+        "affected_api_ids": [],
+        "affected_ui_targets": [
+          "section.preview-shell"
+        ],
+        "affected_files": [
+          "finalsource/fe/src/App.tsx"
+        ]
+      },
+      "evidence": [
+        {
+          "source_file": "docs/02-construction/implementation/UC-01/runs/UC-01-GPT-5.6-LUNA/flow-accuracy/evidence/initial-audit-01/obs-uc01-bf1/ui-bf1-preview.txt",
+          "line_start": null,
+          "line_end": null,
+          "locator": "obs-uc01-bf1/ui-bf1-preview.txt",
+          "defect_finding": "Confirmed zero role selector or VIEWER mode control rendered in the live UI.",
+          "content": "Runtime Observation: obs-uc01-bf1 (BF-1)\nEntry URL: http://localhost:8080/\n1. Initial load: Heading 'Get Started', chip 'You are the first to join', avatar 'K', unmuted .tile-mic, 'Toggle camera', 'Toggle microphone', 'Open settings', 'More options', input 'Enter name' (maxLength=50), disabled 'Go Live'. Zero role selector or VIEWER option rendered anywhere on page.\n2. Name validation (BR-RJPP-03):\n   - Whitespace '   ': Go Live remained disabled.\n   - 55-char input: truncated to 50 chars by maxLength=50; Go Live enabled.\n   - Clearing input: Go Live returned to disabled.\n   - Valid name 'Alice Test': avatar updated to 'AT'; Go Live enabled.\n3. Pre-permission clicks: Clicking 'Toggle camera' and 'Toggle microphone' before 'Go Live' produced no state/DOM change (.active absent; no getUserMedia invoked).\n4. First 'Go Live' click: Chromium headless auto-granted getUserMedia({video: true, audio: true}); both 'Toggle camera' and 'Toggle microphone' turned active (blue). However, DOM videoCount remained 0 and audioCount remained 0; .video-tile continued rendering only static 'AT' avatar + static mic icon (see obs-uc01-bf1/final_step_18.png).\n5. Second 'Go Live' click while active: Page triggered getUserMedia({video: false, audio: false}), caught rejection, deactivated both buttons, and opened 'Allow camera and microphone' dialog ('Permission was denied. Allow access in your browser settings, then retry.').\n6. 'Open settings' click: Clicking '...' ('Open settings') directly opened the 'Allow camera and microphone' permission-denied dialog instead of device settings. 'More options' did nothing."
+        },
+        {
+          "source_file": "finalsource/fe/src/App.tsx",
+          "line_start": null,
+          "line_end": null,
+          "locator": "finalsource/fe/src/App.tsx:50,74,106",
+          "defect_finding": "App.tsx:50 hardcodes ParticipantRole to 'HOST' with no setter or input.",
+          "content": "Sanitized Source Findings (source_revision: sha256:e3917a3de5654cc63353e2de58e3705258e14739abc9b3e048a5d672865f8515)\n\n1. finalsource/fe/src/App.tsx\n- L37-46: initialState hardcodes participantKey: 'local-preview', cameraAvailable: true, microphoneAvailable: true, cameraPermission: 'UNKNOWN', microphonePermission: 'UNKNOWN'.\n- L50: const [role] = useState<ParticipantRole>('HOST'); -> Role is hardcoded to 'HOST'. Zero UI control, URL param, or setter allows entering VIEWER role (making L74 and L106 VIEWER guards unreachable to users).\n- L61-66: updateName sets isReadyToJoin = trimmed.length > 0 && trimmed.length <= 50.\n- L68-103: requestPermissions computes requestCamera = preview.cameraAvailable && !preview.cameraEnabled and requestMicrophone = preview.microphoneAvailable && !preview.microphoneEnabled.\n  - L81: Calls navigator.mediaDevices.getUserMedia({ video: requestCamera, audio: requestMicrophone }). When both are already enabled (cameraEnabled: true, microphoneEnabled: true), clicking 'Go Live' or 'Retry' sends { video: false, audio: false }, throwing TypeError and entering catch (L91-99), falsely resetting active devices to false and opening dialog.\n  - L82: stream.getTracks().forEach((track) => track.stop()); immediately stops every acquired media track without attaching any MediaStream to a <video> element.\n- L105-110: toggle(kind) only toggles if permission === 'GRANTED'; pre-grant clicks are silent no-ops.\n- L124-127: .video-tile renders only static <div className=\"avatar\">{initials}</div> and <div className=\"tile-mic\"><Icon name=\"mic\" /></div>. Zero <video> or <audio> elements exist, and .tile-mic never renders a muted badge or slashed icon when microphoneEnabled is false.\n- L136: <button className=\"icon-button\" onClick={() => setDialog(true)} aria-label=\"Open settings\"> erroneously opens the Permission Denied dialog instead of settings.\n- L145-148: 'Go Live' button disabled when !preview.isReadyToJoin (no standalone permission trigger without name).\n\n2. finalsource/be/src/app.module.ts\n- L1-9: Imports only DatabaseModule and HealthController. Zero UC-01 preview/participant mutation endpoints or generated tables exist."
+        }
+      ],
+      "required_correction": "Affected Business Rule IDs: BR-RJPP-02.\n\nAuthoritative Business Rule definitions:\n\n```ocl\nBR-RJPP-02 - Viewer Preview Muted\ncontext PreviewService::prepare(command: PreviewCommand): PreviewState\npost BR_RJPP_02_ViewerPreviewMuted:\n  command.role = ParticipantRole::VIEWER implies not result.cameraEnabled and not result.microphoneEnabled\n```\n\nAffected functional UI targets: section.preview-shell.\n\nRequired observable behavior after repair:\n\nExpose a user-accessible role selection mechanism (e.g. role selector control and/or URL/state configuration supported in the UI) so a participant can open the pre-join preview as ParticipantRole::VIEWER, and enforce that VIEWER preview keeps cameraEnabled and microphoneEnabled disabled (BR-RJPP-02)."
+    }
+  ]
+}

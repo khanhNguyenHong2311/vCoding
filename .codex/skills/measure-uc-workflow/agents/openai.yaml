@@ -1,0 +1,4 @@
+interface:
+  display_name: "Measure UC Workflow Tokens"
+  short_description: "Persist requested run telemetry"
+  default_prompt: "Use $measure-uc-workflow for exactly the telemetry action requested in this turn."

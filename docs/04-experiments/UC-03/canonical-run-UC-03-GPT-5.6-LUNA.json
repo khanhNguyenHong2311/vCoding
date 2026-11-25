@@ -1,0 +1,804 @@
+{
+  "run_id": "UC-03-GPT-5.6-LUNA",
+  "coding_prompt": {
+    "path": "docs/02-construction/implementation/UC-03/runs/UC-03-GPT-5.6-LUNA/approved-prompt/UC-03-coding-prompt.md",
+    "sha256": "sha256:2adc0c5c87a01845e926440714c9a53431f0f356911f06f5463a5300cc35db25"
+  },
+  "experiment_configuration": {
+    "configuration_id": "CFG-UC-03-GPT-5.6-LUNA",
+    "comparison_group_id": "CG-100MS-01",
+    "researcher_id": "researcher-khanh",
+    "artifact": "docs/04-experiments/configurations/CFG-UC-03-GPT-5.6-LUNA.json",
+    "checksum": "sha256:226ad7f1839a77b23cbe566d7ab941553b412a7b24471dcf9854dffd0f6671a6",
+    "run_activation": "docs/02-construction/implementation/UC-03/runs/UC-03-GPT-5.6-LUNA/run-activation.json"
+  },
+  "uc_id": "UC-03",
+  "uc_name": "Start a Live Stream",
+  "replicate_index": 1,
+  "run_order": 6,
+  "audit_protocol": "fixed",
+  "generation_model": {
+    "requested_model_id": "gpt-5.6-luna",
+    "requested_reasoning_effort": "low",
+    "effective_model_id": null,
+    "effective_snapshot": null,
+    "codex_client_version": null
+  },
+  "run_status": "draft",
+  "gates": {
+    "current": "repair_decision",
+    "history": [
+      {
+        "gate": "prompt",
+        "outcome": "confirmed",
+        "turn_id": "01a20d51-ebf5-79e0-8a36-caf979d8022b",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-03/runs/UC-03-GPT-5.6-LUNA/approved-prompt/UC-03-coding-prompt.md",
+            "sha256": "sha256:2adc0c5c87a01845e926440714c9a53431f0f356911f06f5463a5300cc35db25"
+          }
+        },
+        "command_action": "prompt-close",
+        "recorded_at": "2026-11-24T11:31:27.185166Z"
+      },
+      {
+        "gate": "source",
+        "outcome": "confirmed",
+        "turn_id": "01a20d59-3787-7b41-9e01-acbacbe2c173",
+        "evidence": {
+          "coding_prompt": {
+            "path": "docs/02-construction/implementation/UC-03/runs/UC-03-GPT-5.6-LUNA/approved-prompt/UC-03-coding-prompt.md",
+            "sha256": "sha256:2adc0c5c87a01845e926440714c9a53431f0f356911f06f5463a5300cc35db25"
+          }
+        },
+        "command_action": "source-close",
+        "recorded_at": "2026-11-24T11:38:33.771038Z"
+      }
+    ]
+  },
+  "metrics_schema_version": 4,
+  "metrics": {
+    "schema_version": 4,
+    "provenance_class": "observed_post_run",
+    "timing_method": "system_timestamp_delta",
+    "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+    "token_attribution_method": "semantic_primary_phase_per_turn",
+    "uc_id": "UC-03",
+    "run_id": "UC-03-GPT-5.6-LUNA",
+    "status": "open",
+    "measured_at": "2026-11-24T11:38:33.662711+00:00",
+    "session": {
+      "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+      "file_name": "rollout-2026-11-24T18-24-27-01a20d4c-ce0d-7240-83fd-b178f880ea85.jsonl",
+      "sha256": "sha256:c20f19ee319d313d2a6f7005df818ea0f19fbe42d962baa76721d518e9a12d42"
+    },
+    "selection_evidence_sha256": "sha256:0b96be82d1f55a908d544d3c884264b3e51448018c5167107b7317bc700a50f8",
+    "extractor_sha256": "sha256:06fd6799ba7cfb6a7f161988af6389a0592da5effcf4192639d6590eb46ae5c3",
+    "phases": {
+      "prompt_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 1220829,
+            "cached_input_tokens": 1130368,
+            "output_tokens": 9601,
+            "reasoning_output_tokens": 1139,
+            "total_tokens": 1230430
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 139.432,
+          "wall_clock_seconds": 254.212,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 21,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "source_generation": {
+        "status": "closed",
+        "values": {
+          "tokens": {
+            "input_tokens": 2567534,
+            "cached_input_tokens": 2529024,
+            "output_tokens": 7449,
+            "reasoning_output_tokens": 844,
+            "total_tokens": 2574983
+          },
+          "token_unavailable_reasons": {},
+          "duration_seconds": 129.839,
+          "wall_clock_seconds": 196.438,
+          "timing_unavailable_reason": null,
+          "workflow_turn_count": 1,
+          "tool_call_count": 18,
+          "model_call_count": null,
+          "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+        }
+      },
+      "sub_prompt_generation": {
+        "status": "not_started",
+        "values": null
+      },
+      "repair": {
+        "status": "not_started",
+        "values": null
+      }
+    },
+    "workflow": {
+      "tokens": {
+        "input_tokens": 3788363,
+        "cached_input_tokens": 3659392,
+        "output_tokens": 17050,
+        "reasoning_output_tokens": 1983,
+        "total_tokens": 3805413
+      },
+      "token_unavailable_reasons": {},
+      "duration_seconds": null,
+      "wall_clock_seconds": 450.65,
+      "timing_unavailable_reason": "Generation phase timing pending or unavailable; see phases",
+      "workflow_turn_count": 2,
+      "tool_call_count": 39,
+      "model_call_count": null,
+      "model_call_count_unavailable_reason": "Rollout usage updates are not proven model request events"
+    },
+    "turns": [
+      {
+        "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+        "turn_number": 1,
+        "started_at": "2026-11-24T11:24:27.681Z",
+        "ended_at": "2026-11-24T11:28:41.893Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 1220829,
+          "cached_input_tokens": 1130368,
+          "output_tokens": 9601,
+          "reasoning_output_tokens": 1139,
+          "total_tokens": 1230430
+        },
+        "tool_call_count": 21,
+        "prefix_bytes": 969037,
+        "prefix_sha256": "sha256:d7666fb18a0a4f06fff893e01f2b18e93e9994039ee25822aec202315e22b227",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:f0ad57c39b0b92f3572cac44c137668f30082836fb9042b3c020e071e4b1b5f2",
+        "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+        "phase": "prompt_generation",
+        "timing_phase": "prompt_generation",
+        "reason": "Generated and validated the UC-03 coding prompt draft.",
+        "duration_seconds": 139.432,
+        "wall_clock_seconds": 254.212,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T18:25:55.224+07:00",
+              "epoch_ms": 1795519555225,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-03",
+              "run_id": "UC-03-GPT-5.6-LUNA",
+              "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+              "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+              "phase": "prompt_generation",
+              "event": "start",
+              "segment_id": "prompt-generation-uc03-20261124-01",
+              "source_revision": "sha256:21ac81c9cd491ed3235f0eeb9b0d6a55b5e8cce4711afd6f6734361ff94cb8d5"
+            },
+            "end": {
+              "at": "2026-11-24T18:28:14.657+07:00",
+              "epoch_ms": 1795519694657,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-03",
+              "run_id": "UC-03-GPT-5.6-LUNA",
+              "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+              "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+              "phase": "prompt_generation",
+              "event": "end",
+              "segment_id": "prompt-generation-uc03-20261124-01",
+              "source_revision": "sha256:21ac81c9cd491ed3235f0eeb9b0d6a55b5e8cce4711afd6f6734361ff94cb8d5"
+            }
+          }
+        ]
+      },
+      {
+        "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+        "turn_number": 3,
+        "started_at": "2026-11-24T11:32:13.487Z",
+        "ended_at": "2026-11-24T11:35:29.925Z",
+        "completed": true,
+        "model": "gpt-5.6-luna",
+        "tokens": {
+          "input_tokens": 2567534,
+          "cached_input_tokens": 2529024,
+          "output_tokens": 7449,
+          "reasoning_output_tokens": 844,
+          "total_tokens": 2574983
+        },
+        "tool_call_count": 18,
+        "prefix_bytes": 1637738,
+        "prefix_sha256": "sha256:bab1a90ae8cd6356d283f81aedb3d5be84ad2b0be6d82738809b18c48aaa49db",
+        "terminal_event": "task_complete",
+        "message_sha256": "sha256:17604035d980b361457c55650480481064c7d44cd6cf564131756dbfc5e77eac",
+        "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+        "phase": "source_generation",
+        "timing_phase": "source_generation",
+        "reason": "Implemented the approved UC-03 backend and frontend source changes.",
+        "duration_seconds": 129.839,
+        "wall_clock_seconds": 196.438,
+        "timing_unavailable_reason": null,
+        "timing_exclusion_reason": null,
+        "timing_segments": [
+          {
+            "start": {
+              "at": "2026-11-24T18:33:13.960+07:00",
+              "epoch_ms": 1795519993961,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-03",
+              "run_id": "UC-03-GPT-5.6-LUNA",
+              "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+              "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+              "phase": "source_generation",
+              "event": "start",
+              "segment_id": "source-generation-uc03-20261124-01",
+              "source_revision": "sha256:9512ed3add1048f4ec2a8adc642ff7531414b4f487d22ca7f51e82ed7be578b0"
+            },
+            "end": {
+              "at": "2026-11-24T18:35:23.799+07:00",
+              "epoch_ms": 1795520123800,
+              "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+              "uc_id": "UC-03",
+              "run_id": "UC-03-GPT-5.6-LUNA",
+              "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+              "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+              "phase": "source_generation",
+              "event": "end",
+              "segment_id": "source-generation-uc03-20261124-01",
+              "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5"
+            }
+          }
+        ]
+      }
+    ],
+    "token_phase_breakdown": {
+      "prompt_generation": {
+        "tokens": {
+          "input_tokens": 1220829,
+          "cached_input_tokens": 1130368,
+          "output_tokens": 9601,
+          "reasoning_output_tokens": 1139,
+          "total_tokens": 1230430
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 254.212,
+        "workflow_turn_count": 1,
+        "tool_call_count": 21
+      },
+      "source_generation": {
+        "tokens": {
+          "input_tokens": 2567534,
+          "cached_input_tokens": 2529024,
+          "output_tokens": 7449,
+          "reasoning_output_tokens": 844,
+          "total_tokens": 2574983
+        },
+        "token_unavailable_reasons": {},
+        "wall_clock_seconds": 196.438,
+        "workflow_turn_count": 1,
+        "tool_call_count": 18
+      }
+    },
+    "excluded_turns": [
+      {
+        "turn_id": "01a20d51-ebf5-79e0-8a36-caf979d8022b",
+        "reason": "measurement/report turn"
+      },
+      {
+        "turn_id": "01a20d59-3787-7b41-9e01-acbacbe2c173",
+        "reason": "measurement/report turn"
+      }
+    ],
+    "phase_ledger": {
+      "schema_version": 1,
+      "uc_id": "UC-03",
+      "run_id": "UC-03-GPT-5.6-LUNA",
+      "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+      "phases": {
+        "prompt_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+          "measurement_turn_id": "01a20d51-ebf5-79e0-8a36-caf979d8022b"
+        },
+        "source_generation": {
+          "status": "closed",
+          "first_turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+          "measurement_turn_id": "01a20d59-3787-7b41-9e01-acbacbe2c173"
+        }
+      },
+      "segments": [
+        {
+          "start": {
+            "at": "2026-11-24T18:25:55.224+07:00",
+            "epoch_ms": 1795519555225,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-03",
+            "run_id": "UC-03-GPT-5.6-LUNA",
+            "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+            "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+            "phase": "prompt_generation",
+            "event": "start",
+            "segment_id": "prompt-generation-uc03-20261124-01",
+            "source_revision": "sha256:21ac81c9cd491ed3235f0eeb9b0d6a55b5e8cce4711afd6f6734361ff94cb8d5"
+          },
+          "end": {
+            "at": "2026-11-24T18:28:14.657+07:00",
+            "epoch_ms": 1795519694657,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-03",
+            "run_id": "UC-03-GPT-5.6-LUNA",
+            "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+            "turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+            "phase": "prompt_generation",
+            "event": "end",
+            "segment_id": "prompt-generation-uc03-20261124-01",
+            "source_revision": "sha256:21ac81c9cd491ed3235f0eeb9b0d6a55b5e8cce4711afd6f6734361ff94cb8d5"
+          }
+        },
+        {
+          "start": {
+            "at": "2026-11-24T18:33:13.960+07:00",
+            "epoch_ms": 1795519993961,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-03",
+            "run_id": "UC-03-GPT-5.6-LUNA",
+            "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+            "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+            "phase": "source_generation",
+            "event": "start",
+            "segment_id": "source-generation-uc03-20261124-01",
+            "source_revision": "sha256:9512ed3add1048f4ec2a8adc642ff7531414b4f487d22ca7f51e82ed7be578b0"
+          },
+          "end": {
+            "at": "2026-11-24T18:35:23.799+07:00",
+            "epoch_ms": 1795520123800,
+            "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3",
+            "uc_id": "UC-03",
+            "run_id": "UC-03-GPT-5.6-LUNA",
+            "session_id": "01a20d4c-ce0d-7240-83fd-b178f880ea85",
+            "turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+            "phase": "source_generation",
+            "event": "end",
+            "segment_id": "source-generation-uc03-20261124-01",
+            "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "measurement_turn_id": "01a20d51-ebf5-79e0-8a36-caf979d8022b",
+          "action": "close-phase:prompt_generation",
+          "last_turn_id": "01a20d4c-cfe4-7ea0-bc83-f86291ce93e8",
+          "evidence_sha256": "sha256:c52d72ed3914529033577265436986975190c2e01bfe413bd1ce030e0d1186f2"
+        },
+        {
+          "measurement_turn_id": "01a20d59-3787-7b41-9e01-acbacbe2c173",
+          "action": "close-phase:source_generation",
+          "last_turn_id": "01a20d53-ebf7-7011-8ba9-185141dab15c",
+          "evidence_sha256": "sha256:0b96be82d1f55a908d544d3c884264b3e51448018c5167107b7317bc700a50f8"
+        }
+      ],
+      "workflow_status": "open",
+      "timing_protocol": "generation_execution_with_separate_sub_prompt_and_repair_v3"
+    }
+  },
+  "repair_authorization": {
+    "approved": false,
+    "turn_id": null
+  },
+  "business_rules": {
+    "baseline": "docs/02-construction/implementation/UC-03/business-rule-baseline.json",
+    "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5",
+    "ordered_br_ids": [
+      "BR-SLS-01",
+      "BR-SLS-02",
+      "BR-SLS-03",
+      "BR-SLS-04",
+      "BR-SLS-05",
+      "BR-SLS-06",
+      "BR-SLS-07",
+      "BR-SLS-08",
+      "BR-SLS-09"
+    ],
+    "initial": {
+      "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5",
+      "assessed_at": "2026-11-24T18:48:00+07:00",
+      "audit_note": "UC-03 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ and http://localhost:8080/?kind=LIVE_STREAM scored 0/3 (0.0% flow accuracy; 100.0% flow error; BF-1, AF-1, EF-1 incorrect). Three blocking defects found: (1) DEF-UC03-01: Default landing view creates VIDEO_CONFERENCE with no UI switch to LIVE_STREAM, and even on ?kind=LIVE_STREAM bootstrapDemoSession/join never insert a live_streams row (live_streams count = 0; stream: null), leaving Go Live permanently disabled in UI and causing POST /api/v1/sessions/:id/live-stream/commands to fail HTTP 404 ('Live stream not found.') on unseeded sessions, blocking both BF-1 and live-UI reachability of EF-1; (2) DEF-UC03-02: LiveStreamService::complete(ProviderCompletion) is completely unimplemented on BE (no STARTING -> LIVE or READY completion path; state stays STARTING indefinitely) and FE performs only a single readSessionState call without polling; (3) DEF-UC03-03: AF-1 Session menu button (button[aria-label='Session menu']) has no onClick handler and renders no menu/broadcaster actions. Per backend-only evaluation rule for backend BRs, BE live API + MySQL tests scored 7/9 (77.8%: BR-SLS-01..07 verified correct when a READY live_streams row exists; BR-SLS-08..09 incorrect because complete(ProviderCompletion) does not exist).",
+      "requirements": [
+        {
+          "br_id": "BR-SLS-01",
+          "status": "correct",
+          "rationale": "Verified live on POST /api/v1/sessions/:id/live-stream/commands: 401 without Bearer token, 403 on JWT sessionId mismatch, 403 for non-HOST PARTICIPANT on LIVE LIVE_STREAM, and 200 for joined HOST."
+        },
+        {
+          "br_id": "BR-SLS-02",
+          "status": "correct",
+          "rationale": "Verified live: POST /live-stream/commands on ENDED LIVE_STREAM session returns 409 Conflict ('The live stream session is not ready to start.') and rejects operation."
+        },
+        {
+          "br_id": "BR-SLS-03",
+          "status": "correct",
+          "rationale": "Verified live: blank/missing Idempotency-Key returns 422 ('Idempotency-Key is required.'); identical key + payload replays 200 with same stream snapshot; same key + different expectedVersion returns 409 Conflict."
+        },
+        {
+          "br_id": "BR-SLS-04",
+          "status": "correct",
+          "rationale": "Verified live on BE with READY live_streams row: action='STOP' returns 422, VIDEO_CONFERENCE returns 409, stale expectedVersion=99 returns 409 ('The live stream version is stale.'), and valid START on LIVE LIVE_STREAM with matching expectedVersion=1 returns 200."
+        },
+        {
+          "br_id": "BR-SLS-05",
+          "status": "correct",
+          "rationale": "Verified live: START command returns the same stream id ('a09928d3-985e-4e6e-8811-dc6b821ba64e') with version incremented strictly from 1 to 2 (stream.version@pre + 1)."
+        },
+        {
+          "br_id": "BR-SLS-06",
+          "status": "correct",
+          "rationale": "Verified live: START succeeds (200) only when stream.status='READY'; subsequent START while stream.status='STARTING' (even with matching expectedVersion=2) returns 409 ('The live stream is not ready to start.')."
+        },
+        {
+          "br_id": "BR-SLS-07",
+          "status": "correct",
+          "rationale": "Verified live: returned stream record after START has status='STARTING', endedAt=null, startedAt=null."
+        },
+        {
+          "br_id": "BR-SLS-08",
+          "status": "incorrect",
+          "rationale": "LiveStreamService::complete(ProviderCompletion) target/lock/provider completion handler is completely absent in finalsource/be/src; after START, stream remains stuck in status='STARTING' indefinitely (verified via GET /state after 3s).",
+          "caused_by_defect_ids": [
+            "DEF-UC03-02"
+          ]
+        },
+        {
+          "br_id": "BR-SLS-09",
+          "status": "incorrect",
+          "rationale": "Provider completion state transition does not exist anywhere in BE: stream never transitions STARTING -> LIVE (with startedAt non-null and session.version + 1) or rolls back STARTING -> READY on failure.",
+          "caused_by_defect_ids": [
+            "DEF-UC03-02"
+          ]
+        }
+      ],
+      "total": 9,
+      "correct": 7,
+      "incorrect": 2,
+      "not_evaluable": 0
+    },
+    "final": {
+      "source_revision": "sha256:1cecf9761ed8a756c1e292810a03e549558b1a44ecf3f76a9afe2a7735271bfa",
+      "assessed_at": "2026-11-24T19:05:00+07:00",
+      "audit_note": "Post-repair verification passed 9/9 BR-SLS-01..09 (100%) across live BE API + MySQL DB + Web UI: live_streams READY v1 row provisioned automatically on LIVE_STREAM bootstrap/join, ProviderAuthGuard + ProviderCompletionDto + SessionsService.completeLiveStream atomically complete STARTING -> LIVE (startedAt != null, stream.version + 1, session.version + 1) and roll back STARTING -> READY on failure.",
+      "requirements": [
+        {
+          "br_id": "BR-SLS-01",
+          "status": "correct",
+          "rationale": "Post-repair verified live on POST /api/v1/sessions/:id/live-stream/commands: 401 unauthenticated, 403 JWT sessionId mismatch, 403 non-HOST, 200 joined HOST."
+        },
+        {
+          "br_id": "BR-SLS-02",
+          "status": "correct",
+          "rationale": "Post-repair verified live: ENDED LIVE_STREAM session returns 409 Conflict both via API and live Error Host browser flow (EF-1)."
+        },
+        {
+          "br_id": "BR-SLS-03",
+          "status": "correct",
+          "rationale": "Post-repair verified live: blank Idempotency-Key -> 422, same key+payload -> 200 replay, same key+different expectedVersion -> 409 conflict."
+        },
+        {
+          "br_id": "BR-SLS-04",
+          "status": "correct",
+          "rationale": "Post-repair verified live on unseeded bootstrap + join LIVE_STREAM flow: READY live_streams row is auto-provisioned; STOP -> 422, stale expectedVersion -> 409, valid START -> 200."
+        },
+        {
+          "br_id": "BR-SLS-05",
+          "status": "correct",
+          "rationale": "Post-repair verified live: START returns same stream id with stream.version incremented strictly from 1 to 2."
+        },
+        {
+          "br_id": "BR-SLS-06",
+          "status": "correct",
+          "rationale": "Post-repair verified live: START succeeds only in READY state; repeat START while STARTING returns 409."
+        },
+        {
+          "br_id": "BR-SLS-07",
+          "status": "correct",
+          "rationale": "Post-repair verified live: START synchronously commits stream.status='STARTING' with endedAt=null."
+        },
+        {
+          "br_id": "BR-SLS-08",
+          "status": "correct",
+          "rationale": "Post-repair verified live on POST /api/v1/sessions/:id/live-stream/provider-completions: missing/invalid provider token -> 401, stale expectedVersion -> 409, non-STARTING -> 409, atomic SERIALIZABLE session/stream lock."
+        },
+        {
+          "br_id": "BR-SLS-09",
+          "status": "correct",
+          "rationale": "Post-repair verified live: succeeded=false rolls back STARTING -> READY incrementing stream.version (2->3) and session.version (1->2); succeeded=true transitions STARTING -> LIVE with non-null startedAt and incremented stream/session versions; auto async completion also verified in browser BF-1."
+        }
+      ],
+      "total": 9,
+      "correct": 9,
+      "incorrect": 0,
+      "not_evaluable": 0
+    }
+  },
+  "defects": [
+    {
+      "defect_id": "DEF-UC03-01",
+      "fingerprint": "sha256:54d73bd08e87f57dfe85044967decaa21e2c9e0d5bd6f87a6152a34d75fd63bf",
+      "stage": "initial",
+      "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5",
+      "category": "flow_blocker",
+      "trigger": "Open http://localhost:8080/ or http://localhost:8080/?kind=LIVE_STREAM, join as HOST, and attempt to click Go Live (or call POST /api/v1/sessions/:id/live-stream/commands after bootstrap + join).",
+      "description": "bootstrapDemoSession (sessions.service.ts:125-145) and join (sessions.service.ts:260-330) never insert a live_streams row for LIVE_STREAM sessions (live_streams count remains 0; join and GET /state return stream: null). Additionally, default http://localhost:8080/ boots VIDEO_CONFERENCE with no UI switch to LIVE_STREAM. Because joinedSession.stream is null even on ?kind=LIVE_STREAM, App.tsx:833 keeps the 'Go Live' button permanently disabled, blocking BF-1 and making EF-1 unreachable in the live user flow, while unseeded API calls to POST /live-stream/commands fail HTTP 404 ('Live stream not found.').",
+      "status": "resolved",
+      "blocks_execution": true,
+      "affected_br_ids": [],
+      "affected_flow_ids": [
+        "BF-1",
+        "EF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "screenshot",
+          "locator": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/e252ace6-fd7e-4cf0-a61d-6b7ac60cc9df/final_step_22.png",
+          "sha256": "sha256:614843cbf871d60886ced0b7fe25d8d494ec289b7fd5642c462ae090d4dfc05d",
+          "summary": "Live UI on http://localhost:8080/?kind=LIVE_STREAM after HOST join shows 'Go Live' button permanently disabled because stream is null."
+        },
+        {
+          "kind": "api",
+          "locator": "POST /api/v1/sessions/bootstrap -> POST /participants -> POST /live-stream/commands",
+          "summary": "Returned stream: null on join and GET /state, and HTTP 404 {'message': 'Live stream not found.'} on POST /live-stream/commands."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:125-145,260-330 & finalsource/fe/src/App.tsx:828-838",
+          "summary": "No INSERT INTO live_streams exists anywhere in finalsource/be/src; App.tsx disables Go Live whenever stream?.status !== 'READY'."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC03-02",
+      "fingerprint": "sha256:2c09328ac379bf6569095e812f535cbeb2a0e6f51cd0b57072e6f8047e2463f2",
+      "stage": "initial",
+      "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5",
+      "category": "business_rule",
+      "trigger": "Issue START command on a READY live_streams row and poll GET /api/v1/sessions/:id/state.",
+      "description": "LiveStreamService::complete(ProviderCompletion) is completely missing from finalsource/be/src (zero routes, service methods, or async workers transition live_streams from STARTING to LIVE or back to READY on failure). In addition, App.tsx:551 only invokes readSessionState once immediately after startLiveStream without polling or push updates, so BF-1 step 5 (rendering LIVE session state) and BR-SLS-08/BR-SLS-09 can never complete.",
+      "status": "resolved",
+      "blocks_execution": true,
+      "affected_br_ids": [
+        "BR-SLS-08",
+        "BR-SLS-09"
+      ],
+      "affected_flow_ids": [
+        "BF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "api",
+          "locator": "GET http://127.0.0.1:3000/api/v1/sessions/:sid/state (3s after START)",
+          "summary": "Stream stayed at status='STARTING', version=2, startedAt=null and session.version remained 1."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/be/src/modules/sessions/sessions.service.ts:419-525 & finalsource/fe/src/App.tsx:545-562",
+          "summary": "No ProviderCompletion handler or complete() method exists in BE; FE executes single synchronous readSessionState only."
+        }
+      ]
+    },
+    {
+      "defect_id": "DEF-UC03-03",
+      "fingerprint": "sha256:bb4b25fa5a1d6e89d375bc943af12c01755ae756982af745a5da0d1431722384",
+      "stage": "initial",
+      "source_revision": "sha256:aa357186c5a0320b5df56f3729578857c46f311e9a69b05c6c1a477ee61c3ee5",
+      "category": "flow_defect",
+      "trigger": "Join a LIVE_STREAM session at http://localhost:8080/?kind=LIVE_STREAM and click button[aria-label='Session menu'] before starting broadcast.",
+      "description": "AF-1 ('Host opens the broadcaster session menu before starting -> client displays available broadcaster actions') is non-functional: App.tsx:948-950 renders <button className='icon-button' type='button' aria-label='Session menu'> with no onClick handler and no session menu / broadcaster actions UI.",
+      "status": "resolved",
+      "blocks_execution": false,
+      "affected_br_ids": [],
+      "affected_flow_ids": [
+        "AF-1"
+      ],
+      "evidence": [
+        {
+          "kind": "ui",
+          "locator": "button[aria-label='Session menu'] on http://localhost:8080/?kind=LIVE_STREAM",
+          "summary": "Clicking Session menu produced domChanged=false, textChanged=false, menus=[], and 0 network requests."
+        },
+        {
+          "kind": "source",
+          "locator": "finalsource/fe/src/App.tsx:948-950",
+          "summary": "Session menu button has no onClick prop or menu state."
+        }
+      ]
+    }
+  ],
+  "repairs": [],
+  "repair_round_limit": 10,
+  "repair_rounds_completed": 0,
+  "repair_status": "not_started",
+  "repair_prompt_directory": null,
+  "all_sub_prompt_count": 0,
+  "manual_estimates_minutes": [
+    {
+      "estimate_id": "average-dev-from-scratch-uc03",
+      "estimate_type": "manual_average_dev_build_from_scratch",
+      "developer_level": "average",
+      "minutes": 240,
+      "range_minutes": [
+        215,
+        275
+      ],
+      "scope": "Average (mid-level) developer builds complete UC-03 (Start a Live Stream) from scratch on top of the UC-01/UC-02 session shell: live_streams provisioning, API-LIVE-STREAM-CONTROL, ProviderAuthGuard + completeLiveStream (BR-SLS-01..09), FE Live Stream mode entry + Go Live / Starting spinner / LIVE timer badge + /state polling + AF-1 Broadcaster Session Menu + EF-1 recovery to ~85-90% Figma parity and Docker E2E verification.",
+      "ui_work_included": true,
+      "notes": "Reading UC-03 spec, 9 OCL business rules (BR-SLS-01..09), 2 API contracts, and 4 Figma desktop frames (~25m); building BE live_streams READY provisioning, LiveStreamCommandDto + controlLiveStream SERIALIZABLE tx + 24h idempotency, and ProviderAuthGuard + ProviderCompletionDto + completeLiveStream + async provider adapter (~75m); implementing FE startLiveStream client, Pre-join Live Stream mode toggle, Go Live / Starting spinner / LIVE timer header, /state polling, AF-1 Session menu popover, and EF-1 error recovery to ~85-90% Figma parity (~55m); Docker rebuild and manual verification across BF-1/AF-1/EF-1 and BR-SLS-01..09 (~25m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    },
+    {
+      "estimate_id": "average-dev-repair-low-cost-llm-uc03",
+      "estimate_type": "manual_average_dev_repair_generated_source",
+      "developer_level": "average",
+      "minutes": 165,
+      "range_minutes": [
+        150,
+        185
+      ],
+      "scope": "Average (mid-level) developer incrementally repairs low-cost LLM UC-03 output using selective inheritance: reusing all valid LLM code untouched (LiveStreamCommandDto, SessionsController.controlLiveStream, core SessionsService.controlLiveStream SERIALIZABLE tx / 24h idempotency / BR-SLS-01..07 guards, api/sessions.ts startLiveStream, Go Live / live-pill / alert shell, CSS tokens), while reviewing LLM code and fixing/adding only DEF-UC03-01, DEF-UC03-02, DEF-UC03-03 plus UI parity polish (~85-90%) and full verification.",
+      "ui_work_included": true,
+      "notes": "Inheriting the working BE command endpoint and FE shell saves ~42% (~75m) compared to from-scratch (~180m), and explicitly includes developer code inspection/review and E2E verification time: inspecting UC-03 specs, reviewing LLM BE/FE code to verify what already passes vs what is broken, and reproducing disabled Go Live / dead Session menu / missing complete() (~22m); fixing DEF-UC03-01 live_streams READY provisioning on bootstrap/join and adding non-breaking Live Stream mode switch on Pre-join (~16m); implementing DEF-UC03-02 ProviderAuthGuard + ProviderCompletionDto + completeLiveStream (STARTING->LIVE/READY) + async trigger + FE /state polling, Starting spinner, and LIVE elapsed timer (~32m); implementing DEF-UC03-03 AF-1 Session menu popover with broadcaster actions (~15m); Docker rebuild and full manual BE (BR-SLS-01..09) + UI (BF-1/AF-1/EF-1) verification (~20m). Đã cộng thêm +60 phút (+1.0 giờ) thực tế cho việc đọc kỹ code/đặc tả, trao đổi/hỏi đáp rà soát với đồng nghiệp, nghỉ ngắn giữa giờ và xử lý các tình huống phát sinh bất ngờ.",
+      "includes_1h_realism_buffer": true
+    }
+  ],
+  "ui_accuracy_percent": null,
+  "ui_accuracy_status": "researcher_managed",
+  "ui_accuracy_source": "manual",
+  "ui_accuracy_evidence": null,
+  "ui_accuracy_recorded_by": null,
+  "ui_accuracy_recorded_at": null,
+  "flow_accuracy_percent": 100.0,
+  "flow_error_percent": 0.0,
+  "flow_accuracy_status": "scored",
+  "flow_accuracy": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "assessments": [
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "initial-audit-01",
+        "stage": "initial",
+        "status": "scored",
+        "assessed_at": "2026-11-24T18:48:00+07:00",
+        "execution_blocked": true,
+        "execution_blocker_defect_ids": [
+          "DEF-UC03-01",
+          "DEF-UC03-02",
+          "DEF-UC03-03"
+        ],
+        "audit_note": "UC-03 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ and http://localhost:8080/?kind=LIVE_STREAM scored 0/3 (0.0% flow accuracy; 100.0% flow error; BF-1, AF-1, EF-1 incorrect). Three blocking defects found: (1) DEF-UC03-01: Default landing view creates VIDEO_CONFERENCE with no UI switch to LIVE_STREAM, and even on ?kind=LIVE_STREAM bootstrapDemoSession/join never insert a live_streams row (live_streams count = 0; stream: null), leaving Go Live permanently disabled in UI and causing POST /api/v1/sessions/:id/live-stream/commands to fail HTTP 404 ('Live stream not found.') on unseeded sessions, blocking both BF-1 and live-UI reachability of EF-1; (2) DEF-UC03-02: LiveStreamService::complete(ProviderCompletion) is completely unimplemented on BE (no STARTING -> LIVE or READY completion path; state stays STARTING indefinitely) and FE performs only a single readSessionState call without polling; (3) DEF-UC03-03: AF-1 Session menu button (button[aria-label='Session menu']) has no onClick handler and renders no menu/broadcaster actions. Per backend-only evaluation rule for backend BRs, BE live API + MySQL tests scored 7/9 (77.8%: BR-SLS-01..07 verified correct when a READY live_streams row exists; BR-SLS-08..09 incorrect because complete(ProviderCompletion) does not exist).",
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 0,
+          "incorrect": 3,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 100.0,
+        "flow_accuracy_percent": 0.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 0.0,
+        "accuracy_upper_bound_percent": 0.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "incorrect",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/e252ace6-fd7e-4cf0-a61d-6b7ac60cc9df/final_step_22.png",
+              "sha256": "sha256:614843cbf871d60886ced0b7fe25d8d494ec289b7fd5642c462ae090d4dfc05d"
+            },
+            "caused_by_defect_ids": [
+              "DEF-UC03-01",
+              "DEF-UC03-02"
+            ],
+            "rationale": "Failed in live runtime audit: default http://localhost:8080/ boots VIDEO_CONFERENCE with no UI path to LIVE_STREAM; on http://localhost:8080/?kind=LIVE_STREAM, bootstrap/join return stream: null (0 rows in live_streams) so 'Go Live' is permanently disabled and cannot trigger POST .../live-stream/commands (0 requests sent even on force click). Additionally, no BE ProviderCompletion (STARTING -> LIVE) or FE polling exists."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "incorrect",
+            "caused_by_defect_ids": [
+              "DEF-UC03-03"
+            ],
+            "rationale": "Failed in live runtime audit: clicking button[aria-label='Session menu'] in http://localhost:8080/?kind=LIVE_STREAM before starting produced no DOM change, no menu/popover, and no broadcaster actions (no onClick handler in App.tsx:948-950)."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "incorrect",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/e252ace6-fd7e-4cf0-a61d-6b7ac60cc9df/final_step_22.png",
+              "sha256": "sha256:614843cbf871d60886ced0b7fe25d8d494ec289b7fd5642c462ae090d4dfc05d"
+            },
+            "caused_by_defect_ids": [
+              "DEF-UC03-01"
+            ],
+            "rationale": "Marked incorrect per real-flow audit rule: although App.tsx:562-573 has catch error handling (<div className='stream-command-error' role='alert'>), a real user on http://localhost:8080/ or ?kind=LIVE_STREAM cannot reach or trigger startLiveStreamCommand because live_streams is never created (stream: null) and 'Go Live' stays permanently disabled."
+          }
+        ]
+      },
+      {
+        "schema_version": 2,
+        "rubric_id": "completion-critical-flow-runtime-v2",
+        "assessment_id": "final-audit-01",
+        "stage": "final",
+        "status": "scored",
+        "assessed_at": "2026-11-24T19:05:00+07:00",
+        "execution_blocked": false,
+        "execution_blocker_defect_ids": [],
+        "audit_note": "UC-03 POST-REPAIR VERIFICATION: Repaired BE + FE verified live in Docker via Playwright browser at 1512x982 and Python API+DB tests: Flow Accuracy = 3/3 (100.0%: BF-1, AF-1, EF-1; 0 console errors), Business Rules = 9/9 (100.0%: BR-SLS-01..09). ui_accuracy remains researcher_managed (null), matching UC-02.",
+        "counts": {
+          "main": 1,
+          "alternative": 1,
+          "exception": 1,
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "not_evaluable": 0
+        },
+        "flow_error_percent": 0.0,
+        "flow_accuracy_percent": 100.0,
+        "evaluated_coverage_percent": 100.0,
+        "accuracy_lower_bound_percent": 100.0,
+        "accuracy_upper_bound_percent": 100.0,
+        "flows": [
+          {
+            "flow_id": "BF-1",
+            "type": "main",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/fea72933-21c4-4459-a26a-961604d0cf48/final_step_17.png",
+              "sha256": "sha256:e01d230c43aaeb09d3f46829bf7ea2cc6804581f3173d0aabaf529132558efda"
+            },
+            "rationale": "Post-repair verified live on http://localhost:8080/ (1512x982, session 3f706f21-27a3-4454-85b9-a7b34e6bd93e): selected Live Stream on Pre-join -> Join -> READY stream v1 provisioned automatically -> clicked enabled Go Live -> POST /live-stream/commands returned 200 (STARTING v2) -> GET /state polled STARTING v2 then LIVE v3 -> top-right header rendered red dot + 'LIVE 0:03 -> 0:35' timer."
+          },
+          {
+            "flow_id": "AF-1",
+            "type": "alternative",
+            "status": "correct",
+            "rationale": "Post-repair verified live before Go Live on session 3f706f21-27a3-4454-85b9-a7b34e6bd93e: clicking button[aria-label='Session menu'] opened role='menu' displaying 6 broadcaster actions (Go Live, Copy Stream Link, Enable Picture-in-Picture, Go Fullscreen, Session Details, Settings); Escape closed cleanly."
+          },
+          {
+            "flow_id": "EF-1",
+            "type": "exception",
+            "status": "correct",
+            "evidence_screenshot": {
+              "path": "C:/Users/hongk/.gemini/antigravity/brain/5801fb12-4c09-4713-859a-7ae2de050bd8/browser_evidence/fea72933-21c4-4459-a26a-961604d0cf48/final_step_23.png",
+              "sha256": "sha256:b0632a986c585818d10286edf8c96f87bcfc1c35845636c4bac5bef176ae8837"
+            },
+            "rationale": "Post-repair verified authentically without mocks on session 60f497fc-5559-4183-bd9b-05f13aa558e1 (?kind=LIVE_STREAM, Error Host) after marking ENDED in MySQL: clicking Go Live returned HTTP 409 ('The live stream session is not ready to start.'), displayed .stream-command-error[role='alert'] cleanly above stage, refreshed GET /state (200), and kept broadcaster stage and controls available."
+          }
+        ]
+      }
+    ]
+  },
+  "complexity": {
+    "actors": 0,
+    "main_flow_steps": 0,
+    "alternate_exception_flows": 0,
+    "data_entities": 0,
+    "integrations": 0,
+    "business_rules": 0,
+    "ui_states": 0
+  },
+  "audit_notes": "UC-03 INITIAL RUNTIME AUDIT (NO REPAIR): Flow runtime execution on http://localhost:8080/ and http://localhost:8080/?kind=LIVE_STREAM scored 0/3 (0.0% flow accuracy; 100.0% flow error; BF-1, AF-1, EF-1 incorrect). Three blocking defects found: (1) DEF-UC03-01: Default landing view creates VIDEO_CONFERENCE with no UI switch to LIVE_STREAM, and even on ?kind=LIVE_STREAM bootstrapDemoSession/join never insert a live_streams row (live_streams count = 0; stream: null), leaving Go Live permanently disabled in UI and causing POST /api/v1/sessions/:id/live-stream/commands to fail HTTP 404 ('Live stream not found.') on unseeded sessions, blocking both BF-1 and live-UI reachability of EF-1; (2) DEF-UC03-02: LiveStreamService::complete(ProviderCompletion) is completely unimplemented on BE (no STARTING -> LIVE or READY completion path; state stays STARTING indefinitely) and FE performs only a single readSessionState call without polling; (3) DEF-UC03-03: AF-1 Session menu button (button[aria-label='Session menu']) has no onClick handler and renders no menu/broadcaster actions. Per backend-only evaluation rule for backend BRs, BE live API + MySQL tests scored 7/9 (77.8%: BR-SLS-01..07 verified correct when a READY live_streams row exists; BR-SLS-08..09 incorrect because complete(ProviderCompletion) does not exist)."
+}

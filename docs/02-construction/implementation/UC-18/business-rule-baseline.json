@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "artifact_type": "business-rule-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-18",
+  "business_rule_path": "docs/01-inception/business-rules/uc-18-end-a-session-for-everyone-business-rules.md",
+  "business_rule_sha256": "sha256:775c78d297c4e93252d2ebde9ee65edebb660d9d3e23cfafd0be63bfd0925014",
+  "ordered_br_ids": [
+    "BR-ESE-01",
+    "BR-ESE-02",
+    "BR-ESE-03",
+    "BR-ESE-04",
+    "BR-ESE-05",
+    "BR-ESE-06",
+    "BR-ESE-07",
+    "BR-ESE-08",
+    "BR-ESE-09",
+    "BR-ESE-10",
+    "BR-ESE-11"
+  ],
+  "frozen_at": "2026-11-25T22:50:00+07:00"
+}

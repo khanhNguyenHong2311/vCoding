@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "artifact_type": "flow-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-18",
+  "use_case_path": "docs/01-inception/use-cases/uc-18-end-a-session-for-everyone.md",
+  "use_case_sha256": "sha256:06f9af2fb19290f47fd76e95592553455dc480d2e4eb9c8fbcfbdbb2651cc5d2",
+  "ordered_flow_ids": [
+    "BF-1",
+    "AF-1",
+    "EF-1"
+  ],
+  "frozen_at": "2026-11-25T22:50:00+07:00"
+}

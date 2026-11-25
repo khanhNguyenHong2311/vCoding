@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "artifact_type": "business-rule-baseline",
+  "status": "Frozen",
+  "uc_id": "UC-01",
+  "business_rule_path": "docs/01-inception/business-rules/uc-01-review-join-preview-and-permissions-business-rules.md",
+  "business_rule_sha256": "sha256:31ce7eb69565bc5cb6665953cf276502aaa792fee55bc26aaab6187c44aef59b",
+  "ordered_br_ids": [
+    "BR-RJPP-01",
+    "BR-RJPP-02",
+    "BR-RJPP-03",
+    "BR-RJPP-04",
+    "BR-RJPP-05",
+    "BR-RJPP-06",
+    "BR-RJPP-07"
+  ],
+  "frozen_at": "2026-10-17T22:39:53+07:00"
+}

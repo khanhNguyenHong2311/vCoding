@@ -1,0 +1,22 @@
+{
+  "uc_id": "UC-14",
+  "run_id": "UC-14-GPT-5.6-LUNA",
+  "turns": [
+    {
+      "turn_id": "01a2135f-1fc1-7df0-be60-eada99334996",
+      "phase": "prompt_generation",
+      "reason": "Generate and validate the UC-14 coding prompt draft"
+    }
+  ],
+  "excluded_turns": [],
+  "workflow_evidence": {
+    "start": {
+      "turn_id": "01a2135f-1fc1-7df0-be60-eada99334996",
+      "required_terms": ["gen-coding-prompt", "uc-14"]
+    },
+    "terminal": {
+      "turn_id": "01a2135f-1fc1-7df0-be60-eada99334996",
+      "required_terms": ["gen-coding-prompt", "uc-14"]
+    }
+  }
+}

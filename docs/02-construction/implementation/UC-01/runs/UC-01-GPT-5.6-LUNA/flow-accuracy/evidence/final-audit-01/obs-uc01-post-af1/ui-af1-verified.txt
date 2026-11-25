@@ -1,0 +1,5 @@
+Post-Repair Runtime Observation: obs-uc01-post-af1 (AF-1)
+Precondition: Entered 'Alice Test', clicked 'Go Live', live <video> preview rendered and microphone active.
+1. Clicked 'Toggle camera' off: Toggle camera lost .active, <video> was removed (count=0), and .avatar ('AT') returned.
+2. Clicked 'Toggle microphone' off: Toggle microphone lost .active, and .tile-mic updated to class 'tile-mic muted' with data-muted='true' and 'mic-off' icon.
+3. Clicked 'Toggle camera' and 'Toggle microphone' back ON: both restored .active, <video class='preview-video'> restored visible live feed (count=1), and .tile-mic returned to data-muted='false'.

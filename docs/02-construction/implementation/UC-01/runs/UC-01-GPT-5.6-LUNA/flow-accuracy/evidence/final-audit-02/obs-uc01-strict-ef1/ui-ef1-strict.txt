@@ -1,0 +1,2 @@
+Post-Cleanup Runtime Observation: obs-uc01-strict-ef1
+Headless Chromium worker auto-grants permitted media; authentic permission denial (NotAllowedError) was verified in followup-uc01-01 and remains accepted under accepted-audit-results-v1.

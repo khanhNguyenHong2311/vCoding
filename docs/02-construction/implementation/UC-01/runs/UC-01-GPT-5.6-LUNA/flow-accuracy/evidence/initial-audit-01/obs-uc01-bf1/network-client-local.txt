@@ -1,0 +1,9 @@
+Runtime Network Observation: obs-uc01-bf1 & obs-uc01-af1
+Target: http://localhost:8080/
+Captured requests across full pre-join session (initial load, name input, permission grant, camera/mic toggle, dialog interactions):
+- GET http://localhost:8080/ -> 200 (document)
+- GET http://localhost:8080/assets/index-8LDzZuUc.js -> 200 (script)
+- GET http://localhost:8080/assets/index-Cj7xuiTx.css -> 200 (stylesheet)
+Total backend API calls observed: 0
+Total console/page runtime errors before intentional {video:false,audio:false} bug trigger: 0
+Database state verified via database_baseline.py: PASS (zero persisted Participant/MediaPreference/ViewPreference rows or DDL drift).

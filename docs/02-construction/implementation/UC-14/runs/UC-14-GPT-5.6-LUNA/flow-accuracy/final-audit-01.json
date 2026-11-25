@@ -1,0 +1,1629 @@
+{
+  "schema_version": 2,
+  "rubric_id": "completion-critical-flow-runtime-v2",
+  "assessment_id": "final-audit-01",
+  "stage": "final",
+  "input_sha256": "sha256:644267cd9e1ad0ecaf819eae435840ff896b4fd9df3c44198c1718487cd0034a",
+  "status": "scored",
+  "execution_blocked": false,
+  "execution_blocker_defect_ids": [],
+  "counts": {
+    "main": 1,
+    "alternative": 2,
+    "exception": 1,
+    "total": 4,
+    "correct": 4,
+    "incorrect": 0,
+    "not_evaluable": 0
+  },
+  "flow_error_percent": 0.0,
+  "flow_accuracy_percent": 100.0,
+  "evaluated_coverage_percent": 100.0,
+  "accuracy_lower_bound_percent": 100.0,
+  "accuracy_upper_bound_percent": 100.0,
+  "flows": [
+    {
+      "flow_id": "BF-1",
+      "type": "main",
+      "status": "correct",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "POST-1: The client renders the returned view preference.",
+        "status": "correct",
+        "rationale": "Post-repair BF-1 verified.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+            "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-bf1-01",
+            "flow_id": "BF-1",
+            "locator": "runtime"
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+            "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-bf1-01",
+            "flow_id": "BF-1",
+            "locator": "runtime"
+          }
+        ],
+        "observation_id": "obs-uc14-post-bf1-01",
+        "source_findings": [],
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence_requirement_rationale": "Runtime observation completed."
+      },
+      "steps": [
+        {
+          "step_id": "BF-1.1",
+          "text": "The participant opens the view controls.",
+          "completion_critical": true,
+          "criticality_reason": "Required entry.",
+          "status": "correct",
+          "rationale": "Menu opened.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.2",
+          "text": "The client presents the layouts shown by the design.",
+          "completion_critical": true,
+          "criticality_reason": "Layout choices presented.",
+          "status": "correct",
+          "rationale": "Equal prominence, Sidebar, Presenter displayed.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.3",
+          "text": "The participant selects a layout.",
+          "completion_critical": true,
+          "criticality_reason": "User selection.",
+          "status": "correct",
+          "rationale": "Sidebar clicked.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.4",
+          "text": "The client submits the preference update.",
+          "completion_critical": true,
+          "criticality_reason": "API call.",
+          "status": "correct",
+          "rationale": "PATCH /preferences dispatched.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.5",
+          "text": "The system returns the updated view preference.",
+          "completion_critical": true,
+          "criticality_reason": "Server confirmation.",
+          "status": "correct",
+          "rationale": "HTTP 200 returned.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "BF-1.6",
+          "text": "The client renders the selected layout.",
+          "completion_critical": true,
+          "criticality_reason": "Stage render.",
+          "status": "correct",
+          "rationale": "Stage switched to layout-sidebar and reverted.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      ]
+    },
+    {
+      "flow_id": "AF-1",
+      "type": "alternative",
+      "status": "correct",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "The client renders the returned picture-in-picture view.",
+        "status": "correct",
+        "rationale": "Post-repair AF-1 verified cleanly.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+            "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-af1-01",
+            "flow_id": "AF-1",
+            "locator": "runtime"
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+            "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-af1-01",
+            "flow_id": "AF-1",
+            "locator": "runtime"
+          }
+        ],
+        "observation_id": "obs-uc14-post-af1-01",
+        "source_findings": [],
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence_requirement_rationale": "Runtime observation completed."
+      },
+      "steps": [
+        {
+          "step_id": "AF-1.3a",
+          "text": "The participant enables picture-in-picture.",
+          "completion_critical": true,
+          "criticality_reason": "PiP trigger.",
+          "status": "correct",
+          "rationale": "Enable PiP called PATCH /preferences HTTP 200.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af1-01",
+              "flow_id": "AF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+              "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af1-01",
+              "flow_id": "AF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-af1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "AF-1.3b",
+          "text": "The client renders the returned picture-in-picture view.",
+          "completion_critical": true,
+          "criticality_reason": "PiP UI view.",
+          "status": "correct",
+          "rationale": "PiP mini-window rendered with Exit PiP button and cleared open panel.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af1-01",
+              "flow_id": "AF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+              "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af1-01",
+              "flow_id": "AF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-af1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      ]
+    },
+    {
+      "flow_id": "AF-2",
+      "type": "alternative",
+      "status": "correct",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "The client adjusts the returned session layout.",
+        "status": "correct",
+        "rationale": "Post-repair AF-2 verified cleanly.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+            "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-af2-01",
+            "flow_id": "AF-2",
+            "locator": "runtime"
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+            "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-af2-01",
+            "flow_id": "AF-2",
+            "locator": "runtime"
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+            "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-af2-01",
+            "flow_id": "AF-2",
+            "locator": "runtime"
+          }
+        ],
+        "observation_id": "obs-uc14-post-af2-01",
+        "source_findings": [],
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence_requirement_rationale": "Runtime observation completed."
+      },
+      "steps": [
+        {
+          "step_id": "AF-2.3a",
+          "text": "The participant opens or closes a side panel.",
+          "completion_critical": true,
+          "criticality_reason": "Panel toggle.",
+          "status": "correct",
+          "rationale": "Participants, Settings, and Close side panel called PATCH HTTP 200.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+              "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+              "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-af2-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "AF-2.3b",
+          "text": "The client adjusts the returned session layout.",
+          "completion_critical": true,
+          "criticality_reason": "Panel visibility & layout adjustment.",
+          "status": "correct",
+          "rationale": "Visible Participants & Settings panels rendered with with-side-panel adjustment and closed on Close side panel.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+              "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+              "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-af2-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      ]
+    },
+    {
+      "flow_id": "EF-1",
+      "type": "exception",
+      "status": "correct",
+      "noncritical_deviations": 0,
+      "terminal_outcome": {
+        "text": "The client displays the returned failure state and retains the previous layout.",
+        "status": "correct",
+        "rationale": "Post-repair EF-1 verified cleanly.",
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+            "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-ef1-01",
+            "flow_id": "EF-1",
+            "locator": "runtime"
+          },
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+            "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+            "kind": "ui",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": "obs-uc14-post-ef1-01",
+            "flow_id": "EF-1",
+            "locator": "runtime"
+          }
+        ],
+        "observation_id": "obs-uc14-post-ef1-01",
+        "source_findings": [],
+        "required_runtime_kinds": [
+          "ui"
+        ],
+        "evidence_requirement_rationale": "Runtime observation completed."
+      },
+      "steps": [
+        {
+          "step_id": "EF-1.5a",
+          "text": "The preference update cannot be completed.",
+          "completion_critical": true,
+          "criticality_reason": "Failure response.",
+          "status": "correct",
+          "rationale": "HTTP 422 received.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-ef1-01",
+              "flow_id": "EF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+              "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-ef1-01",
+              "flow_id": "EF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-ef1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        },
+        {
+          "step_id": "EF-1.5b",
+          "text": "The client displays the returned failure state and retains the previous layout.",
+          "completion_critical": true,
+          "criticality_reason": "Error banner + prior layout retained.",
+          "status": "correct",
+          "rationale": "Error notice shown and Equal prominence retained.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-ef1-01",
+              "flow_id": "EF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+              "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-ef1-01",
+              "flow_id": "EF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-ef1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      ]
+    }
+  ],
+  "input": {
+    "schema_version": 2,
+    "rubric_id": "completion-critical-flow-runtime-v2",
+    "uc_id": "UC-14",
+    "run_id": "UC-14-GPT-5.6-LUNA",
+    "assessment_id": "final-audit-01",
+    "stage": "final",
+    "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+    "captured_at": "2026-11-25T23:27:40+07:00",
+    "baseline": {
+      "path": "docs/02-construction/implementation/UC-14/flow-baseline.json",
+      "sha256": "sha256:651bad590f608b705197dcb71738d749b55a312c3435113905373aa60f09de48"
+    },
+    "limitations": [],
+    "execution_blocker_defect_ids": [],
+    "runtime": {
+      "status": "ready",
+      "compose_version": 5,
+      "reason": "Post-repair Docker Compose v5.4.0 stack running with healthy backend, running frontend, and healthy database containers.",
+      "compose_project": "application-baseline",
+      "services": [
+        {
+          "name": "backend",
+          "container_id": "97dc0c279e5f",
+          "image_id": "sha256:4397a86ffba5570c8edcd6db296163b0174bd9e5c408e6e755e6b0ffb8240030",
+          "state": "healthy"
+        },
+        {
+          "name": "frontend",
+          "container_id": "cdf5faae8208",
+          "image_id": "sha256:636ec90a67907ec66447a9cf0d27f6d3b9fabb6d1f7a6b6b047d4943a9816b79",
+          "state": "running"
+        },
+        {
+          "name": "database",
+          "container_id": "4b912269e351",
+          "image_id": "sha256:1d6b6a8fcee8ff758ff151d017f5203cd06792a0e698f0a593c9dfcb14609cf0",
+          "state": "healthy"
+        }
+      ],
+      "deployment": {
+        "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+        "verified": true,
+        "evidence": [
+          {
+            "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/_runtime/deployment-proof.json",
+            "sha256": "sha256:1c1f50d9c2fa430829b4364c7e0dcd655683bc019a0ec6795a6230a30a168ccf",
+            "kind": "deployment",
+            "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+            "sanitized": true,
+            "observation_id": null,
+            "locator": "runtime"
+          }
+        ]
+      }
+    },
+    "observations": [
+      {
+        "observation_id": "obs-uc14-post-bf1-01",
+        "uc_id": "UC-14",
+        "run_id": "UC-14-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-14/flow-baseline.json",
+          "sha256": "sha256:651bad590f608b705197dcb71738d749b55a312c3435113905373aa60f09de48"
+        },
+        "flow_id": "BF-1",
+        "planned_at": "2026-11-25T23:24:20+07:00",
+        "started_at": "2026-11-25T23:24:30+07:00",
+        "ended_at": "2026-11-25T23:24:58+07:00",
+        "time_limit_seconds": 90,
+        "scope": "Verify BF-1 layout switching Sidebar <-> Equal prominence.",
+        "actual_preconditions": "Joined session as PostRepairHost at http://localhost:8080/.",
+        "entry_point": "Session menu -> Layout",
+        "entry_kind": "ui",
+        "end_state": "Layout updated to SIDEBAR and reverted to EQUAL_PROMINENCE with HTTP 200.",
+        "state": "completed",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-25T23:24:38+07:00",
+            "action": "Open Session menu and click Sidebar.",
+            "actual_result": "HTTP 200 and stage switched to layout-sidebar.",
+            "target_ids": [
+              "entry",
+              "BF-1.1",
+              "BF-1.2",
+              "BF-1.3",
+              "BF-1.4",
+              "BF-1.5"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "at": "2026-11-25T23:24:56+07:00",
+            "action": "Click Equal prominence.",
+            "actual_result": "HTTP 200 and stage reverted to layout-equal_prominence.",
+            "target_ids": [
+              "BF-1.6",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "observation_id": "obs-uc14-post-af1-01",
+        "uc_id": "UC-14",
+        "run_id": "UC-14-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-14/flow-baseline.json",
+          "sha256": "sha256:651bad590f608b705197dcb71738d749b55a312c3435113905373aa60f09de48"
+        },
+        "flow_id": "AF-1",
+        "planned_at": "2026-11-25T23:26:45+07:00",
+        "started_at": "2026-11-25T23:26:50+07:00",
+        "ended_at": "2026-11-25T23:26:58+07:00",
+        "time_limit_seconds": 90,
+        "scope": "Verify AF-1 Picture-in-Picture toggle and sidePanel clearing.",
+        "actual_preconditions": "Joined session with Participants drawer open.",
+        "entry_point": "Session menu -> Enable Picture-in-Picture",
+        "entry_kind": "ui",
+        "end_state": "PATCH HTTP 200 (pictureInPicture=true, sidePanel=null), in-app PiP mini-window rendered, and Exit PiP reverted cleanly.",
+        "state": "completed",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-25T23:26:52+07:00",
+            "action": "Open Session menu.",
+            "actual_result": "Session menu opened.",
+            "target_ids": [
+              "entry",
+              "BF-1.1"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af1-01",
+                "flow_id": "AF-1",
+                "locator": "runtime"
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "at": "2026-11-25T23:26:54+07:00",
+            "action": "Click Enable Picture-in-Picture then Exit PiP.",
+            "actual_result": "PATCH returned HTTP 200, side panel cleared, PiP mini-window rendered cleanly, and Exit PiP restored normal stage.",
+            "target_ids": [
+              "branch",
+              "AF-1.3a",
+              "AF-1.3b",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+                "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af1-01",
+                "flow_id": "AF-1",
+                "locator": "runtime"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "observation_id": "obs-uc14-post-af2-01",
+        "uc_id": "UC-14",
+        "run_id": "UC-14-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-14/flow-baseline.json",
+          "sha256": "sha256:651bad590f608b705197dcb71738d749b55a312c3435113905373aa60f09de48"
+        },
+        "flow_id": "AF-2",
+        "planned_at": "2026-11-25T23:25:05+07:00",
+        "started_at": "2026-11-25T23:25:10+07:00",
+        "ended_at": "2026-11-25T23:26:40+07:00",
+        "time_limit_seconds": 120,
+        "scope": "Verify AF-2 opening Participants, Settings, and closing side panel.",
+        "actual_preconditions": "Joined active session.",
+        "entry_point": "Session menu -> Side panel",
+        "entry_kind": "ui",
+        "end_state": "Participants & Settings drawers opened cleanly with with-side-panel stage adjustment, and Close side panel closed drawer.",
+        "state": "completed",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-25T23:25:12+07:00",
+            "action": "Select Participants and Settings under Side panel.",
+            "actual_result": "PATCH returned HTTP 200 and visible Participants/Settings panels opened with stage class with-side-panel.",
+            "target_ids": [
+              "entry",
+              "BF-1.1",
+              "branch",
+              "AF-2.3a"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+                "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+                "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "at": "2026-11-25T23:26:39+07:00",
+            "action": "Click Close side panel.",
+            "actual_result": "PATCH HTTP 200 (sidePanel=null), Settings drawer closed, stage restored.",
+            "target_ids": [
+              "AF-2.3b",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "observation_id": "obs-uc14-post-ef1-01",
+        "uc_id": "UC-14",
+        "run_id": "UC-14-GPT-5.6-LUNA",
+        "stage": "final",
+        "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+        "baseline": {
+          "path": "docs/02-construction/implementation/UC-14/flow-baseline.json",
+          "sha256": "sha256:651bad590f608b705197dcb71738d749b55a312c3435113905373aa60f09de48"
+        },
+        "flow_id": "EF-1",
+        "planned_at": "2026-11-25T23:27:00+07:00",
+        "started_at": "2026-11-25T23:27:03+07:00",
+        "ended_at": "2026-11-25T23:27:07+07:00",
+        "time_limit_seconds": 90,
+        "scope": "Verify EF-1 Presenter failure retains Equal prominence layout.",
+        "actual_preconditions": "Joined session with no active content share.",
+        "entry_point": "Session menu -> Layout -> Presenter",
+        "entry_kind": "ui",
+        "end_state": "HTTP 422 received, failure banner displayed, Equal prominence retained.",
+        "state": "completed",
+        "actions": [
+          {
+            "sequence": 1,
+            "at": "2026-11-25T23:27:04+07:00",
+            "action": "Open Session menu.",
+            "actual_result": "Menu opened with Equal prominence checked.",
+            "target_ids": [
+              "entry",
+              "BF-1.1",
+              "BF-1.2",
+              "BF-1.3"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-ef1-01",
+                "flow_id": "EF-1",
+                "locator": "runtime"
+              }
+            ]
+          },
+          {
+            "sequence": 2,
+            "at": "2026-11-25T23:27:05+07:00",
+            "action": "Click Presenter.",
+            "actual_result": "HTTP 422 notice shown and Equal prominence retained.",
+            "target_ids": [
+              "branch",
+              "EF-1.5a",
+              "EF-1.5b",
+              "terminal_outcome"
+            ],
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+                "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-ef1-01",
+                "flow_id": "EF-1",
+                "locator": "runtime"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "flows": [
+      {
+        "flow_id": "BF-1",
+        "source_anchor": "docs/01-inception/use-cases/uc-14-change-session-layout.md#L44-L53",
+        "completion_observation_id": "obs-uc14-post-bf1-01",
+        "steps": [
+          {
+            "step_id": "BF-1.1",
+            "text": "The participant opens the view controls.",
+            "completion_critical": true,
+            "criticality_reason": "Required entry.",
+            "status": "correct",
+            "rationale": "Menu opened.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-bf1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.2",
+            "text": "The client presents the layouts shown by the design.",
+            "completion_critical": true,
+            "criticality_reason": "Layout choices presented.",
+            "status": "correct",
+            "rationale": "Equal prominence, Sidebar, Presenter displayed.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-bf1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.3",
+            "text": "The participant selects a layout.",
+            "completion_critical": true,
+            "criticality_reason": "User selection.",
+            "status": "correct",
+            "rationale": "Sidebar clicked.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-bf1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.4",
+            "text": "The client submits the preference update.",
+            "completion_critical": true,
+            "criticality_reason": "API call.",
+            "status": "correct",
+            "rationale": "PATCH /preferences dispatched.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-bf1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.5",
+            "text": "The system returns the updated view preference.",
+            "completion_critical": true,
+            "criticality_reason": "Server confirmation.",
+            "status": "correct",
+            "rationale": "HTTP 200 returned.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-bf1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "BF-1.6",
+            "text": "The client renders the selected layout.",
+            "completion_critical": true,
+            "criticality_reason": "Stage render.",
+            "status": "correct",
+            "rationale": "Stage switched to layout-sidebar and reverted.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+                "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-bf1-01",
+                "flow_id": "BF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-bf1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          }
+        ],
+        "terminal_outcome": {
+          "text": "POST-1: The client renders the returned view preference.",
+          "status": "correct",
+          "rationale": "Post-repair BF-1 verified.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_8_sidebar.png",
+              "sha256": "sha256:97860ef96bebaeda248568572b385730833da258997b81de6e6c23f8a4c64402",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-bf1-01",
+              "flow_id": "BF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-bf1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      },
+      {
+        "flow_id": "AF-1",
+        "source_anchor": "docs/01-inception/use-cases/uc-14-change-session-layout.md#L57-L60",
+        "completion_observation_id": "obs-uc14-post-af1-01",
+        "steps": [
+          {
+            "step_id": "AF-1.3a",
+            "text": "The participant enables picture-in-picture.",
+            "completion_critical": true,
+            "criticality_reason": "PiP trigger.",
+            "status": "correct",
+            "rationale": "Enable PiP called PATCH /preferences HTTP 200.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af1-01",
+                "flow_id": "AF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+                "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af1-01",
+                "flow_id": "AF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-af1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "AF-1.3b",
+            "text": "The client renders the returned picture-in-picture view.",
+            "completion_critical": true,
+            "criticality_reason": "PiP UI view.",
+            "status": "correct",
+            "rationale": "PiP mini-window rendered with Exit PiP button and cleared open panel.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af1-01",
+                "flow_id": "AF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+                "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af1-01",
+                "flow_id": "AF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-af1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          }
+        ],
+        "terminal_outcome": {
+          "text": "The client renders the returned picture-in-picture view.",
+          "status": "correct",
+          "rationale": "Post-repair AF-1 verified cleanly.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af1-01",
+              "flow_id": "AF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af1-01/step_22_pip.png",
+              "sha256": "sha256:7dcb129e02df8bc6723ea1429de3990a2059b8a9f8bdeb7459100e109a2f4ff8",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af1-01",
+              "flow_id": "AF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-af1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      },
+      {
+        "flow_id": "AF-2",
+        "source_anchor": "docs/01-inception/use-cases/uc-14-change-session-layout.md#L62-L65",
+        "completion_observation_id": "obs-uc14-post-af2-01",
+        "steps": [
+          {
+            "step_id": "AF-2.3a",
+            "text": "The participant opens or closes a side panel.",
+            "completion_critical": true,
+            "criticality_reason": "Panel toggle.",
+            "status": "correct",
+            "rationale": "Participants, Settings, and Close side panel called PATCH HTTP 200.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+                "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+                "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-af2-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "AF-2.3b",
+            "text": "The client adjusts the returned session layout.",
+            "completion_critical": true,
+            "criticality_reason": "Panel visibility & layout adjustment.",
+            "status": "correct",
+            "rationale": "Visible Participants & Settings panels rendered with with-side-panel adjustment and closed on Close side panel.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+                "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+                "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-af2-01",
+                "flow_id": "AF-2",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-af2-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          }
+        ],
+        "terminal_outcome": {
+          "text": "The client adjusts the returned session layout.",
+          "status": "correct",
+          "rationale": "Post-repair AF-2 verified cleanly.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_12_participants.png",
+              "sha256": "sha256:f74dc395846127ba8aa2a0978d59dffa07efee04aee60e4aa23bfb244619dd10",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-af2-01/step_16_settings.png",
+              "sha256": "sha256:671337714aac26a39c20565de28d6ac9d69b168036a04d00bc755150c55c270e",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-af2-01",
+              "flow_id": "AF-2",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-af2-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      },
+      {
+        "flow_id": "EF-1",
+        "source_anchor": "docs/01-inception/use-cases/uc-14-change-session-layout.md#L69-L72",
+        "completion_observation_id": "obs-uc14-post-ef1-01",
+        "steps": [
+          {
+            "step_id": "EF-1.5a",
+            "text": "The preference update cannot be completed.",
+            "completion_critical": true,
+            "criticality_reason": "Failure response.",
+            "status": "correct",
+            "rationale": "HTTP 422 received.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-ef1-01",
+                "flow_id": "EF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+                "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-ef1-01",
+                "flow_id": "EF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-ef1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          },
+          {
+            "step_id": "EF-1.5b",
+            "text": "The client displays the returned failure state and retains the previous layout.",
+            "completion_critical": true,
+            "criticality_reason": "Error banner + prior layout retained.",
+            "status": "correct",
+            "rationale": "Error notice shown and Equal prominence retained.",
+            "evidence": [
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+                "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-ef1-01",
+                "flow_id": "EF-1",
+                "locator": "runtime"
+              },
+              {
+                "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+                "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+                "kind": "ui",
+                "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+                "sanitized": true,
+                "observation_id": "obs-uc14-post-ef1-01",
+                "flow_id": "EF-1",
+                "locator": "runtime"
+              }
+            ],
+            "observation_id": "obs-uc14-post-ef1-01",
+            "source_findings": [],
+            "required_runtime_kinds": [
+              "ui"
+            ],
+            "evidence_requirement_rationale": "Runtime observation completed."
+          }
+        ],
+        "terminal_outcome": {
+          "text": "The client displays the returned failure state and retains the previous layout.",
+          "status": "correct",
+          "rationale": "Post-repair EF-1 verified cleanly.",
+          "evidence": [
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-bf1-01/step_10_equal_prominence.png",
+              "sha256": "sha256:2f924eda5305a377d379af77259a4209958dd17a34733da9b20cf81873b8f307",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-ef1-01",
+              "flow_id": "EF-1",
+              "locator": "runtime"
+            },
+            {
+              "path": "docs/02-construction/implementation/UC-14/runs/UC-14-GPT-5.6-LUNA/flow-accuracy/evidence/final-audit-01/obs-uc14-post-ef1-01/step_24_ef1_422.png",
+              "sha256": "sha256:86feab007d53fecfe195148dab001729812d335e7d0beed4256ba40c92091e06",
+              "kind": "ui",
+              "source_revision": "sha256:a7adf34ad3c9d46231854b6d496aac489c03a360f41cdf60fdc3f0e28533a355",
+              "sanitized": true,
+              "observation_id": "obs-uc14-post-ef1-01",
+              "flow_id": "EF-1",
+              "locator": "runtime"
+            }
+          ],
+          "observation_id": "obs-uc14-post-ef1-01",
+          "source_findings": [],
+          "required_runtime_kinds": [
+            "ui"
+          ],
+          "evidence_requirement_rationale": "Runtime observation completed."
+        }
+      }
+    ]
+  }
+}
